@@ -1,0 +1,799 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-14 07:33+0900\n"
+"PO-Revision-Date: 2026-04-14 16:33+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+
+#: view/layout/layout.phtml:112
+msgid "Powered by Omeka S"
+msgstr "Працює на Omeka S"
+
+#: view/omeka/site/page/show.phtml:35 view/search/search.phtml:90
+msgid "Breadcrumb"
+msgstr "Хлібна крихта"
+
+#: view/omeka/site/page/show.phtml:47 view/search/search.phtml:95
+#: view/common/breadcrumbs.phtml:27
+msgid "Home"
+msgstr "Дім"
+
+#: view/omeka/site/page/show.phtml:73
+#: view/omeka/site/item/metadata-info.phtml:48
+msgid "Created"
+msgstr "Створено"
+
+#: view/omeka/site/page/show.phtml:81
+#: view/omeka/site/item/metadata-info.phtml:69
+msgid "Updated"
+msgstr "Оновлено"
+
+#: view/omeka/site/page/show.phtml:91 view/omeka/site/item/show.phtml:77
+#: view/common/resource-values.phtml:125
+msgid "Private"
+msgstr "Приватний"
+
+#: view/omeka/site/page/show.phtml:104
+msgid "Sub Pages"
+msgstr "Підсторінки"
+
+#: view/omeka/site/page/show.phtml:153
+msgid "Page navigation"
+msgstr "Навігація сторінками"
+
+#: view/omeka/site/item/actions.phtml:34
+msgid "View JSON-LD"
+msgstr "Переглянути JSON-LD"
+
+#: view/omeka/site/item/actions.phtml:36
+msgid "JSON-LD"
+msgstr ""
+
+#: view/omeka/site/item/actions.phtml:43 view/omeka/site/item/actions.phtml:45
+msgid "Copy URL"
+msgstr "Копіювати URL-адресу"
+
+#: view/omeka/site/item/actions.phtml:53 view/omeka/site/item/actions.phtml:55
+#: view/omeka/site/item/actions.phtml:103
+msgid "Citation"
+msgstr "Цитування"
+
+#: view/omeka/site/item/actions.phtml:64 view/omeka/site/item/actions.phtml:66
+msgid "Share"
+msgstr "Поділитися"
+
+#: view/omeka/site/item/actions.phtml:89
+msgid "Email"
+msgstr ""
+
+#: view/omeka/site/item/actions.phtml:105
+msgid "Close"
+msgstr "Закрити"
+
+#: view/omeka/site/item/actions.phtml:136
+#: view/omeka/site/item/actions.phtml:148
+#: view/omeka/site/item/actions.phtml:160
+msgid "Copy"
+msgstr "Копіювати"
+
+#: view/omeka/site/item/actions.phtml:174
+#: view/omeka/site/item/actions.phtml:243
+msgid "Copied to clipboard"
+msgstr "Скопійовано в буфер обміну"
+
+#: view/omeka/site/item/actions.phtml:207
+msgid "URL copied to clipboard"
+msgstr "URL-адресу скопійовано в буфер обміну"
+
+#: view/omeka/site/item/actions.phtml:222
+msgid "Citation copied to clipboard"
+msgstr "Цитування скопійовано в буфер обміну"
+
+#: view/omeka/site/item/show.phtml:52
+#: view/omeka/site/item/metadata-info.phtml:132
+msgid "Item ID"
+msgstr "ID елемента"
+
+#: view/omeka/site/item/show.phtml:60 view/common/resource-values.phtml:164
+msgid "Media"
+msgstr "Медіафайли"
+
+#: view/omeka/site/item/show.phtml:60
+msgid "Media files"
+msgstr "Медіафайли"
+
+#: view/omeka/site/item/metadata-info.phtml:36
+msgid "Metadata Information"
+msgstr "Інформація про метадані"
+
+#: view/omeka/site/item/metadata-info.phtml:63
+msgid "Last Modified"
+msgstr "Остання зміна"
+
+#: view/omeka/site/item/metadata-info.phtml:69
+msgid "days after creation"
+msgstr "днів після створення"
+
+#: view/omeka/site/item/metadata-info.phtml:84
+msgid "Date Created (DC)"
+msgstr "Дата створення (DC)"
+
+#: view/omeka/site/item/metadata-info.phtml:101
+msgid "Date Issued (DC)"
+msgstr "Дата видачі (DC)"
+
+#: view/omeka/site/item/metadata-info.phtml:118
+msgid "Date Modified (DC)"
+msgstr "Дата зміни (DC)"
+
+#: view/omeka/site/item/metadata-info.phtml:137
+msgid "Resource Class"
+msgstr "Клас ресурсів"
+
+#: view/omeka/site/item/metadata-info.phtml:143
+msgid "Resource Template"
+msgstr "Шаблон ресурсу"
+
+#: view/search/facet-range-double.phtml:42
+msgid "from"
+msgstr "з"
+
+#: view/search/facet-range-double.phtml:48
+msgid "to"
+msgstr "до"
+
+#: view/search/facet-range-double.phtml:51
+msgid "Ok"
+msgstr ""
+
+#: view/search/search-form-main.phtml:64 view/search/search.phtml:182
+msgid "Advanced Search"
+msgstr "Розширений пошук"
+
+#: view/search/search-form-main.phtml:129
+msgid "Reset"
+msgstr "Скинути"
+
+#: view/search/search-form-main.phtml:135 view/search/search.phtml:99
+#: view/search/search.phtml:141 view/search/search-form-quick.phtml:32
+#: view/search/search-form-quick.phtml:56
+#: view/search/search-form-quick.phtml:61
+#: view/common/jpsearch-search-form.phtml:31
+#: view/common/jpsearch-search-form.phtml:37 view/common/hero.phtml:20
+#: view/common/search-form.phtml:15 view/common/breadcrumbs.phtml:43
+msgid "Search"
+msgstr "Пошук"
+
+#: view/search/results-header-footer.phtml:55
+#, php-format
+msgid "%s resource"
+msgstr "%s ресурс"
+
+#: view/search/results-header-footer.phtml:55
+#, php-format
+msgid "%s resources"
+msgstr "%s ресурсів"
+
+#: view/search/results-header-footer.phtml:95
+msgid "View mode"
+msgstr "Режим перегляду"
+
+#: view/search/results-header-footer.phtml:97
+msgid "Grid view"
+msgstr "Сітка"
+
+#: view/search/results-header-footer.phtml:99
+msgid "Grid"
+msgstr "Сітка"
+
+#: view/search/results-header-footer.phtml:102
+msgid "List view"
+msgstr "Список"
+
+#: view/search/results-header-footer.phtml:104
+msgid "List"
+msgstr "Список"
+
+#: view/search/facet-actives.phtml:18
+#, php-format
+msgid "from %1$s"
+msgstr "з %1$s"
+
+#: view/search/facet-actives.phtml:19
+#, php-format
+msgid "to %1$s"
+msgstr "до %1$s"
+
+#: view/search/facet-actives.phtml:34 view/common/search-filters-links.phtml:28
+msgid "Remove filter"
+msgstr "Видалити фільтр"
+
+#: view/search/search.phtml:121
+msgid "Item set"
+msgstr "Набір елементів"
+
+#: view/search/search.phtml:132
+msgid "Items"
+msgstr "Елементи"
+
+#: view/search/search.phtml:144
+#, php-format
+msgid "%d Results"
+msgstr "%d результатів"
+
+#: view/search/search.phtml:145
+msgid "No results"
+msgstr "Немає результатів"
+
+#: view/search/search.phtml:159
+#, php-format
+msgid "Found %d items matching your search"
+msgstr "Знайдено %d елементів, що відповідають вашому пошуку"
+
+#: view/search/search.phtml:313
+#, php-format
+msgid "%1$d %2$s"
+msgstr ""
+
+#: view/search/search.phtml:330
+msgid "No Results Found"
+msgstr "Результатів не знайдено"
+
+#: view/search/search.phtml:332
+msgid "Fill a query and get results."
+msgstr "Заповніть запит та отримайте результати."
+
+#: view/search/search.phtml:334
+msgid "This item set has no items."
+msgstr "Цей набір предметів не містить предметів."
+
+#: view/search/search.phtml:341
+msgid "The query returned no results"
+msgstr "Запит не повернув результатів"
+
+#: view/search/search.phtml:344
+msgid "Try adjusting your search criteria or filters"
+msgstr "Спробуйте змінити критерії пошуку або фільтри"
+
+#: view/search/search-form-quick.phtml:31
+msgid "Search..."
+msgstr "Пошук..."
+
+#: view/search/facet-select-range.phtml:20
+msgid "Between"
+msgstr "Між"
+
+#: view/search/facet-select-range.phtml:21
+#: view/search/facet-select-range.phtml:30 view/search/facet-select.phtml:18
+msgid "Select below…"
+msgstr "Виберіть нижче…"
+
+#: view/search/facet-select-range.phtml:29
+msgid "and"
+msgstr "та"
+
+#: view/search/pagination-per-page-selector.phtml:19
+msgid "Per page"
+msgstr "На сторінку"
+
+#: view/search/facets-list.phtml:172 view/search/facets-list.phtml:175
+msgid "See more"
+msgstr "Дивитися більше"
+
+#: view/search/facets-list.phtml:173
+msgid "See less"
+msgstr "Дивитися менше"
+
+#: view/search/results.phtml:36
+msgid "[Untitled]"
+msgstr "[Без назви]"
+
+#: view/search/results.phtml:50
+msgid "No media"
+msgstr "Немає медіа"
+
+#: view/common/jpsearch-search-form.phtml:28
+msgid "Enter search keywords..."
+msgstr "Введіть ключові слова для пошуку..."
+
+#: view/common/jpsearch-search-form.phtml:44
+msgid "Advanced Search Options"
+msgstr "Розширені параметри пошуку"
+
+#: view/common/footer.phtml:63
+msgid "Quick Links"
+msgstr "Швидкі посилання"
+
+#: view/common/footer.phtml:90
+msgid "Information"
+msgstr "Інформація"
+
+#: view/common/footer.phtml:108
+#, php-format
+msgid "%d Items"
+msgstr "%d елементів"
+
+#: view/common/footer.phtml:112
+#, php-format
+msgid "%d Media Files"
+msgstr "%d медіафайлів"
+
+#: view/common/footer.phtml:124
+msgid "Language"
+msgstr "Мова"
+
+#: view/common/footer.phtml:151
+msgid "All rights reserved."
+msgstr "Всі права захищені."
+
+#: view/common/footer.phtml:156
+msgid "Powered by"
+msgstr "Працює на"
+
+#: view/common/footer.phtml:174
+msgid "Back to top"
+msgstr "На початок сторінки"
+
+#: view/common/hero.phtml:15
+msgid ""
+"Explore our extensive collection of digital resources, documents, and media."
+msgstr ""
+"Ознайомтеся з нашою великою колекцією цифрових ресурсів, документів та "
+"медіафайлів."
+
+#: view/common/hero.phtml:18
+msgid "Explore Collections"
+msgstr "Ознайомитися з колекціями"
+
+#: view/common/search-form.phtml:17
+msgid "Enter a search term"
+msgstr "Введіть пошуковий термін"
+
+#: view/common/search-form.phtml:18
+msgid "Query"
+msgstr "Запит"
+
+#: view/common/search-form.phtml:20
+msgid "Submit"
+msgstr "Надіслати"
+
+#: view/common/resource-values.phtml:18
+msgid "English"
+msgstr "Англійська"
+
+#: view/common/resource-values.phtml:19
+msgid "Japanese"
+msgstr "Японська"
+
+#: view/common/resource-values.phtml:20
+msgid "French"
+msgstr "Французька"
+
+#: view/common/resource-values.phtml:21
+msgid "German"
+msgstr "Німецька"
+
+#: view/common/resource-values.phtml:22
+msgid "Spanish"
+msgstr ""
+
+#: view/common/resource-values.phtml:23
+msgid "Italian"
+msgstr ""
+
+#: view/common/resource-values.phtml:24
+msgid "Portuguese"
+msgstr ""
+
+#: view/common/resource-values.phtml:25
+msgid "Russian"
+msgstr "Російська"
+
+#: view/common/resource-values.phtml:26
+msgid "Chinese"
+msgstr ""
+
+#: view/common/resource-values.phtml:27
+msgid "Korean"
+msgstr ""
+
+#: view/common/resource-values.phtml:28
+msgid "Arabic"
+msgstr ""
+
+#: view/common/resource-values.phtml:29
+msgid "Dutch"
+msgstr ""
+
+#: view/common/resource-values.phtml:30
+msgid "Swedish"
+msgstr ""
+
+#: view/common/resource-values.phtml:31
+msgid "Norwegian"
+msgstr ""
+
+#: view/common/resource-values.phtml:32
+msgid "Danish"
+msgstr ""
+
+#: view/common/resource-values.phtml:33
+msgid "Finnish"
+msgstr ""
+
+#: view/common/resource-values.phtml:34
+msgid "Polish"
+msgstr ""
+
+#: view/common/resource-values.phtml:35
+msgid "Turkish"
+msgstr ""
+
+#: view/common/resource-values.phtml:36
+msgid "Czech"
+msgstr ""
+
+#: view/common/resource-values.phtml:37
+msgid "Hungarian"
+msgstr ""
+
+#: view/common/resource-values.phtml:38
+msgid "Greek"
+msgstr ""
+
+#: view/common/resource-values.phtml:39
+msgid "Hebrew"
+msgstr ""
+
+#: view/common/resource-values.phtml:40
+msgid "Thai"
+msgstr ""
+
+#: view/common/resource-values.phtml:41
+msgid "Vietnamese"
+msgstr ""
+
+#: view/common/resource-values.phtml:42
+msgid "Indonesian"
+msgstr "Індонезійська"
+
+#: view/common/resource-values.phtml:43
+msgid "Malay"
+msgstr "Малайська"
+
+#: view/common/resource-values.phtml:44
+msgid "Hindi"
+msgstr "Хінді"
+
+#: view/common/resource-values.phtml:45
+msgid "Bengali"
+msgstr "Бенгальська"
+
+#: view/common/resource-values.phtml:46
+msgid "Ukrainian"
+msgstr "Українська"
+
+#: view/common/resource-values.phtml:47
+msgid "Romanian"
+msgstr "Румунська"
+
+#: view/common/resource-values.phtml:56
+msgid "Properties"
+msgstr "Властивості"
+
+#: view/common/resource-values.phtml:137
+msgid "Annotation"
+msgstr "Анотація"
+
+#: view/common/search-filters-links.phtml:19
+msgid "Active filters"
+msgstr "Активні фільтри"
+
+#: view/common/breadcrumbs.phtml:35
+msgid "Collections"
+msgstr "Колекції"
+
+#: view/common/helper/iiif-viewers.phtml:50
+msgid "IIIF Manifest"
+msgstr "Маніфест IIIF"
+
+#: view/common/form-row.phtml:108
+msgid "Learn more"
+msgstr "Дізнатися більше"
+
+#: view/common/header.phtml:31
+msgid "Toggle navigation"
+msgstr "Перемикання навігації"
+
+#: view/common/pagination.phtml:15 view/common/pagination.phtml:29
+msgid "Pagination"
+msgstr "Розбивка на сторінки"
+
+#: view/common/pagination.phtml:23 view/common/pagination.phtml:24
+msgid "Page"
+msgstr "Сторінка"
+
+#: view/common/pagination.phtml:31 view/common/pagination.phtml:35
+msgid "Previous"
+msgstr "Попередній"
+
+#: view/common/pagination.phtml:41 view/common/pagination.phtml:45
+msgid "Next"
+msgstr "Далі"
+
+#: view/common/pagination.phtml:54
+msgid "0 results"
+msgstr "0 результатів"
+
+#: view/mapping/site/index/browse.phtml:141
+msgid "Interactive Map"
+msgstr "Інтерактивна карта"
+
+#: view/mapping/site/index/browse.phtml:144
+msgid "Explore our collection through an interactive map interface"
+msgstr "Ознайомтеся з нашою колекцією через інтерактивний інтерфейс карти"
+
+#: view/mapping/site/index/browse.phtml:171
+#: view/mapping/site/index/browse.phtml:204
+msgid "Search Map"
+msgstr "Пошук на карті"
+
+#: view/mapping/site/index/browse.phtml:181
+msgid "Base Map Provider"
+msgstr "Постачальник базової карти"
+
+#: view/mapping/site/index/browse.phtml:184
+msgid "Default"
+msgstr "За замовчуванням"
+
+#: view/mapping/site/index/browse.phtml:220
+msgid "How to use"
+msgstr "Як використовувати"
+
+#: view/mapping/site/index/browse.phtml:223
+msgid "Click on markers to view item details"
+msgstr "Натисніть на маркери, щоб переглянути деталі елемента"
+
+#: view/mapping/site/index/browse.phtml:224
+msgid "Use the zoom controls or scroll to zoom in/out"
+msgstr ""
+"Використовуйте елементи керування масштабуванням або прокрутіть, щоб "
+"збільшити/зменшити масштаб"
+
+#: view/mapping/site/index/browse.phtml:225
+msgid "Click the fullscreen button for a larger view"
+msgstr "Натисніть кнопку повноекранного режиму для більшого перегляду"
+
+#: view/mapping/site/index/browse.phtml:226
+msgid "Use the search form below to filter items on the map"
+msgstr ""
+"Скористайтеся формою пошуку нижче, щоб відфільтрувати елементи на карті"
+
+#: view/common/advanced-search/resource-class.phtml:24
+msgid "Search by class"
+msgstr "Пошук за класом"
+
+#: view/common/advanced-search/resource-class.phtml:27
+msgid "Searches for resources that are any of these classes."
+msgstr "Шукає ресурси, що належать до будь-якого з цих класів."
+
+#: view/common/advanced-search/resource-class.phtml:29
+msgid "Add new class"
+msgstr "Додати новий клас"
+
+#: view/common/advanced-search/properties.phtml:22
+msgid "Search by value"
+msgstr "Пошук за значенням"
+
+#: view/common/advanced-search/properties.phtml:24
+msgid "Add new value"
+msgstr "Додати нове значення"
+
+#: view/common/advanced-search/ids.phtml:15
+msgid ""
+"Searches for resources by Omeka S ID. You can search for more than one ID by "
+"separating them by commas."
+msgstr ""
+"Шукає ресурси за ID Omeka S. Ви можете шукати за кількома ідентифікаторами, "
+"розділяючи їх комами."
+
+#: view/common/advanced-search/ids.phtml:14
+msgid "Search by ID"
+msgstr "Пошук за ID"
+
+#: view/common/advanced-search/item-sets.phtml:46
+msgid "Searches for items that are assigned to any of these item sets."
+msgstr "Шукає елементи, призначені будь-якому з цих наборів елементів."
+
+#: view/common/advanced-search/item-sets.phtml:44
+msgid "Search by item set"
+msgstr "Пошук за набором елементів"
+
+#: view/common/advanced-search/resource-template.phtml:19
+msgid "Searches for resources that use any of these templates."
+msgstr "Шукає ресурси, які використовують будь-який із цих шаблонів."
+
+#: view/common/advanced-search/has-media.phtml:3
+msgid "Search by media presence"
+msgstr "Пошук за присутністю медіафайлів"
+
+#: view/common/advanced-search/has-media.phtml:6
+msgid "Select media presence…"
+msgstr "Виберіть присутність медіафалів…"
+
+#: view/common/advanced-search/has-media.phtml:7
+msgid "Has media"
+msgstr "Має медіафайли"
+
+#: view/common/advanced-search/has-media.phtml:8
+msgid "Has no media"
+msgstr "Не має медіафайлів"
+
+#: view/common/advanced-search/fulltext.phtml:3
+msgid "Search full-text"
+msgstr "Пошук по повному тексту"
+
+#: view/common/advanced-search/properties.phtml:44
+#: view/common/advanced-search/resource-class.phtml:44
+msgid "Remove value"
+msgstr "Видалити значення"
+
+#: view/common/advanced-search/resource-class.phtml:25
+msgid "Expand"
+msgstr "Розгорнути"
+
+#: view/common/advanced-search/mapping-item-geographic-location.phtml:27
+msgid "Search by geographic location"
+msgstr "Пошук за географічним розташуванням"
+
+#: view/common/advanced-search/mapping-item-geographic-location.phtml:5
+msgid "Address"
+msgstr "Адреса"
+
+#: view/common/advanced-search/mapping-item-geographic-location.phtml:9
+msgid "Radius"
+msgstr "Радіус"
+
+#: view/common/advanced-search/mapping-item-geographic-location.phtml:14
+msgid "Unit"
+msgstr "Одиниця"
+
+#: view/common/advanced-search/mapping-item-geographic-location.phtml:16
+msgid "Kilometers"
+msgstr "Кілометри"
+
+#: view/common/advanced-search/mapping-item-geographic-location.phtml:17
+msgid "Miles"
+msgstr "Милі"
+
+#: view/common/resource-page-block-layout/item-sets.phtml:21
+msgid "Item Sets"
+msgstr "Набори елементів"
+
+#: view/common/resource-values.phtml:160
+msgid "Item"
+msgstr "Елемент"
+
+#: view/common/resource-values.phtml:162
+msgid "Item Set"
+msgstr "Набір елементів"
+
+#: view/common/linked-resources.phtml:64
+msgid "Linked Resources"
+msgstr "Пов’язані ресурси"
+
+#: view/common/linked-resources.phtml:76
+msgid "Filter by resource type and property:"
+msgstr "Фільтрувати за типом ресурсу та властивістю:"
+
+#: view/common/linked-resources.phtml:196
+msgid "No linked resources found."
+msgstr "Пов’язаних ресурсів не знайдено."
+
+#: view/common/linked-resources.phtml:100
+msgid "%s with \"%s: %s\""
+msgstr "%s з \"%s: %s\""
+
+#: view/common/resource-page-block-layout/linked-resources.phtml:31
+msgid ""
+"This item has linked resources. Please view them in the standard interface."
+msgstr ""
+"Цей елемент має посилання на ресурси. Перегляньте їх у стандартному "
+"інтерфейсі."
+
+msgid "Browse Items"
+msgstr "Огляд Елементів"
+
+msgid "Explore our collection of items"
+msgstr "Ознайомтеся з нашою колекцією елементів"
+
+msgid "%s items"
+msgstr "%d елементів"
+
+msgid "Search items..."
+msgstr "Пошук елементів..."
+
+msgid "Items per page"
+msgstr "Елементів на сторінкці"
+
+msgid "%d Media file"
+msgstr "%d Медіафайлів"
+
+msgid "Download"
+msgstr "Завантажити"
+
+msgid "Back to Item"
+msgstr "Повернутися до Елементу"
+
+msgid "Download file"
+msgstr "Завантажити файл"
+
+msgid "Media Information"
+msgstr "Інформація про медіафайл"
+
+msgid "File size"
+msgstr "Розмір файлу"
+
+msgid "Added"
+msgstr "Додано"
+
+msgid "Parent Item"
+msgstr "Батьківський Елемент"
+
+msgid "View Item"
+msgstr "Перегляд Елементу"
+
+msgid "Advanced Item Search"
+msgstr "Розширений пошук Елементів"
+
+msgid "Search for items using detailed criteria"
+msgstr "Пошук елементів за допомогою детальних критеріїв"
+
+msgid "Search Tips"
+msgstr "Поради щодо пошуку"
+
+msgid "Use multiple criteria to narrow your search"
+msgstr "Використовуйте кілька критеріїв, щоб звузити пошук"
+
+msgid "Leave fields empty to exclude them from search"
+msgstr "Залиште поля порожніми, щоб виключити їх з пошуку"
+
+msgid "Use wildcards (*) for partial matches"
+msgstr "Використовуйте символи підстановки (*) для часткових збігів"
+
+msgid "Search Options"
+msgstr "Параметри пошуку"
+
+msgid "Search by property values"
+msgstr "Пошук за значеннями властивостей"
+
+msgid "Filter by item sets"
+msgstr "Фільтрувати за наборами елементів"
+
+msgid "Select resource classes"
+msgstr "Виберіть класи ресурсів"
+
+msgid "The email address you entered is not registered in the system"
+msgstr "Введена Вами електронна пошта не зареєстрована в системі"
+
+msgid "Filter…"
+msgstr "Фільтр…"
+
+msgid "[any property]"
+msgstr "[будь-яка властивість]"
+
+msgid "[Any Property]"
+msgstr "[Будь-яка Властивість]"

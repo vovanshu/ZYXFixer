@@ -1,0 +1,13 @@
+.autocomplete-suggestions {
+    background-color: white;
+    box-shadow: 0 0 0 1px #dfdfdf;
+
+    .autocomplete-suggestion {
+        padding: 0px 5px;
+    }
+
+    .autocomplete-suggestion:hover {
+        background-color: #676767;;
+        color: white;
+    }
+}

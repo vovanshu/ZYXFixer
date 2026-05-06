@@ -1,0 +1,191 @@
+<?php declare(strict_types=1);
+
+namespace ZYXFixer;
+
+use Laminas\EventManager\SharedEventManagerInterface;
+use Laminas\ServiceManager\ServiceLocatorInterface;
+use Laminas\EventManager\Event;
+// use Laminas\Mvc\Controller\AbstractController;
+// use Laminas\View\Renderer\PhpRenderer;
+// use Laminas\ModuleManager\ModuleManager;
+use Laminas\Mvc\MvcEvent;
+// use Laminas\Permissions\Acl\Assertion\AssertionAggregate;
+use Omeka\Module\AbstractModule;
+// use Omeka\Entity\Job;
+
+class Module extends AbstractModule
+{
+
+    const NAMESPACE = __NAMESPACE__;
+
+    public function getConfig()
+    {
+        return include __DIR__.'/config/module.config.php';
+    }
+
+    public function onBootstrap(MvcEvent $event): void
+    {
+
+        parent::onBootstrap($event);
+        // $this->addDefAclRules();
+
+    }
+
+
+    /**
+     * Add ACL rules for this module.
+     */
+
+     protected function addDefAclRules()
+     {
+
+        // $acl = $this->getServiceLocator()->get('Omeka\Acl');
+
+        // $acl
+        //     ->allow(
+        //         [
+        //             \Omeka\Permissions\Acl::ROLE_GLOBAL_ADMIN,
+        //             \Omeka\Permissions\Acl::ROLE_SITE_ADMIN
+        //         ],
+        //         [
+        //             'Omeka\Controller\Admin\Vocabulary',
+        //             'Omeka\Controller\Admin\Property',
+        //             'Omeka\Controller\Admin\ResourceClass',
+        //         ],
+        //         [
+        //             'browse', 'show-details', 'properties', 'classes', 'add', 'edit', 'delete', 'delete-confirm'
+        //         ]
+        //     );
+
+    }
+
+    public function install(ServiceLocatorInterface $services)
+    {
+    }
+
+    public function uninstall(ServiceLocatorInterface $services)
+    {
+    }
+
+    public function attachListeners(SharedEventManagerInterface $sharedEventManager): void
+    {
+
+        $sharedEventManager->attach(
+            'Omeka\Api\Adapter\UserAdapter',
+            'api.search.query',
+            [$this, 'fixUserSearchQuery'],
+            -1000
+        );
+
+        $sharedEventManager->attach(
+            'Omeka\Api\Adapter\ItemAdapter',
+            'api.hydrate.pre',
+            [$this, 'fixOnHydrateItems']
+        );
+
+        $sharedEventManager->attach(
+            '*',
+            'view.layout',
+            [$this, 'fixViewLayout'],
+            -1111
+        );
+    }
+
+    public function fixUserSearchQuery(Event $event)
+    {
+
+        if($this->getConf('fixing-user-searchs-query')){
+            $ADMIN = False;
+            $routeMatch = $this->getServiceLocator()->get('Application')->getMvcEvent()->getRouteMatch();
+            if(!empty($routeMatch) && is_object($routeMatch) && method_exists($routeMatch, 'getParam')){
+                // $controller = $routeMatch->getParam('__CONTROLLER__');
+                $ADMIN = $routeMatch->getParam('__ADMIN__');
+            }
+            if($ADMIN){
+                $qb = $event->getParam('queryBuilder');
+                $request = $event->getParam('request');
+                $query = $request->getContent();
+                $entityAlias = $qb->getRootAlias();
+                if (!empty($query['email'])) {
+                    $qb->orWhere($qb->expr()->like($entityAlias . '.email', $qb->createNamedParameter($query['email'])));
+                }
+                if (!empty($query['name'])) {
+                    $qb->orWhere($qb->expr()->like($entityAlias . '.name', $qb->createNamedParameter($query['name'])));
+                }
+            }
+        }
+
+    }
+
+    public function fixOnHydrateItems(Event $event)
+    {
+
+        if($this->getConf('fixing-owner-media-onupdate-item')){
+            $request = $event->getParam('request');
+            $entity = $event->getParam('entity');
+            $data = $request->getContent();
+            if(!empty($data['o:owner']['o:id'])){
+                $owner_id = $data['o:owner']['o:id'];
+                foreach ($entity->getMedia() as $media) {
+                    if($media->getOwner()->getId() !== $owner_id){
+                        $this->setOwnerMedia($media->getId(), $owner_id);
+                    }
+                }
+            }
+        }
+
+    }
+
+    private function setOwnerMedia($media_id, $owner_id)
+    {
+
+        $connection = $this->getServiceLocator()->get('Omeka\Connection');
+        $connection->executeQuery('UPDATE `resource` SET `owner_id` = '.$owner_id.' WHERE `id` = '.$media_id.';');
+
+    }
+
+    public function fixViewLayout(Event $event): void
+    {
+
+        if($this->getConf('fixing-stylesheet')){
+            $view = $event->getTarget();
+            $params = $view->params()->fromRoute();
+
+            $controller = False;
+            $action = False;
+
+            if(!empty($params['__CONTROLLER__'])){
+                $controller = $params['__CONTROLLER__'];
+            }elseif(!empty($params['controller'])){
+                $controller = $params['controller'];
+            }
+            if(!empty($params['action'])){
+                $action = $params['action'];
+            }
+
+            if(!empty($params['__ADMIN__'])){
+
+                if(in_array($controller, ['item', 'item-set']) && in_array($action, ['add', 'edit'])){
+                    $view->headLink()->appendStylesheet($view->assetUrl('css/fixing-stylesheet.css', 'ZYXFixer'));
+                }
+
+            }
+        }
+
+    }
+
+    private function getConf($name)
+    {
+
+        $configs = $this->getServiceLocator()->get('Config');
+        if(!empty($configs['ZYXFixer'])){
+            $config = $configs['ZYXFixer'];
+            if(isset($config[$name])){
+                return $config[$name];
+            }            
+        }
+        return False;
+
+    }
+
+}
