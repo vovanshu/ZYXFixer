@@ -16,7 +16,7 @@ use Omeka\Module\AbstractModule;
 class Module extends AbstractModule
 {
 
-    const NAMESPACE = __NAMESPACE__;
+    // const NAMESPACE = __NAMESPACE__;
 
     public function getConfig()
     {
@@ -89,6 +89,14 @@ class Module extends AbstractModule
             [$this, 'fixViewLayout'],
             -1111
         );
+
+        $sharedEventManager->attach(
+            \Omeka\Form\SettingForm::class,
+            'form.add_input_filters',
+            [$this, 'fixSettingsFilters'],
+            -1111
+        );
+
     }
 
     public function fixUserSearchQuery(Event $event)
@@ -171,6 +179,25 @@ class Module extends AbstractModule
 
             }
         }
+
+    }
+
+    public function fixSettingsFilters(Event $event): void
+    {
+
+        $inputFilter = $event->getParam('inputFilter');
+
+        // $inputFilter->get('editing')->add([
+        //     'name' => 'easyadmin_quick_template',
+        //     'required' => false,
+        //     'allow_empty' => true,
+        // ]);
+                    
+        $inputFilter->add([
+            'name' => 'easyadmin_quick_template',
+            'required' => false,
+            'allow_empty' => true,
+        ]);
 
     }
 

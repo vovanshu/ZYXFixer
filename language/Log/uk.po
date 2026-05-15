@@ -1,0 +1,365 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-30 00:00+0000\n"
+"PO-Revision-Date: 2025-08-31 19:32+0300\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2\n"
+"Last-Translator: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Language: uk\n"
+
+#: data/scripts/upgrade.php:38 Module.php:96
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Модуль %1$s слід оновити до версії %2$s або пізнішої."
+
+#: Module.php:128
+msgid ""
+"Logging is not active by default in Omeka. This module overrides option "
+"[logger][log]."
+msgstr ""
+"Ведення журналу за замовчуванням в Omeka не активоване. Цей модуль "
+"перевизначає опцію [logger][log]."
+
+#: Module.php:129
+msgid ""
+"You may need to update the file config/local.config.php, in particular to "
+"set the default level of severity."
+msgstr ""
+"Можливо, вам знадобиться оновити файл config/local.config.php, зокрема, щоб "
+"встановити рівень важливості за замовчуванням."
+
+#: Module.php:131
+msgid "See examples of config in the {link}readme{link_end}."
+msgstr "Дивіться приклади конфігурації у файлі {link}readme{link_end}."
+
+#: src/ColumnType/Job.php:68 view/log/admin/log/show-details.phtml:82
+msgid "Parameters"
+msgstr "Параметри"
+
+#: src/ColumnType/Job.php:83 view/log/admin/log/show-details.phtml:33
+#: view/omeka/admin/job/browse.phtml:31 view/omeka/admin/job/show.phtml:56
+msgid "Warning: The system state may not be reliable on some servers."
+msgstr "Попередження: Стан системи може бути ненадійним на деяких серверах."
+
+#: src/View/Helper/LogSearchFilters.php:55
+msgid "Message contains"
+msgstr "Повідомлення містить"
+
+#: src/View/Helper/LogSearchFilters.php:61
+#: view/log/admin/log/show-details.phtml:46
+msgid "Reference"
+msgstr "Довідка"
+
+#: src/View/Helper/LogSearchFilters.php:67
+#: src/View/Helper/LogSearchFilters.php:72
+#: src/View/Helper/LogSearchFilters.php:78
+#: view/log/admin/log/show-details.phtml:40
+msgid "Severity"
+msgstr "Важливість"
+
+#: src/View/Helper/LogSearchFilters.php:95
+#: view/log/admin/log/show-details.phtml:90
+msgid "Job"
+msgstr "Завдання"
+
+#: src/View/Helper/LogSearchFilters.php:99
+msgid "Unknown job"
+msgstr "Не відоме завдання"
+
+#: view/log/admin/log/browse.phtml:35
+msgid "Logs"
+msgstr "Журнали"
+
+#: view/log/admin/log/browse.phtml:41
+msgid "Quick filter"
+msgstr "Швидкий фільтр"
+
+#: view/log/admin/log/browse.phtml:76 view/log/admin/log/show-details.phtml:97
+msgid "Message"
+msgstr "Повідомлення"
+
+#: view/log/admin/log/browse.phtml:106
+msgid "Full log"
+msgstr "Повний журнал"
+
+#: view/log/admin/log/browse.phtml:156 view/log/admin/log/browse.phtml:174
+msgid "Delete logs"
+msgstr "Видалити журнали"
+
+#: view/log/admin/log/browse.phtml:157
+msgid "Are you sure you would like to delete the selected logs?"
+msgstr "Ви впевнені, що хочете видалити вибрані журнали?"
+
+#: view/log/admin/log/browse.phtml:159 view/log/admin/log/browse.phtml:177
+#, php-format
+msgid "%s: this action will permanently delete %s logs and cannot be undone."
+msgstr "%s: ця дія назавжди видалить %s журналів і не може бути скасована."
+
+#: view/log/admin/log/browse.phtml:175
+msgid "Are you sure you would like to delete all logs of this result?"
+msgstr "Ви впевнені, що хочете видалити всі журнали цього результату?"
+
+#: view/log/admin/log/browse.phtml:192
+msgid "Omeka could not find any logs, or they are saved in another place."
+msgstr ""
+"Омека не зміг знайти жодних журналів, або вони збережені в іншому місці."
+
+#: view/log/admin/log/browse.phtml:204
+msgid "Search logs"
+msgstr "Пошук журналів"
+
+#: view/log/admin/log/show-details.phtml:38
+#, php-format
+msgid "Log #%d on %s"
+msgstr "Журнал  #%d на %s"
+
+#: view/log/admin/log/show-details.phtml:59
+#, php-format
+msgid "Job #%d"
+msgstr "Завдання #%d"
+
+#: view/log/admin/log/show-details.phtml:62
+msgid "Status:"
+msgstr "Статус:"
+
+#: view/log/admin/log/show-details.phtml:69
+msgid "System state:"
+msgstr "Стан системи:"
+
+#: view/log/admin/log/show-details.phtml:76
+#, php-format
+msgid "Started at %s"
+msgstr "Розпочато о %s"
+
+#: view/log/admin/log/show-details.phtml:79
+#, php-format
+msgid "Ended at %s"
+msgstr "Закінчилося о %s"
+
+#: view/omeka/admin/job/browse.phtml:66
+msgid "Id (Params)"
+msgstr "Id (Параметри)"
+
+#: view/omeka/admin/job/browse.phtml:67 view/omeka/admin/job/show.phtml:81
+msgid "System state"
+msgstr "Стан системи"
+
+#: view/omeka/admin/job/browse.phtml:71
+msgid "Status (Log)"
+msgstr "Статус (Журнал)"
+
+#: view/omeka/admin/job/show.phtml:37
+msgid "[undefined]"
+msgstr "[невизначено]"
+
+#: view/omeka/admin/job/show.phtml:90
+msgid "Progress"
+msgstr "Прогрес"
+
+#: view/omeka/admin/job/show.phtml:133
+msgid "Log (database)"
+msgstr "Журнал (база даних)"
+
+#: view/omeka/admin/job/show.phtml:137
+#, php-format
+msgid "View log (%d results)"
+msgstr "Переглянути журнал (%d результатів)"
+
+#: data/scripts/upgrade.php:48 Module.php:115
+msgid ""
+"The library is not compatible with the version of php on the server. Run "
+"\"composer upgrade\" on the command line or load a version for php ≥ 8.2."
+msgstr ""
+"Бібліотека несумісна з версією PHP на сервері. Запустіть команду \"composer "
+"upgrade\" у командному рядку або завантажте версію для PHP ≥ 8.2."
+
+#: data/scripts/upgrade.php:114
+msgid ""
+"Support of the third party service Sentry was moved to a separate module, "
+"{link}Log Sentry{link_end}."
+msgstr ""
+"Підтримку стороннього сервісу Sentry перенесено до окремого модуля {link}Log "
+"Sentry{link_end}."
+
+#: Module.php:106
+msgid ""
+"The libraries are not installed. Run \"composer install\" on the command "
+"line or load a version with libraries included."
+msgstr ""
+"Бібліотеки не встановлено. Запустіть команду \"composer install\" у "
+"командному рядку або завантажте версію з бібліотеками, що вже входять до "
+"комплекту."
+
+#: src/View/Helper/LogSearchFilters.php:33
+#: src/Api/Representation/LogRepresentation.php:72
+msgid "emergency"
+msgstr "аварійний"
+
+#: src/View/Helper/LogSearchFilters.php:34
+#: src/Api/Representation/LogRepresentation.php:73
+msgid "alert"
+msgstr "тривога"
+
+#: src/View/Helper/LogSearchFilters.php:35
+#: src/Api/Representation/LogRepresentation.php:74
+msgid "critical"
+msgstr "критичний"
+
+#: src/View/Helper/LogSearchFilters.php:37
+#: src/Api/Representation/LogRepresentation.php:76
+msgid "warning"
+msgstr "попредження"
+
+#: src/View/Helper/LogSearchFilters.php:38
+#: src/Api/Representation/LogRepresentation.php:77
+msgid "notice"
+msgstr "повідомлення"
+
+#: src/View/Helper/LogSearchFilters.php:39
+#: src/Api/Representation/LogRepresentation.php:78
+msgid "info"
+msgstr "інформація"
+
+#: src/View/Helper/LogSearchFilters.php:40
+#: src/Api/Representation/LogRepresentation.php:79
+msgid "debug"
+msgstr "відладка"
+
+#: src/Job/DispatchStrategy/Synchronous.php:48
+msgid ""
+"Fatal error: {message}\n"
+"in {file} on line {line}"
+msgstr ""
+"Фатальна помилка: {message}\n"
+"у {file} на рядку {line}"
+
+#: src/Job/DispatchStrategy/Synchronous.php:76
+msgid ""
+"Warning: {message}\n"
+"in {file} on line {line}"
+msgstr ""
+"Попередження: {message}\n"
+"у {file} на рядку {line}"
+
+#: src/Form/QuickSearchForm.php:28
+msgid "Emergency"
+msgstr "Аварійний"
+
+#: src/Form/QuickSearchForm.php:29
+msgid "Alert"
+msgstr "Тривога"
+
+#: src/Form/QuickSearchForm.php:30
+msgid "Critical"
+msgstr "Критичний"
+
+#: src/Form/QuickSearchForm.php:33
+msgid "Notice"
+msgstr "Повідомлення"
+
+#: src/Form/QuickSearchForm.php:35
+msgid "Debug"
+msgstr "Відладка"
+
+#: src/Form/QuickSearchForm.php:43
+msgid "Minimum severity"
+msgstr "Мінімальна важливість"
+
+#: src/Form/QuickSearchForm.php:50
+msgid "Select minimum severity…"
+msgstr "Виберіть мінімальну важливість..."
+
+#: src/Form/QuickSearchForm.php:57
+msgid "Maximum severity"
+msgstr "Максимальна важливість"
+
+#: src/Form/QuickSearchForm.php:64
+msgid "Select maximum severity…"
+msgstr "Виберіть максимальну важливість..."
+
+#: src/Form/QuickSearchForm.php:76
+msgid "Set a date with optional comparator…"
+msgstr "Вкажіть дату за допомогою додаткового порівняння…"
+
+#: src/Form/QuickSearchForm.php:88
+msgid "Set a reference…"
+msgstr "Вкажіть посилання…"
+
+#: src/Form/QuickSearchForm.php:100
+msgid "Set a job id…"
+msgstr "Вкажіть id завдання..."
+
+#: src/Form/QuickSearchForm.php:132
+msgid "User by id"
+msgstr "Користувач за id"
+
+#: src/Form/QuickSearchForm.php:144
+msgid "Untranslated message"
+msgstr "Неперекладене повідомлення"
+
+#: src/Form/QuickSearchForm.php:148 src/Form/QuickSearchForm.php:160
+msgid "Set an untranslated string…"
+msgstr "Встановити неперекладений рядок…"
+
+#: src/Form/QuickSearchForm.php:156
+msgid "Not in untranslated message"
+msgstr "Не в неперекладеному повідомленні"
+
+#: src/ColumnType/Id.php:10 config/module.config.php:292
+msgid "Id"
+msgstr "Id"
+
+#: src/Controller/Admin/LogController.php:68
+msgid ""
+"The logger is currently disabled for database. Check config/local.config.php."
+msgstr ""
+"Логер наразі вимкнено для бази даних. Перевірте config/local.config.php."
+
+#: src/Controller/Admin/LogController.php:103
+msgid "log"
+msgstr "журнал"
+
+#: src/Controller/Admin/LogController.php:121
+msgid "Log successfully deleted"
+msgstr "Журнал успішно видалено"
+
+#: src/Controller/Admin/LogController.php:123
+#: src/Controller/Admin/LogController.php:155
+msgid "An error occured during deletion of logs"
+msgstr "Під час видалення журналів сталася помилка"
+
+#: src/Controller/Admin/LogController.php:144
+msgid "You must select at least one log to batch delete."
+msgstr "Ви повинні вибрати принаймні один журнал для пакетного видалення."
+
+#: src/Controller/Admin/LogController.php:153
+msgid "Logs successfully deleted"
+msgstr "Журнали успішно видалено"
+
+#: src/Controller/Admin/LogController.php:192
+msgid ""
+"Deleting logs in background (<a href=\"{job_url}\">job #{job_id}</a>). This "
+"may take a while."
+msgstr ""
+"Видалення журналів у фоновому режимі (<a href=\"{job_url}\">завдання "
+"#{job_id</a>). Це може зайняти деякий час."
+
+#: src/Service/LoggerFactory.php:54
+msgid "[Omeka S] File logging disabled: not writeable."
+msgstr "[Omeka S] Реєстрація файлів вимкнена: неможливе записування."
+
+#: src/Service/LoggerFactory.php:73 src/Service/LoggerDbFactory.php:30
+msgid "[Omeka S] Database logging disabled: wrong config."
+msgstr "[Omeka S] Реєстрація бази даних вимкнена: неправильна конфігурація."
