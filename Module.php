@@ -41,12 +41,12 @@ class Module extends AbstractModule
      {
 
         $acl = $this->getServiceLocator()->get('Omeka\Acl');
-        $acl->allow(
-            null,
-            [
-                'ZYXFixer\Api\Adapter\ItemAdapter'
-            ]
-        );
+        // $acl->allow(
+        //     null,
+        //     [
+        //         'ZYXFixer\Api\Adapter\ItemAdapter'
+        //     ]
+        // );
         
 
         // $acl
