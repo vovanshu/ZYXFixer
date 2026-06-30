@@ -3,16 +3,16 @@
 namespace ZYXFixer;
 
 return [
-    // 'api_adapters' => [
-    //     'invokables' => [
-    //         'itemsFixed' => Api\Adapter\ItemAdapter::class,
-    //     ],
-    //     'delegators' => [
-    //         'Omeka\Api\Adapter\ItemAdapter' => [
-    //             Service\Delegator\ItemAdapterDelegatorFactory::class,
-    //         ],
-    //     ],
-    // ],
+    'api_adapters' => [
+        // 'invokables' => [
+        //     'itemsFixed' => Api\Adapter\ItemAdapter::class,
+        // ],
+        // 'delegators' => [
+        //     'Omeka\Api\Adapter\ItemAdapter' => [
+        //         Service\Delegator\ItemAdapterDelegatorFactory::class,
+        //     ],
+        // ],
+    ],
     'view_manager' => [
         'template_path_stack' => [
             // dirname(__DIR__) . '/view/advanced-search-properties',
@@ -65,21 +65,21 @@ return [
         //     ],
         // ],
     ],
-    'navigation' => [
-        // 'AdminModule' => [ // Fix resource object
-        //     'reference' => [
-        //         'label' => 'References', // @translate
-        //         'route' => 'admin/reference',
-        //         'resource' => 'Reference\Controller\Admin\ReferenceController',
-        //         'privilege' => 'browse',
-        //         'class' => 'o-icon- fa-sort-alpha-down',
-        //     ],
-        // ],
-    ],
+    // 'navigation' => [
+    //     'AdminModule' => [ // Fix resource object
+    //         'reference' => [
+    //             'label' => 'References', // @translate
+    //             'route' => 'admin/reference',
+    //             'resource' => 'Reference\Controller\Admin\ReferenceController',
+    //             'privilege' => 'browse',
+    //             'class' => 'o-icon- fa-sort-alpha-down',
+    //         ],
+    //     ],
+    // ],
     'ZYXFixer' => [
-        'fixing-user-searchs-query' => True,
-        'fixing-owner-media-onupdate-item' => True,
-        'fixing-stylesheet' => True, // Add your stylesheet
+        'fixing-user-searchs-query' => False,
+        'fixing-owner-media-onupdate-item' => False,
+        'fixing-stylesheet' => False, // Add your stylesheet
     ],
     'oaipmh_harvester_maps' => [
         'invokables' => [ // Add Harvester Map

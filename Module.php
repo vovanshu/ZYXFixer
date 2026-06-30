@@ -41,13 +41,17 @@ class Module extends AbstractModule
      {
 
         $acl = $this->getServiceLocator()->get('Omeka\Acl');
-        // $acl->allow(
-        //     null,
-        //     [
-        //         'ZYXFixer\Api\Adapter\ItemAdapter'
-        //     ]
-        // );
         
+        $configs = $this->getConfigs();
+
+        if(!empty($configs['api_adapters']['invokables']['itemsFixed']) && $configs['api_adapters']['invokables']['itemsFixed'] == 'ZYXFixer\Api\Adapter\ItemAdapter'){
+            $acl->allow(
+                null,
+                [
+                    'ZYXFixer\Api\Adapter\ItemAdapter'
+                ]
+            );
+        }
 
         // $acl
         //     ->allow(
@@ -219,7 +223,7 @@ class Module extends AbstractModule
     private function getConf($name)
     {
 
-        $configs = $this->getServiceLocator()->get('Config');
+        $configs = $this->getConfigs();
         if(!empty($configs['ZYXFixer'])){
             $config = $configs['ZYXFixer'];
             if(isset($config[$name])){
@@ -227,6 +231,13 @@ class Module extends AbstractModule
             }            
         }
         return False;
+
+    }
+
+    private function getConfigs()
+    {
+
+        return $this->getServiceLocator()->get('Config');
 
     }
 
