@@ -2,6 +2,7 @@
 
 namespace ZYXFixer;
 
+// include_once __DIR__. '/src/Api/Adapter/ItemAdapter.php';
 use Laminas\EventManager\SharedEventManagerInterface;
 use Laminas\ServiceManager\ServiceLocatorInterface;
 use Laminas\EventManager\Event;
@@ -27,7 +28,7 @@ class Module extends AbstractModule
     {
 
         parent::onBootstrap($event);
-        // $this->addDefAclRules();
+        $this->addDefAclRules();
 
     }
 
@@ -39,7 +40,14 @@ class Module extends AbstractModule
      protected function addDefAclRules()
      {
 
-        // $acl = $this->getServiceLocator()->get('Omeka\Acl');
+        $acl = $this->getServiceLocator()->get('Omeka\Acl');
+        $acl->allow(
+            null,
+            [
+                'ZYXFixer\Api\Adapter\ItemAdapter'
+            ]
+        );
+        
 
         // $acl
         //     ->allow(
@@ -95,6 +103,13 @@ class Module extends AbstractModule
             'form.add_input_filters',
             [$this, 'fixSettingsFilters'],
             -1111
+        );
+
+        $sharedEventManager->attach(
+            \Omeka\Api\Representation\ValueRepresentation::class,
+            'rep.value.html',
+            [$this, 'handleRepresentationValueHtml'],
+            -1000
         );
 
     }
@@ -213,6 +228,55 @@ class Module extends AbstractModule
         }
         return False;
 
+    }
+
+    /**
+     * Convert selected property values to its title.
+     *
+     * @todo Factorize handleRepresentationValueHtml().
+     *
+     * Compatible with the converted value to a link of the following modules:
+     * 
+     * Advanced Resource Template 3.4.43
+     * Metadata Browse 1.6.0
+     * 
+     */
+    public function handleRepresentationValueHtml(Event $event): void
+    {
+
+        $services = $this->getServiceLocator();
+        $status = $services->get('Omeka\Status');
+        $apiManager = $services->get('Omeka\ApiManager');
+        $isSite = $status->isSiteRequest();
+        $isAdmin = $status->isAdminRequest();
+        if (!$isSite && !$isAdmin) {
+            return;
+        }
+        $value = $event->getTarget();
+        $type = $value->type();
+        if(!empty($type) && stripos($type, 'customvocab') !== False){
+            $rc = explode(':', $type);
+            if(!empty($rc[1])){
+                $customvocabID = $rc[1];
+                $response = $apiManager->read('custom_vocabs', $customvocabID);
+                if(!empty($response)){
+                    $listValues = $response->getContent()->listValues();
+                    $val = (string) $value->value();
+                    if(!empty($listValues) && !empty($val) && !empty($listValues[$val])){
+                        $html = $event->getParam('html');
+                        if(stripos($html, '</a>') !== False){
+                            $need[] = '/(>.+<\/a>)/i';
+                            $replace[] = '>'.$listValues[$val].'</a>';
+                        }else{
+                            $need[] = '/'.$val.'/i';
+                            $replace[] = $listValues[$val];
+                        }
+                        $html = preg_replace($need, $replace, $html);
+                        $event->setParam('html', $html);
+                    }
+                }
+            }
+        }       
     }
 
 }

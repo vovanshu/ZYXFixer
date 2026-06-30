@@ -1,0 +1,782 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Відсутня необхідна залежність. Неможливо виконати оновлення."
+
+msgid "Some features require the module  to be upgraded to version  or later."
+msgstr "Для роботи деяких функцій необхідно оновити модуль до версії  або новішої."
+
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Модуль %1$s необхідно оновити до версії %2$s або новішої."
+
+msgid ""
+"The module Mapper is recommended for autofiller features (IdRef, Geonames, etc.) and for "
+"automatic values."
+msgstr ""
+"Для функцій автозаповнення (IdRef, Geonames тощо) та автоматичних значень рекомендується "
+"модуль Mapper."
+
+msgid "Browse %1$d %2$s"
+msgstr "Переглянути %1$d %2$s"
+
+msgid "Add new %s"
+msgstr "Додати новий %s"
+
+msgid "Apply template to resources"
+msgstr "Застосувати шаблон до ресурсів"
+
+msgid "Resources for this template"
+msgstr "Ресурси для цього шаблону"
+
+msgid "Items: %d"
+msgstr "Елементи: %d"
+
+msgid "Item sets: %d"
+msgstr "Набори елементів: %d"
+
+msgid "Media: %d"
+msgstr "Медіа: %d"
+
+msgid "This template is used by %d resources."
+msgstr "Цей шаблон використовується %d ресурсами."
+
+msgid "Apply changes to existing resources?"
+msgstr "Застосувати зміни до наявних ресурсів?"
+
+msgid "Search this value"
+msgstr "Шукати це значення"
+
+msgid "Show this item"
+msgstr "Показати цей елемент"
+
+msgid "Show this media"
+msgstr "Показати цей медіаресурс"
+
+msgid "Show this item set"
+msgstr "Показати цей набір елементів"
+
+msgid "Show this digital object"
+msgstr "Показати цей цифровий об’єкт"
+
+msgid "Show this resource"
+msgstr "Показати цей ресурс"
+
+msgid "Open this external uri in a new tab"
+msgstr "Відкрити цей зовнішній URI у новій вкладці"
+
+msgid "This template is used by %s resources."
+msgstr "Цей шаблон використовується %s ресурсами."
+
+msgid "Apply the fixes below"
+msgstr "Застосувати наведені нижче виправлення"
+
+msgid "Add missing default values"
+msgstr "Додати відсутні значення за замовчуванням"
+
+msgid "Recalculate automatic values"
+msgstr "Перерахувати автоматичні значення"
+
+msgid "Truncate values exceeding max length"
+msgstr "Скоротити значення, що перевищують максимальну довжину"
+
+msgid "Remove values exceeding max count"
+msgstr "Видалити значення, що перевищують максимальну кількість"
+
+msgid "Fix visibility (public/private)"
+msgstr "Виправити видимість (публічний/приватний)"
+
+msgid "Fix wrong data types when possible"
+msgstr "Виправити некоректні типи даних, якщо можливо"
+
+msgid "Remove values of properties not in template"
+msgstr "Видалити значення властивостей, відсутніх у шаблоні"
+
+msgid "Audit"
+msgstr "Аудит"
+
+msgid "Apply fixes"
+msgstr "Застосувати виправлення"
+
+msgid "Other metadata"
+msgstr "Інші метадані"
+
+msgid "Template settings"
+msgstr "Налаштування шаблону"
+
+msgid "Default language?"
+msgstr "Мова за замовчуванням?"
+
+msgid "No data type"
+msgstr "Без типу даних"
+
+msgid "Max: %d"
+msgstr "Макс.: %d"
+
+msgid "Min: %d"
+msgstr "Мін.: %d"
+
+msgid "Card: %s"
+msgstr "Картка: %s"
+
+msgid "Browse %d items"
+msgstr "Переглянути %d елементів"
+
+msgid "Browse %d item sets"
+msgstr "Переглянути %d наборів елементів"
+
+msgid "Browse %d media"
+msgstr "Переглянути %d медіаресурсів"
+
+msgid "New resource"
+msgstr "Новий ресурс"
+
+msgid "As csv"
+msgstr "Як CSV"
+
+msgid "As tsv"
+msgstr "Як TSV"
+
+msgid "As json"
+msgstr "Як JSON"
+
+msgid "Apply to resources"
+msgstr "Застосувати до ресурсів"
+
+msgid "Other settings"
+msgstr "Інші налаштування"
+
+msgid "Advanced settings"
+msgstr "Розширені налаштування"
+
+msgid "Table of labels"
+msgstr "Таблиця міток"
+
+msgid "Select resource templates above to compare their labels."
+msgstr "Виберіть шаблони ресурсів вище для порівняння їхніх міток."
+
+msgid "New settings were added to the resource templates."
+msgstr "До шаблонів ресурсів додано нові налаштування."
+
+msgid ""
+"Values are now validated against settings in all cases, included background or direct api "
+"process."
+msgstr ""
+"Тепер значення перевіряються відповідно до налаштувань у всіх випадках, включаючи фонові "
+"процеси та прямі API-запити."
+
+msgid "New settings were added to the template."
+msgstr "До шаблону додано нові налаштування."
+
+msgid "New settings were added to the main settings to simplify resource form."
+msgstr "До основних налаштувань додано нові параметри для спрощення форми ресурсу."
+
+msgid "It’s now possible to group a long list of template properties."
+msgstr "Тепер можна групувати довгі списки властивостей шаблону."
+
+msgid "It’s now possible to set a control input for literal values."
+msgstr "Тепер можна задавати елемент введення для літеральних значень."
+
+msgid ""
+"It’s now possible to set a custom vocab open, so the user can complete the authority list "
+"when filiing data for a resource."
+msgstr ""
+"Тепер можна відкривати користувацький словник, щоб користувач міг доповнювати авторитетний "
+"список під час заповнення даних ресурсу."
+
+msgid "A new template setting allows to set fallbacks properties for title."
+msgstr "Нове налаштування шаблону дозволяє визначати резервні властивості для заголовка."
+
+msgid ""
+"The autofiller feature has been moved to module {link}Mapper{link_end}. Please install and "
+"activate it before upgrading, then run the upgrade again."
+msgstr ""
+"Функцію автозаповнення перенесено до модуля {link}Mapper{link_end}. Будь ласка, встановіть "
+"і активуйте його перед оновленням, а потім повторно запустіть оновлення."
+
+msgid ""
+"The autofiller feature has been moved to module {link}Mapper{link_end}. Default autofillers "
+"(IdRef, Geonames) are available there."
+msgstr ""
+"Функцію автозаповнення перенесено до модуля {link}Mapper{link_end}. Там доступні стандартні "
+"засоби автозаповнення (IdRef, Geonames)."
+
+msgid "Could not migrate autofiller \"{label}\": {error}"
+msgstr "Не вдалося мігрувати засіб автозаповнення \"{label}\": {error}"
+
+msgid ""
+"{count} custom autofillers have been migrated to module Mapper. Check them in {link}Mapper "
+"admin{link_end}."
+msgstr ""
+"{count} користувацьких засобів автозаповнення було мігровано до модуля Mapper. Перевірте їх "
+"у {link}панелі керування Mapper{link_end}."
+
+msgid ""
+"{count} templates use autofillers. You may need to update their configuration to reference "
+"Mapper mappings."
+msgstr ""
+"{count} шаблонів використовують автозаповнення. Можливо, потрібно оновити їхню конфігурацію "
+"для використання зіставлень Mapper."
+
+msgid ""
+"The automatic values feature now requires module {link}Mapper{link_end}. The following "
+"templates use automatic values and need migration: {templates}. Please install and activate "
+"Mapper before upgrading."
+msgstr ""
+"Функція автоматичних значень тепер потребує модуль {link}Mapper{link_end}. Наступні шаблони "
+"використовують автоматичні значення та потребують міграції: {templates}. Будь ласка, "
+"встановіть і активуйте Mapper перед оновленням."
+
+msgid "Automatic values format migrated to Mapper format for {count} templates: {templates}."
+msgstr ""
+"Формат автоматичних значень мігровано до формату Mapper для {count} шаблонів: {templates}."
+
+msgid ""
+"For accessibility, the heading level of metadata groups in the resource view changed from "
+"h4 to h3. Check your theme if needed."
+msgstr ""
+"Для покращення доступності рівень заголовків груп метаданих у перегляді ресурсу змінено з "
+"h4 на h3. За потреби перевірте свою тему оформлення."
+
+msgid "This template cannot be used for this resource."
+msgstr "Цей шаблон не може бути використаний для цього ресурсу."
+
+msgid "A class is required."
+msgstr "Необхідно вказати клас."
+
+msgid "The minimum number of files or medias is {min}."
+msgstr "Мінімальна кількість файлів або медіаресурсів становить {min}."
+
+msgid "Unable to append new descriptors to custom vocab \"{custom_vocab}\": {error}"
+msgstr ""
+"Не вдалося додати нові дескриптори до користувацького словника \"{custom_vocab}\": {error}"
+
+msgid "The html input pattern \"{pattern}\" for template {template} cannot be processed."
+msgstr "Шаблон HTML-введення \"{pattern}\" для шаблону {template} не може бути оброблений."
+
+msgid ""
+"The value \"{value}\" for term {property} does not follow the input pattern \"{pattern}\"."
+msgstr ""
+"Значення \"{value}\" для властивості {property} не відповідає шаблону введення \"{pattern}"
+"\"."
+
+msgid ""
+"The value for term {property} is shorter ({length} characters) than the minimal size "
+"({number} characters)."
+msgstr ""
+"Значення для властивості {property} коротше ({length} символів), ніж мінімально допустима "
+"довжина ({number} символів)."
+
+msgid ""
+"The value for term {property} is longer ({length} characters) than the maximal size "
+"({number} characters)."
+msgstr ""
+"Значення для властивості {property} довше ({length} символів), ніж максимально допустима "
+"довжина ({number} символів)."
+
+msgid ""
+"The number of values ({count}) for term {property} is lower than the minimal number of "
+"{number}."
+msgstr ""
+"Кількість значень ({count}) для властивості {property} менша за мінімально допустиму "
+"({number})."
+
+msgid ""
+"The number of values ({count}) for term {property} is greater than the maximal number of "
+"{number}."
+msgstr ""
+"Кількість значень ({count}) для властивості {property} перевищує максимально допустиму "
+"({number})."
+
+msgid ""
+"The value for term {property} should be unique, but already set for resource #{resource_id}."
+msgstr ""
+"Значення для властивості {property} повинно бути унікальним, але вже використовується в "
+"ресурсі #{resource_id}."
+
+msgid ""
+"The automatic values feature requires the module Mapper. Please install it to use this "
+"feature."
+msgstr ""
+"Функція автоматичних значень потребує модуль Mapper. Будь ласка, встановіть його для "
+"використання цієї функції."
+
+msgid "Error applying automatic values: {error}"
+msgstr "Помилка застосування автоматичних значень: {error}"
+
+msgid "Automatic values: unknown property term \"{term}\""
+msgstr "Автоматичні значення: невідомий термін властивості \"{term}\""
+
+msgid "No template id provided."
+msgstr "Не вказано ідентифікатор шаблону."
+
+msgid "Template #{template_id} not found."
+msgstr "Шаблон #{template_id} не знайдено."
+
+msgid "Applying template \"{label}\" (mode: {mode})."
+msgstr "Застосування шаблону \"{label}\" (режим: {mode})."
+
+msgid ""
+"Template \"{label}\" applied: {resources} resources checked, {issues} issues found, {fixed} "
+"fixed, {skipped} not fixable."
+msgstr ""
+"Шаблон \"{label}\" застосовано: перевірено {resources} ресурсів, знайдено {issues} проблем, "
+"виправлено {fixed}, не підлягають виправленню {skipped}."
+
+msgid "Template \"{label}\" audited: {resources} resources checked, {issues} issues found."
+msgstr ""
+"Виконано аудит шаблону \"{label}\": перевірено {resources} ресурсів, знайдено {issues} "
+"проблем."
+
+msgid "Processing {count} {resource_type} with template."
+msgstr "Обробка {count} {resource_type} за шаблоном."
+
+msgid "Job stopped by user."
+msgstr "Завдання зупинено користувачем."
+
+msgid "Resource #{resource_id} cannot be read: {error}"
+msgstr "Неможливо прочитати ресурс #{resource_id}: {error}"
+
+msgid "Resource #{resource_id}: update failed: {error}"
+msgstr "Ресурс #{resource_id}: помилка оновлення: {error}"
+
+msgid "Resource #{resource_id}: {term}: added default value for required property."
+msgstr ""
+"Ресурс #{resource_id}: {term}: додано значення за замовчуванням для обов'язкової "
+"властивості."
+
+msgid "Resource #{resource_id}: {term}: required but empty (fixable with default value)."
+msgstr ""
+"Ресурс #{resource_id}: {term}: обов'язкова властивість порожня (можна виправити значенням "
+"за замовчуванням)."
+
+msgid "Resource #{resource_id}: {term}: required but empty (no default value)."
+msgstr ""
+"Ресурс #{resource_id}: {term}: обов'язкова властивість порожня (значення за замовчуванням "
+"відсутнє)."
+
+msgid "Resource #{resource_id}: {term}: added default value."
+msgstr "Ресурс #{resource_id}: {term}: додано значення за замовчуванням."
+
+msgid "Resource #{resource_id}: {term}: empty, has default value."
+msgstr "Ресурс #{resource_id}: {term}: порожнє значення, є значення за замовчуванням."
+
+msgid "Resource #{resource_id}: {term}: added automatic value."
+msgstr "Ресурс #{resource_id}: {term}: додано автоматичне значення."
+
+msgid "Resource #{resource_id}: {term}: value truncated from {length} to {max} characters."
+msgstr "Ресурс #{resource_id}: {term}: значення скорочено з {length} до {max} символів."
+
+msgid "Resource #{resource_id}: {term}: value exceeds max length ({length}/{max})."
+msgstr ""
+"Ресурс #{resource_id}: {term}: значення перевищує максимальну довжину ({length}/{max})."
+
+msgid "Append properties to resource form"
+msgstr "Дозволити додавання властивостей до форми ресурсу"
+
+msgid ""
+"When no template is selected in resource form, the property selector may be available or "
+"not to force to select a template.\n"
+"Warning: you may have to set each resource template as open/close to addition according to "
+"this setting."
+msgstr ""
+"Коли у формі ресурсу не вибрано шаблон, селектор властивостей може бути доступним або "
+"недоступним для примусового вибору шаблону.\n"
+"Увага: відповідно до цього параметра може знадобитися налаштувати кожен шаблон ресурсу як "
+"відкритий або закритий для додавання властивостей."
+
+msgid "Allow"
+msgstr "Дозволити"
+
+msgid "Forbid"
+msgstr "Заборонити"
+
+msgid "Skip private values on sites, even for admin"
+msgstr "Приховувати приватні значення на сайтах навіть для адміністраторів"
+
+msgid "Use property display settings in admin board"
+msgstr "Використовувати налаштування відображення властивостей в панелі адміністратора"
+
+msgid "Medias"
+msgstr "Медіаресурси"
+
+msgid "Digital objects"
+msgstr "Цифрові об'єкти"
+
+msgid "Use for resources"
+msgstr "Використовувати для ресурсів"
+
+msgid "Require a class"
+msgstr "Вимагати клас"
+
+msgid "Limit to specified classes"
+msgstr "Обмежити вказаними класами"
+
+msgid "Limit to specified properties"
+msgstr "Обмежити вказаними властивостями"
+
+msgid "Allow quick creation of a resource"
+msgstr "Дозволити швидке створення ресурсу"
+
+msgid "Autocomplete with existing values"
+msgstr "Автозаповнення наявними значеннями"
+
+msgid "Starts with"
+msgstr "Починається з"
+
+msgid "Contains"
+msgstr "Містить"
+
+msgid "Languages for values"
+msgstr "Мови для значень"
+
+msgid "No language"
+msgstr "Без мови"
+
+msgid "Value Suggest: keep original label"
+msgstr "Value Suggest: зберігати оригінальну мітку"
+
+msgid "Value Suggest: require uri"
+msgstr "Value Suggest: вимагати URI"
+
+msgid "Properties used as fallback for title"
+msgstr "Властивості, що використовуються як резервні для заголовка"
+
+msgid "Automatic values (on save)"
+msgstr "Автоматичні значення (під час збереження)"
+
+msgid "Uses Mapper INI format. Requires module Mapper."
+msgstr "Використовує формат INI модуля Mapper. Потребує модуль Mapper."
+
+msgid "Manual selection (default)"
+msgstr "Ручний вибір (за замовчуванням)"
+
+msgid "No value annotation"
+msgstr "Без анотації значення"
+
+msgid "Item sets to set for items"
+msgstr "Набори елементів для призначення елементам"
+
+msgid "Select item sets…"
+msgstr "Виберіть набори елементів…"
+
+msgid "Groups"
+msgstr "Групи"
+
+msgid ""
+"Allow to get properties by group for display. This is a list of group names and properties "
+"for each of them. May need a specific theme template."
+msgstr ""
+"Дозволяє групувати властивості для відображення. Це список назв груп і властивостей для "
+"кожної з них. Може потребувати спеціального шаблону теми."
+
+msgid "Order of linked values (Omeka v4.1)"
+msgstr "Порядок пов'язаних значень (Omeka v4.1)"
+
+msgid ""
+"The default order of the linked resources is the title. Another order can be set for each "
+"linking property. For the default order when there is no property, just skip the property "
+"term."
+msgstr ""
+"Порядок пов'язаних ресурсів за замовчуванням визначається заголовком. Для кожної "
+"властивості зв'язування можна вказати інший порядок. Для стандартного порядку без "
+"властивості просто пропустіть термін властивості."
+
+msgid "Minimum number of media for each media template"
+msgstr "Мінімальна кількість медіаресурсів для кожного медіашаблону"
+
+msgid ""
+"Set the template number or label, then \"=\", then the number. Use 0 as number to set the "
+"number for other templates."
+msgstr ""
+"Вкажіть номер або назву шаблону, потім \"=\", а потім число. Використовуйте 0 для задання "
+"значення для всіх інших шаблонів."
+
+msgid "More settings"
+msgstr "Додаткові налаштування"
+
+msgid ""
+"Allow to pass some settings, usually for theme and generally via key-value pairs or json."
+msgstr ""
+"Дозволяє передавати додаткові параметри, зазвичай для теми оформлення, у вигляді пар ключ-"
+"значення або JSON."
+
+msgid "Minimum number of values (when required)"
+msgstr "Мінімальна кількість значень (якщо обов'язково)"
+
+msgid "Maximum number of values"
+msgstr "Максимальна кількість значень"
+
+msgid "Minimum length (characters)"
+msgstr "Мінімальна довжина (символів)"
+
+msgid "Maximum length (characters)"
+msgstr "Максимальна довжина (символів)"
+
+msgid "Input control for literal (html pattern)"
+msgstr "Контроль введення для літерального значення (HTML-шаблон)"
+
+msgid "Default value"
+msgstr "Значення за замовчуванням"
+
+msgid "Automatic value (on save)"
+msgstr "Автоматичне значення (під час збереження)"
+
+msgid "Automatic date when resource is made public"
+msgstr "Автоматична дата публікації ресурсу"
+
+msgid "First time issued"
+msgstr "Дата першої публікації"
+
+msgid "Fake value to display when empty"
+msgstr "Умовне значення для відображення, якщо поле порожнє"
+
+msgid "Display values on the public site"
+msgstr "Відображати значення на публічному сайті"
+
+msgid "Yes (default)"
+msgstr "Так (за замовчуванням)"
+
+msgid "No, except for authenticated users"
+msgstr "Ні, окрім автентифікованих користувачів"
+
+msgid "Unique value among resources"
+msgstr "Унікальне значення серед ресурсів"
+
+msgid "Locked value once saved"
+msgstr "Блокувати значення після збереження"
+
+msgid "Property disabled in form (editable only by api/job)"
+msgstr "Властивість вимкнена у формі (редагування лише через API або завдання)"
+
+msgid "Separator to split a literal value"
+msgstr "Роздільник для поділу літерального значення"
+
+msgid "Order linked resources by properties"
+msgstr "Впорядковувати пов'язані ресурси за властивостями"
+
+msgid "Filter linked resources with a query"
+msgstr "Фільтрувати пов'язані ресурси за запитом"
+
+msgid "Use url arguments of a standard advanced search query"
+msgstr "Використовувати параметри URL стандартного розширеного пошуку"
+
+msgid "Use template setting"
+msgstr "Використовувати налаштування шаблону"
+
+msgid "Suggested languages"
+msgstr "Рекомендовані мови"
+
+msgid "Use language"
+msgstr "Використовувати мову"
+
+msgid "Custom vocab: open authority list"
+msgstr "Користувацький словник: відкрита авторитетна база"
+
+msgid "Display in resource card"
+msgstr "Відображати у картці ресурсу"
+
+msgid "Card role"
+msgstr "Роль у картці"
+
+msgid "Meta"
+msgstr "Метадані"
+
+msgid "Footer"
+msgstr "Нижній колонтитул"
+
+msgid "Card: first value only"
+msgstr "Картка: лише перше значення"
+
+msgid "Card: value separator"
+msgstr "Картка: роздільник значень"
+
+msgid "Card: max values"
+msgstr "Картка: максимальна кількість значень"
+
+msgid "Display of property values"
+msgstr "Відображення значень властивостей"
+
+msgid "Transform value"
+msgstr "Перетворення значення"
+
+msgid "Value as search"
+msgstr "Значення як пошукове посилання"
+
+msgid "Value as advanced search (module or fallback)"
+msgstr "Значення як розширений пошук (модуль або резервний варіант)"
+
+msgid "Display linked resource as simple text"
+msgstr "Відображати пов'язаний ресурс як простий текст"
+
+msgid "Display uri as simple text"
+msgstr "Відображати URI як простий текст"
+
+msgid "Prepend icon"
+msgstr "Додати піктограму перед значенням"
+
+msgid "Prepend an icon for search link"
+msgstr "Додати піктограму перед пошуковим посиланням"
+
+msgid "Prepend an icon for advanced search link (module or fallback)"
+msgstr "Додати піктограму перед посиланням розширеного пошуку (модуль або резервний варіант)"
+
+msgid "Prepend an icon for linked resource"
+msgstr "Додати піктограму перед пов'язаним ресурсом"
+
+msgid "Prepend an icon for external uri"
+msgstr "Додати піктограму перед зовнішнім URI"
+
+msgid "Append icon"
+msgstr "Додати піктограму після значення"
+
+msgid "Append an icon for search link"
+msgstr "Додати піктограму після пошукового посилання"
+
+msgid "Append an icon for advanced search link (module or fallback)"
+msgstr "Додати піктограму після посилання розширеного пошуку (модуль або резервний варіант)"
+
+msgid "Append an icon for linked resource"
+msgstr "Додати піктограму після пов’язаного ресурсу"
+
+msgid "Append an icon for external uri"
+msgstr "Додати піктограму після зовнішнього URI"
+
+msgid "Append icon only in record"
+msgstr "Додавати піктограму лише в записі"
+
+msgid "Append an icon for search link, only in record"
+msgstr "Додати піктограму після пошукового посилання лише в записі"
+
+msgid "Append an icon for advanced search link, only in record (module or fallback)"
+msgstr ""
+"Додати піктограму після посилання розширеного пошуку лише в записі (модуль або резервний "
+"варіант)"
+
+msgid "Append an icon for linked resource, only in record"
+msgstr "Додати піктограму після пов’язаного ресурсу лише в записі"
+
+msgid "Append an icon for external uri, only in record"
+msgstr "Додати піктограму після зовнішнього URI лише в записі"
+
+msgid "Properties to display as search link (whitelist)"
+msgstr "Властивості для відображення як пошукові посилання (білий список)"
+
+msgid "All properties"
+msgstr "Усі властивості"
+
+msgid "Select properties…"
+msgstr "Виберіть властивості…"
+
+msgid "Properties not to display as search link (blacklist)"
+msgstr "Властивості, які не слід відображати як пошукові посилання (чорний список)"
+
+msgid "Properties to hide on public sites"
+msgstr "Властивості, які потрібно приховати на публічних сайтах"
+
+msgid ""
+"These properties will be hidden on public pages. This setting is cumulative with per-"
+"template settings."
+msgstr ""
+"Ці властивості будуть приховані на публічних сторінках. Це налаштування доповнює параметри, "
+"визначені в шаблонах."
+
+msgid "Resource template file (json, csv, tsv)"
+msgstr "Файл шаблону ресурсу (json, csv, tsv)"
+
+msgid "Suggested classes"
+msgstr "Рекомендовані класи"
+
+msgid "Select classes"
+msgstr "Виберіть класи"
+
+msgid "The data type \"{data_type}\" is not available."
+msgstr "Тип даних \"{data_type}\" недоступний."
+
+msgid "The query is empty."
+msgstr "Запит порожній."
+
+msgid "Select resource templates"
+msgstr "Виберіть шаблони ресурсів"
+
+msgid ""
+"The template has duplicate properties. They are mixed in the form, but will be imported "
+"separately."
+msgstr ""
+"Шаблон містить дублікати властивостей. У формі вони об'єднані, але будуть імпортовані "
+"окремо."
+
+msgid "Wrong media type \"{media_type}\" for file."
+msgstr "Неправильний тип медіа \"{media_type}\" для файлу."
+
+msgid "The file does not contain any row."
+msgstr "Файл не містить жодного рядка."
+
+msgid "There is no valid template properties."
+msgstr "Немає коректних властивостей шаблону."
+
+msgid "The alternative label for a duplicate property (%s) should be unique."
+msgstr "Альтернативна мітка для дубльованої властивості (%s) повинна бути унікальною."
+
+msgid "File cannot be checked or saved."
+msgstr "Файл неможливо перевірити або зберегти."
+
+msgid "When multiple fields use the same property, only one field can be without data type."
+msgstr ""
+"Коли кілька полів використовують одну й ту саму властивість, лише одне поле може не мати "
+"типу даних."
+
+msgid "When multiple fields use the same property, the data types must be unique among them."
+msgstr ""
+"Коли кілька полів використовують одну й ту саму властивість, їхні типи даних повинні бути "
+"унікальними."
+
+msgid ""
+"{info} <a href=\"#\" class=\"apply-template-trigger\" data-template-id=\"{id}\">{action}</a>"
+msgstr ""
+"{info} <a href=\"#\" class=\"apply-template-trigger\" data-template-id=\"{id}\">{action}</a>"
+
+msgid "Invalid or missing CSRF token."
+msgstr "Недійсний або відсутній CSRF-токен."
+
+msgid ""
+"Applying template corrections to resources in background (job {link_job}#{job_id}"
+"{link_end}, {link_log}logs{link_end})."
+msgstr ""
+"Застосування виправлень шаблону до ресурсів у фоновому режимі (завдання {link_job}#{job_id}"
+"{link_end}, {link_log}журнали{link_end})."
+
+msgid ""
+"Auditing resources against template in background (job {link_job}#{job_id}{link_end}, "
+"{link_log}logs{link_end})."
+msgstr ""
+"Перевірка ресурсів відповідно до шаблону у фоновому режимі (завдання {link_job}#{job_id}"
+"{link_end}, {link_log}журнали{link_end})."
+
+msgid "Advanced Resource Template: Metadata"
+msgstr "Розширений шаблон ресурсу: Метадані"
+
+msgid "The block Metadata is appended for {resource_type}, but no metadata are configured."
+msgstr "Блок «Метадані» додано для {resource_type}, але метадані не налаштовані."
+
+msgid "New value"
+msgstr "Нове значення"
+
+msgid "No results"
+msgstr "Немає результатів"
+
+msgid "Card"
+msgstr "Картка"
+
+msgid "No %s found."
+msgstr "Не знайдено %s."

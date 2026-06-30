@@ -1,0 +1,1301 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: data/scripts/upgrade.php:45 data/scripts/upgrade.php:83
+#: data/scripts/upgrade.php:845 data/scripts/upgrade.php:986
+msgid "Missing requirement. Unable to upgrade."
+msgstr ""
+
+#: data/scripts/upgrade.php:54 data/scripts/upgrade.php:76 Module.php:53
+#: Module.php:78
+msgid ""
+"Some features require the module {module} to be upgraded to version "
+"{version} or later."
+msgstr ""
+
+#: data/scripts/upgrade.php:65 Module.php:41 Module.php:63
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr ""
+
+#: Module.php:87
+msgid ""
+"The module {link}Mapper{link_end} is recommended for autofiller features "
+"(IdRef, Geonames, etc.) and for automatic values."
+msgstr ""
+
+#: Module.php:1422
+#, php-format
+msgid "Browse %1$d %2$s"
+msgstr ""
+
+#: Module.php:1429
+#, php-format
+msgid "Add new %s"
+msgstr ""
+
+#: Module.php:1442 view/common/apply-template-sidebar.phtml:40
+msgid "Apply template to resources"
+msgstr ""
+
+#: Module.php:1531
+msgid "Resources for this template"
+msgstr ""
+
+#: Module.php:1533
+#, php-format
+msgid "Items: %d"
+msgstr ""
+
+#: Module.php:1538
+#, php-format
+msgid "Item sets: %d"
+msgstr ""
+
+#: Module.php:1544
+#, php-format
+msgid "Media: %d"
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1221
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1230
+#, php-format
+msgid "This template is used by %d resources."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1223
+msgid "Apply changes to existing resources?"
+msgstr ""
+
+#: src/Listener/ValueDisplayListener.php:359
+msgid "Search this value"
+msgstr ""
+
+#: src/Listener/ValueDisplayListener.php:360
+msgid "Show this item"
+msgstr ""
+
+#: src/Listener/ValueDisplayListener.php:361
+msgid "Show this media"
+msgstr ""
+
+#: src/Listener/ValueDisplayListener.php:362
+msgid "Show this item set"
+msgstr ""
+
+#: src/Listener/ValueDisplayListener.php:363
+msgid "Show this digital object"
+msgstr ""
+
+#: src/Listener/ValueDisplayListener.php:364
+msgid "Show this resource"
+msgstr ""
+
+#: src/Listener/ValueDisplayListener.php:365
+msgid "Open this external uri in a new tab"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:43
+#, php-format
+msgid "This template is used by %s resources."
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:59
+msgid "Apply the fixes below"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:67
+msgid "Add missing default values"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:74
+msgid "Recalculate automatic values"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:81
+msgid "Truncate values exceeding max length"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:88
+msgid "Remove values exceeding max count"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:95
+msgid "Fix visibility (public/private)"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:102
+msgid "Fix wrong data types when possible"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:109
+msgid "Remove values of properties not in template"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:118
+#: view/common/apply-template-sidebar.phtml:120
+msgid "Audit"
+msgstr ""
+
+#: view/common/apply-template-sidebar.phtml:119
+msgid "Apply fixes"
+msgstr ""
+
+#: view/common/resource-values.phtml:107
+msgid "Other metadata"
+msgstr ""
+
+#: view/omeka/admin/resource-template/form.phtml:41
+#: view/omeka/admin/resource-template/form.phtml:74
+msgid "Template settings"
+msgstr ""
+
+#: view/omeka/admin/resource-template/review-import.phtml:89
+msgid "Default language?"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show-property-row.phtml:74
+msgid "No data type"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show-property-row.phtml:83
+#, php-format
+msgid "Max: %d"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show-property-row.phtml:86
+#, php-format
+msgid "Min: %d"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show-property-row.phtml:92
+#, php-format
+msgid "Card: %s"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:55
+#, php-format
+msgid "Browse %d items"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:61
+#, php-format
+msgid "Browse %d item sets"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:67
+#, php-format
+msgid "Browse %d media"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:76
+msgid "New resource"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:102
+msgid "As csv"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:103
+msgid "As tsv"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:104
+msgid "As json"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:108
+msgid "Apply to resources"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:134
+msgid "Other settings"
+msgstr ""
+
+#: view/omeka/admin/resource-template/show.phtml:202
+msgid "Advanced settings"
+msgstr ""
+
+#: view/omeka/admin/resource-template/table-templates.phtml:47
+msgid "Table of labels"
+msgstr ""
+
+#: view/omeka/admin/resource-template/table-templates.phtml:93
+msgid "Select resource templates above to compare their labels."
+msgstr ""
+
+#: data/scripts/upgrade.php:154
+msgid "New settings were added to the resource templates."
+msgstr ""
+
+#: data/scripts/upgrade.php:158
+msgid ""
+"Values are now validated against settings in all cases, included background "
+"or direct api process."
+msgstr ""
+
+#: data/scripts/upgrade.php:234
+msgid "New settings were added to the template."
+msgstr ""
+
+#: data/scripts/upgrade.php:238
+msgid ""
+"New settings were added to the {link}main settings{link_end} to simplify "
+"resource form."
+msgstr ""
+
+#: data/scripts/upgrade.php:250
+msgid "It’s now possible to group a long list of template properties."
+msgstr ""
+
+#: data/scripts/upgrade.php:294
+msgid "It’s now possible to set a control input for literal values."
+msgstr ""
+
+#: data/scripts/upgrade.php:298
+msgid ""
+"It’s now possible to set a custom vocab open, so the user can complete the "
+"authority list when filiing data for a resource."
+msgstr ""
+
+#: data/scripts/upgrade.php:305
+msgid ""
+"It’s now possible to set resource template for annotations on each property."
+msgstr ""
+
+#: data/scripts/upgrade.php:309
+msgid ""
+"The format for automatic value and autofilling has changed slightly and "
+"upgrade is not automatic. You should check them if you use this feature. See "
+"{link}readme{link_end} for more info."
+msgstr ""
+
+#: data/scripts/upgrade.php:321
+msgid ""
+"It’s now possible to order linked resources by another property than title "
+"(require Omeka S v4.1)."
+msgstr ""
+
+#: data/scripts/upgrade.php:441
+msgid ""
+"It’s now possible to limit templates available by resource, for example the "
+"template \"Incunable\" for items only and the template \"Folio\" for medias "
+"only."
+msgstr ""
+
+#: data/scripts/upgrade.php:446
+msgid ""
+"It’s now possible to specify templates by property for value annotations."
+msgstr ""
+
+#: data/scripts/upgrade.php:451
+msgid ""
+"All existing templates are made available by items only. Check your "
+"templates if you need."
+msgstr ""
+
+#: data/scripts/upgrade.php:456
+msgid ""
+"If you use specific templates, you may have to check this new parameter."
+msgstr ""
+
+#: data/scripts/upgrade.php:463
+msgid ""
+"It’s now possible to specify templates for annotations of module Annotate."
+msgstr ""
+
+#: data/scripts/upgrade.php:471
+msgid "A new main setting was added to hide private values in public sites."
+msgstr ""
+
+#: data/scripts/upgrade.php:636
+msgid ""
+"Value annotations can now have a resource class and an alternative label or "
+"comment."
+msgstr ""
+
+#: data/scripts/upgrade.php:642
+msgid ""
+"A job is added in tasks of the module {link}Easy Admin{link_end} to fill the "
+"annotation templates and classes when needed."
+msgstr ""
+
+#: data/scripts/upgrade.php:672
+msgid ""
+"The feature to display the property select with all alternative labels of "
+"templates was moved to a new module {link}Alternative Label "
+"Select{link_end}. You should install it if you need it."
+msgstr ""
+
+#: data/scripts/upgrade.php:688
+msgid ""
+"A new option allows to display property values as search links, or to add a "
+"search icon to values, compatible with module {link}Advanced "
+"search{link_end}."
+msgstr ""
+
+#: data/scripts/upgrade.php:709
+msgid ""
+"A new resource block was added to display selected metadata, for example for "
+"a short record."
+msgstr ""
+
+#: data/scripts/upgrade.php:716
+msgid "A new check can be done on the number of attached medias."
+msgstr ""
+
+#: data/scripts/upgrade.php:723
+msgid ""
+"The feature to create dynamic item sets was moved to a new module {link}"
+"Dynamic Item Sets{link_end}. You should install it if you need it."
+msgstr ""
+
+#: data/scripts/upgrade.php:747
+msgid ""
+"Currently, the feature is used by {count} item sets: {item_sets}. Upgrade is "
+"automatic."
+msgstr ""
+
+#: data/scripts/upgrade.php:757
+msgid "Currently, the feature is not used by any item set."
+msgstr ""
+
+#: data/scripts/upgrade.php:765
+msgid "It is now possible to set item sets via the template."
+msgstr ""
+
+#: data/scripts/upgrade.php:772
+msgid ""
+"It is now possible to display fake values in record, like \"Unknown author\"."
+msgstr ""
+
+#: data/scripts/upgrade.php:777
+msgid ""
+"It is now possible to store the date when the the resource is issued for the "
+"first time."
+msgstr ""
+
+#: data/scripts/upgrade.php:790
+msgid ""
+"A new site setting allows to hide private values in public interface even "
+"for admin users."
+msgstr ""
+
+#: data/scripts/upgrade.php:795
+msgid "A new template setting allows to set fallbacks properties for title."
+msgstr ""
+
+#: data/scripts/upgrade.php:837
+msgid ""
+"The autofiller feature has been moved to module {link}Mapper{link_end}. "
+"Please install and activate it before upgrading, then run the upgrade again."
+msgstr ""
+
+#: data/scripts/upgrade.php:850
+msgid ""
+"The autofiller feature has been moved to module {link}Mapper{link_end}. "
+"Default autofillers (IdRef, Geonames) are available there."
+msgstr ""
+
+#: data/scripts/upgrade.php:910
+msgid "Could not migrate autofiller \"{label}\": {error}"
+msgstr ""
+
+#: data/scripts/upgrade.php:918
+msgid ""
+"{count} custom autofillers have been migrated to module Mapper. Check them "
+"in {link}Mapper admin{link_end}."
+msgstr ""
+
+#: data/scripts/upgrade.php:933
+msgid ""
+"{count} templates use autofillers. You may need to update their "
+"configuration to reference Mapper mappings."
+msgstr ""
+
+#: data/scripts/upgrade.php:977
+msgid ""
+"The automatic values feature now requires module {link}Mapper{link_end}. The "
+"following templates use automatic values and need migration: {templates}. "
+"Please install and activate Mapper before upgrading."
+msgstr ""
+
+#: data/scripts/upgrade.php:1065
+msgid ""
+"Automatic values format migrated to Mapper format for {count} templates: "
+"{templates}."
+msgstr ""
+
+#: data/scripts/upgrade.php:1078
+msgid ""
+"For accessibility, the heading level of metadata groups in the resource view "
+"changed from h4 to h3. Check your theme if needed."
+msgstr ""
+
+#: src/Listener/ResourceOnSave.php:464
+msgid "This template cannot be used for this resource."
+msgstr ""
+
+#: src/Listener/ResourceOnSave.php:474
+msgid "A class is required."
+msgstr ""
+
+#: src/Listener/ResourceOnSave.php:511 src/Listener/ResourceOnSave.php:532
+msgid "The minimum number of files or medias is {min}."
+msgstr ""
+
+#: src/Listener/ResourceOnSave.php:682
+msgid ""
+"Unable to append new descriptors to custom vocab \"{custom_vocab}\": {error}"
+msgstr ""
+
+#: src/Listener/ResourceValidator.php:114
+msgid ""
+"The html input pattern \"{pattern}\" for template {template} cannot be "
+"processed."
+msgstr ""
+
+#: src/Listener/ResourceValidator.php:125
+msgid ""
+"The value \"{value}\" for term {property} does not follow the input pattern "
+"\"{pattern}\"."
+msgstr ""
+
+#: src/Listener/ResourceValidator.php:158
+msgid ""
+"The value for term {property} is shorter ({length} characters) than the "
+"minimal size ({number} characters)."
+msgstr ""
+
+#: src/Listener/ResourceValidator.php:169
+msgid ""
+"The value for term {property} is longer ({length} characters) than the "
+"maximal size ({number} characters)."
+msgstr ""
+
+#: src/Listener/ResourceValidator.php:204
+msgid ""
+"The number of values ({count}) for term {property} is lower than the minimal "
+"number of {number}."
+msgstr ""
+
+#: src/Listener/ResourceValidator.php:215
+msgid ""
+"The number of values ({count}) for term {property} is greater than the "
+"maximal number of {number}."
+msgstr ""
+
+#: src/Listener/ResourceValidator.php:296
+msgid ""
+"The value for term {property} should be unique, but already set for resource "
+"#{resource_id}."
+msgstr ""
+
+#: src/Listener/AutomaticValuesHandler.php:128
+msgid ""
+"The automatic values feature requires the module Mapper. Please install it "
+"to use this feature."
+msgstr ""
+
+#: src/Listener/AutomaticValuesHandler.php:144
+msgid "Error applying automatic values: {error}"
+msgstr ""
+
+#: src/Listener/AutomaticValuesHandler.php:156
+msgid "Automatic values: unknown property term \"{term}\""
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:178
+msgid "No template id provided."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:199
+msgid "Template #{template_id} not found."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:211
+msgid "Applying template \"{label}\" (mode: {mode})."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:241
+msgid ""
+"Template \"{label}\" applied: {resources} resources checked, {issues} issues "
+"found, {fixed} fixed, {skipped} not fixable."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:242
+msgid ""
+"Template \"{label}\" audited: {resources} resources checked, {issues} issues "
+"found."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:387
+msgid "Processing {count} {resource_type} with template."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:397
+msgid "Job stopped by user."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:427
+msgid "Resource #{resource_id} cannot be read: {error}"
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:476
+msgid "Resource #{resource_id}: update failed: {error}"
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:517
+msgid ""
+"Resource #{resource_id}: {term}: added default value for required property."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:527
+msgid ""
+"Resource #{resource_id}: {term}: required but empty (fixable with default "
+"value)."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:536
+msgid "Resource #{resource_id}: {term}: required but empty (no default value)."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:561
+msgid "Resource #{resource_id}: {term}: added default value."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:571
+msgid "Resource #{resource_id}: {term}: empty, has default value."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:596
+msgid "Resource #{resource_id}: {term}: added automatic value."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:624
+msgid ""
+"Resource #{resource_id}: {term}: value truncated from {length} to {max} "
+"characters."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:635
+msgid ""
+"Resource #{resource_id}: {term}: value exceeds max length ({length}/{max})."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:661
+msgid ""
+"Resource #{resource_id}: {term}: value too short ({length}/{min}, not "
+"fixable)."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:683
+msgid ""
+"Resource #{resource_id}: {term}: removed {count} excess values (max {max})."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:694
+msgid "Resource #{resource_id}: {term}: {count} values exceed max of {max}."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:713
+msgid ""
+"Resource #{resource_id}: {term}: {count} values below min of {min} (not "
+"fixable)."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:736
+msgid ""
+"Resource #{resource_id}: {term}: value does not match pattern (not fixable)."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:760
+msgid "Resource #{resource_id}: {term}: visibility changed to {visibility}."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:770
+msgid ""
+"Resource #{resource_id}: {term}: value is {actual}, should be {expected}."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:930
+msgid ""
+"Resource #{resource_id}: {term}: duplicate value found in resource "
+"#{duplicate_id} (not fixable)."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:1040
+msgid ""
+"Resource #{resource_id}: {term}: data type \"{type}\" is not allowed by the "
+"template (allowed: {allowed}). Use BulkEdit for manual conversion."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:1073
+msgid "Resource #{resource_id}: removed properties not in template: {terms}."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:1081
+msgid "Resource #{resource_id}: properties not in template: {terms}."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:1107
+msgid ""
+"Template \"{label}\": {count} properties not used by any resource: {terms}."
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:1161
+msgid "Browse {resource_type} with extra property \"{term}\": {url}"
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:1180
+msgid "Browse {resource_type} missing required \"{term}\": {url}"
+msgstr ""
+
+#: src/Job/ApplyTemplate.php:1226 src/Job/ApplyTemplate.php:1255
+#: src/Job/ApplyTemplate.php:1278 src/Job/ApplyTemplate.php:1312
+msgid "Resource #{resource_id}: {term}: converted from \"{from}\" to \"{to}\"."
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:12 src/Form/SettingsFieldset.php:13
+msgid "Advanced Resource Template"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:15
+msgid "Block Resource metadata"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:16 src/Form/SettingsFieldset.php:17
+msgid "Resource metadata display"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:32
+msgid "Mode of display of property values"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:34
+msgid "Default display"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:35 src/Form/SiteSettingsFieldset.php:53
+msgid "Use main settings"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:36
+msgid "Use site settings below"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:51
+msgid "Display private values even for admin"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:55
+msgid "Hide"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:70
+msgid "Metadata for resource block Metadata"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:71
+msgid ""
+"This option may be used to display a short record. Each line is the term and "
+"the optional alternatif label. A specific label can be set on each line, "
+"separated with a \"=\". A division to group a list of properties may be "
+"added with \"# div-class\" and an optional label separated with a \"=\"."
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:103
+msgid "Element for block Metadata"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:105
+msgid "Metadata label"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:106
+msgid "Property term"
+msgstr ""
+
+#: src/Form/SiteSettingsFieldset.php:108
+msgid "Locale of the value"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:16
+msgid "Resource edition"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:31
+msgid ""
+"Skip checking advanced template settings to allow to save an invalid record"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:32
+msgid ""
+"For example if a value is longer than the specified length, it will be saved "
+"anyway.\n"
+"This option should be used only during a migration process or to simplify a "
+"complex batch edition or import.\n"
+"It does not skip core checks, in particular required properties."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:47
+msgid "Elements of resource form to display"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:49
+msgid "Collapse Metadata description by default"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:50
+msgid "Button Metadata description"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:51
+msgid "Button Language"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:52
+msgid "Button Visibility"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:53
+msgid "Button Value annotation"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:54
+msgid "Button More actions"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:67
+msgid "Append properties to resource form"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:68
+msgid ""
+"When no template is selected in resource form, the property selector may be "
+"available or not to force to select a template.\n"
+"Warning: you may have to set each resource template as open/close to "
+"addition according to this setting."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:73
+msgid "Allow"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:74
+msgid "Forbid"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:89
+msgid "Skip private values on sites, even for admin"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:101
+msgid "Use property display settings in admin board"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:35
+msgid "Medias"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:44
+msgid "Digital objects"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:53
+msgid "Use for resources"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:69
+msgid "Require a class"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:81
+msgid "Limit to specified classes"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:93
+msgid "Limit to specified properties"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:106
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:251
+msgid "Allow quick creation of a resource"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:119
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:273
+msgid "Autocomplete with existing values"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:122
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:277
+msgid "Starts with"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:123
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:278
+msgid "Contains"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:137
+msgid "Languages for values"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:160
+msgid "No language"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:173
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:344
+msgid "Value Suggest: keep original label"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:185
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:366
+msgid "Value Suggest: require uri"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:198
+msgid "Properties used as fallback for title"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:215
+msgid "Automatic values (on save)"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:216
+msgid "Uses Mapper INI format. Requires module Mapper."
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:238
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:393
+msgid "Manual selection (default)"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:239
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:394
+msgid "No value annotation"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:260
+msgid "Item sets to set for items"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:267
+msgid "Select item sets…"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:278
+msgid "Groups"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:279
+msgid ""
+"Allow to get properties by group for display. This is a list of group names "
+"and properties for each of them. May need a specific theme template."
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:316
+msgid "Order of linked values (Omeka v4.1)"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:317
+msgid ""
+"The default order of the linked resources is the title. Another order can be "
+"set for each linking property. For the default order when there is no "
+"property, just skip the property term."
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:339
+msgid "Minimum number of media for each media template"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:340
+msgid ""
+"Set the template number or label, then \"=\", then the number. Use 0 as "
+"number to set the number for other templates."
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:359
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:483
+msgid "More settings"
+msgstr ""
+
+#: src/Form/ResourceTemplateDataFieldset.php:360
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:484
+msgid ""
+"Allow to pass some settings, usually for theme and generally via key-value "
+"pairs or json."
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:19
+msgid "Minimum number of values (when required)"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:33
+msgid "Maximum number of values"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:47
+msgid "Minimum length (characters)"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:61
+msgid "Maximum length (characters)"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:77
+msgid "Input control for literal (html pattern)"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:94
+msgid "Default value"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:106
+msgid "Automatic value (on save)"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:118
+msgid "Automatic date when resource is made public"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:125
+msgid "First time issued"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:141
+msgid "Fake value to display when empty"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:153
+msgid "Display values on the public site"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:155
+msgid "Yes (default)"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:156
+msgid "No, except for authenticated users"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:174
+msgid "Unique value among resources"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:187
+msgid "Locked value once saved"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:200
+msgid "Property disabled in form (editable only by api/job)"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:213
+msgid "Separator to split a literal value"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:225
+msgid "Order linked resources by properties"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:238
+msgid "Filter linked resources with a query"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:239
+msgid "Use url arguments of a standard advanced search query"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:253
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:275
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:311
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:346
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:368
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:392
+msgid "Use template setting"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:296
+msgid "Suggested languages"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:309
+msgid "Use language"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:331
+msgid "Custom vocab: open authority list"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:414
+msgid "Display in resource card"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:426
+msgid "Card role"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:431
+#: config/module.config.php:160
+msgid "Meta"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:432
+#: config/module.config.php:161
+msgid "Footer"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:445
+msgid "Card: first value only"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:457
+msgid "Card: value separator"
+msgstr ""
+
+#: src/Form/ResourceTemplatePropertyDataFieldset.php:469
+msgid "Card: max values"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:17
+msgid "Display of property values"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:20
+msgid "Transform value"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:22
+msgid "Value as search"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:23
+msgid "Value as advanced search (module or fallback)"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:24
+msgid "Display linked resource as simple text"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:25
+msgid "Display uri as simple text"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:29
+msgid "Prepend icon"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:31
+msgid "Prepend an icon for search link"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:32
+msgid "Prepend an icon for advanced search link (module or fallback)"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:33
+msgid "Prepend an icon for linked resource"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:34
+msgid "Prepend an icon for external uri"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:38
+msgid "Append icon"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:40
+msgid "Append an icon for search link"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:41
+msgid "Append an icon for advanced search link (module or fallback)"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:42
+msgid "Append an icon for linked resource"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:43
+msgid "Append an icon for external uri"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:47
+msgid "Append icon only in record"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:49
+msgid "Append an icon for search link, only in record"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:50
+msgid ""
+"Append an icon for advanced search link, only in record (module or fallback)"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:51
+msgid "Append an icon for linked resource, only in record"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:52
+msgid "Append an icon for external uri, only in record"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:66
+msgid "Properties to display as search link (whitelist)"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:69
+msgid "All properties"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:76
+#: src/Form/TraitPropertyValuesDisplay.php:91
+#: src/Form/TraitPropertyValuesDisplay.php:108
+msgid "Select properties…"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:84
+msgid "Properties not to display as search link (blacklist)"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:100
+msgid "Properties to hide on public sites"
+msgstr ""
+
+#: src/Form/TraitPropertyValuesDisplay.php:101
+msgid ""
+"These properties will be hidden on public pages. This setting is cumulative "
+"with per-template settings."
+msgstr ""
+
+#: src/Form/ResourceTemplateImportForm.php:15
+msgid "Resource template file (json, csv, tsv)"
+msgstr ""
+
+#: src/Form/ResourceTemplateForm.php:36
+msgid "Suggested classes"
+msgstr ""
+
+#: src/Form/ResourceTemplateForm.php:43
+msgid "Select classes"
+msgstr ""
+
+#: src/Api/Representation/ResourceTemplatePropertyDataRepresentation.php:148
+msgid "The data type \"{data_type}\" is not available."
+msgstr ""
+
+#: src/Controller/Admin/IndexController.php:34
+msgid "The query is empty."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:51
+msgid "Select resource templates"
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:452
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:664
+msgid ""
+"The template has duplicate properties. They are mixed in the form, but will "
+"be imported separately."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:461
+msgid "Wrong media type \"{media_type}\" for file."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:485
+msgid "The file does not contain any row."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:591
+msgid "There is no valid template properties."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:636
+#, php-format
+msgid "The alternative label for a duplicate property (%s) should be unique."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:657
+msgid "File cannot be checked or saved."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1177
+msgid ""
+"When multiple fields use the same property, only one field can be without "
+"data type."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1180
+msgid ""
+"When multiple fields use the same property, the data types must be unique "
+"among them."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1219
+msgid ""
+"{info} <a href=\"#\" class=\"apply-template-trigger\" data-template-id=\"{id}"
+"\">{action}</a>"
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1726
+msgid "Invalid or missing CSRF token."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1756
+msgid ""
+"Applying template corrections to resources in background (job {link_job}"
+"#{job_id}{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Controller/Admin/ResourceTemplateControllerDelegator.php:1757
+msgid ""
+"Auditing resources against template in background (job {link_job}#{job_id}"
+"{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Site/ResourcePageBlockLayout/Metadata.php:16
+msgid "Advanced Resource Template: Metadata"
+msgstr ""
+
+#: src/Site/ResourcePageBlockLayout/Metadata.php:38
+msgid ""
+"The block Metadata is appended for {resource_type}, but no metadata are "
+"configured."
+msgstr ""
+
+#: config/module.config.php:151
+msgid "New value"
+msgstr ""
+
+#: config/module.config.php:152
+msgid "No results"
+msgstr ""
+
+#: config/module.config.php:157
+msgid "Card"
+msgstr ""
+
+msgid "No %s found."
+msgstr ""

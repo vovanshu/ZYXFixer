@@ -1,0 +1,4212 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-01 00:00+0000\n"
+"PO-Revision-Date: 2026-06-24 09:08+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+
+#: data/scripts/upgrade.php:42 Module.php:147
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Модуль %1$s необхідно оновити до версії %2$s або пізнішої."
+
+#: data/scripts/upgrade.php:46 data/scripts/upgrade.php:87
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Відсутня необхідна умова. Не вдалося оновити."
+
+#: data/scripts/upgrade.php:84
+msgid "This module cannot install its tables, because they exist already. Try to remove them first."
+msgstr "Цей модуль не може інсталювати свої таблиці, оскільки вони вже існують. Спробуйте спочатку видалити їх."
+
+#: Module.php:288
+msgid "WARNING:"
+msgstr "УВАГА:"
+
+#: Module.php:300
+msgid "Remove directory \"files/check\""
+msgstr "Видалити директорію \"files/check\""
+
+#: Module.php:1152
+msgid "[not in site]"
+msgstr "[не на сайті]"
+
+#: src/Controller/Admin/FileManagerController.php:266
+#: src/Media/Ingester/BulkUpload.php:121
+msgid "Pause"
+msgstr "Пауза"
+
+#: src/Controller/Admin/FileManagerController.php:267
+#: src/Media/Ingester/BulkUpload.php:122
+msgid "Resume"
+msgstr "Продовжити"
+
+#: src/Controller/Admin/FileManagerController.php:268
+#: src/Media/Ingester/BulkUpload.php:123
+msgid "No files currently selected for upload"
+msgstr "Наразі не вибрано жодного файлу для завантаження"
+
+#: src/Controller/Admin/FileManagerController.php:270
+#: src/Media/Ingester/BulkUpload.php:125
+msgid "Not a valid file type or extension. Update your selection."
+msgstr "Некоректний тип або розширення файлу. Оновіть свій вибір."
+
+#: src/Controller/Admin/FileManagerController.php:271
+#: src/Media/Ingester/BulkUpload.php:126
+msgid "Not a valid file type, extension or size. Update your selection."
+msgstr "Некоректний тип, розширення або розмір файлу. Оновіть свій вибір."
+
+#: src/Controller/Admin/FileManagerController.php:272
+#: src/Media/Ingester/BulkUpload.php:127
+msgid "An issue occurred."
+msgstr "Виникла проблема."
+
+#: src/Controller/Admin/FileManagerController.php:443
+#, php-format
+msgid "(deleted user #%d)"
+msgstr "(видалений користувач #%d)"
+
+#: src/Controller/Admin/FileManagerController.php:445
+msgid "your directory"
+msgstr "ваша директорія"
+
+#: src/Controller/Admin/FileManagerController.php:466
+msgid "This directory is managed by Omeka and is read-only."
+msgstr "Ця директорія керується Omeka і доступна лише для читання."
+
+#: src/Controller/UploadController.php:83
+msgid "User not authenticated."
+msgstr "Користувач не автентифікований."
+
+#: src/Controller/UploadController.php:96
+msgid "The request must originate from the server."
+msgstr "Запит повинен надходити від сервера."
+
+#: src/Controller/UploadController.php:109
+msgid "Expired, invalid or missing CSRF token."
+msgstr "Термін дії CSRF-токена закінчився, він недійсний або відсутній."
+
+#: src/Controller/UploadController.php:189
+msgid "The file is empty."
+msgstr "Файл порожній."
+
+#: src/Controller/UploadController.php:242
+msgid "You can only upload to your own directory."
+msgstr "Ви можете завантажувати файли лише у власну директорію."
+
+#: src/Controller/UploadController.php:253
+msgid "A file with the same name exists and is not writeable."
+msgstr "Файл із такою назвою вже існує і захищений від запису."
+
+#: src/Controller/UploadController.php:263
+msgid "An error occurred when storing file."
+msgstr "Під час збереження файлу виникла помилка."
+
+#: src/Controller/UploadController.php:287
+msgid "An existing file was overridden."
+msgstr "Існуючий файл було перезаписано."
+
+#: src/Job/AbstractCheckFile.php:106 src/Job/AbstractCheckFile.php:403
+msgid "[empty]"
+msgstr "[порожньо]"
+
+#: src/Job/FileDerivative.php:152
+msgid "Skipped"
+msgstr "Пропущено"
+
+#: src/Job/FileDerivative.php:153 src/Job/FileDimension.php:246
+msgid "Not readable"
+msgstr "Недоступно для читання"
+
+#: src/Job/FileDerivative.php:154
+msgid "Not writeable"
+msgstr "Недоступно для запису"
+
+#: src/Job/FileDerivative.php:155
+msgid "Failed"
+msgstr "Помилка"
+
+#: src/Job/FileDimension.php:245
+msgid "Missing file"
+msgstr "Файл відсутній"
+
+#: src/Job/FileDimension.php:247
+msgid "Empty file"
+msgstr "Порожній файл"
+
+#: src/Job/FileMissing.php:420 src/Job/FileMissing.php:679
+msgid "No source"
+msgstr "Немає джерела"
+
+#: src/Job/FileMissing.php:421
+msgid "Copy issue"
+msgstr "Проблема копіювання"
+
+#: src/Job/FileMissing.php:422
+msgid "Already exists"
+msgstr "Уже існує"
+
+#: src/Job/FileMissing.php:680
+msgid "Item removed"
+msgstr "Елемент видалено"
+
+#: src/Job/FileMissing.php:681
+msgid "Media removed"
+msgstr "Медіафайл видалено"
+
+#: src/Job/ThemeTemplate.php:215
+#, php-format
+msgid "Automatically appended via module EasyAdmin on %s"
+msgstr "Автоматично додано через модуль EasyAdmin %s"
+
+#: src/Media/Ingester/BulkUpload.php:132
+msgid "Upload files"
+msgstr "Завантажити файли"
+
+#: src/Media/Ingester/BulkUpload.php:133
+msgid "Drag and drop"
+msgstr "Перетягніть сюди"
+
+#: src/Media/Ingester/BulkUpload.php:134
+#: view/easy-admin/admin/file-manager/browse.phtml:116
+msgid "Browse files"
+msgstr "Огляд файлів"
+
+#: src/Media/Ingester/BulkUpload.php:135
+msgid "Select directory"
+msgstr "Вибрати директорію"
+
+#: src/Media/Ingester/BulkUpload.php:136
+msgid "Wait before submission…"
+msgstr "Зачекайте перед відправленням…"
+
+#: src/Media/Ingester/BulkUpload.php:139
+msgid "Sort…"
+msgstr "Сортувати…"
+
+#: src/Media/Ingester/BulkUpload.php:140
+msgid "By file name"
+msgstr "За назвою файлу"
+
+#: src/Media/Ingester/BulkUpload.php:141
+msgid "By extension first"
+msgstr "Спочатку за розширенням"
+
+#: src/Media/Ingester/BulkUpload.php:142
+msgid "By extension last"
+msgstr "В кінці за розширенням"
+
+#: src/Media/Ingester/BulkUpload.php:143
+msgid "By media type"
+msgstr "За типом медіа"
+
+#: src/Media/Ingester/BulkUpload.php:145
+msgid "Simple"
+msgstr "Просте"
+
+#: src/Media/Ingester/BulkUpload.php:146
+msgid "Alphabetic"
+msgstr "За алфавітом"
+
+#: src/Media/Ingester/BulkUpload.php:147
+msgid "Simple (with folder)"
+msgstr "Просте (з папкою)"
+
+#: src/Media/Ingester/BulkUpload.php:148
+msgid "Alphabetic (with folder)"
+msgstr "За алфавітом (з папкою)"
+
+#: src/Media/Ingester/BulkUpload.php:149
+#: view/easy-admin/admin/file-manager/browse.phtml:130
+msgid "Hide uploaded files"
+msgstr "Приховати завантажені файли"
+
+#: src/Media/Ingester/BulkUpload.php:150
+msgid "Allow to submit before full upload"
+msgstr "Дозволити відправку до повного завантаження"
+
+#: view/common/previous-next.phtml:26
+msgid "Previous resource"
+msgstr "Попередній ресурс"
+
+#: view/common/previous-next.phtml:28
+msgid "No previous resource"
+msgstr "Немає попереднього ресурсу"
+
+#: view/common/previous-next.phtml:33 view/common/previous-next.phtml:35
+msgid "Back to last search"
+msgstr "Назад до останнього пошуку"
+
+#: view/common/previous-next.phtml:40
+msgid "Next resource"
+msgstr "Наступний ресурс"
+
+#: view/common/previous-next.phtml:42
+msgid "No next resource"
+msgstr "Немає наступного ресурсу"
+
+#: view/easy-admin/admin/backup/index.phtml:30
+msgid "Backup"
+msgstr "Резервне копіювання"
+
+#: view/easy-admin/admin/backup/index.phtml:30
+#: view/easy-admin/admin/check-and-fix/index.phtml:22
+#: view/easy-admin/admin/cron/index.phtml:28
+#: view/easy-admin/admin/file-manager/browse.phtml:57
+#: view/easy-admin/admin/module/browse.phtml:108
+#: view/easy-admin/admin/module/integrity-report.phtml:19
+#: view/easy-admin/admin/theme/browse.phtml:32
+#: view/easy-admin/admin/theme/integrity-report.phtml:19
+msgid "Easy Admin"
+msgstr "Easy Admin"
+
+#: view/easy-admin/admin/backup/index.phtml:37
+msgid "Backup database"
+msgstr "Резервна копія бази даних"
+
+#: view/easy-admin/admin/backup/index.phtml:38
+msgid "Backup files"
+msgstr "Резервна копія файлів"
+
+#: view/easy-admin/admin/backup/index.phtml:43
+msgid "Database backup"
+msgstr "Резервне копіювання БД"
+
+#: view/easy-admin/admin/backup/index.phtml:44
+msgid "Create a backup of the database (sql dump)."
+msgstr "Створити резервну копію бази даних (дамп sql)."
+
+#: view/easy-admin/admin/backup/index.phtml:49
+msgid "Content"
+msgstr "Вміст"
+
+#: view/easy-admin/admin/backup/index.phtml:53
+msgid "Structure of tables"
+msgstr "Структура таблиць"
+
+#: view/easy-admin/admin/backup/index.phtml:59
+msgid "Data"
+msgstr "Дані"
+
+#: view/easy-admin/admin/backup/index.phtml:65
+msgid "Include"
+msgstr "Включити"
+
+#: view/easy-admin/admin/backup/index.phtml:69
+msgid "Views"
+msgstr "Представлення (Views)"
+
+#: view/easy-admin/admin/backup/index.phtml:75
+msgid "Routines (procedures and functions)"
+msgstr "Рутини (процедури та функції)"
+
+#: view/easy-admin/admin/backup/index.phtml:81
+msgid "Triggers"
+msgstr "Тригери"
+
+#: view/easy-admin/admin/backup/index.phtml:87
+msgid "Skip data for tables (structure only)"
+msgstr "Пропустити дані для таблиць (тільки структура)"
+
+#: view/easy-admin/admin/backup/index.phtml:88
+msgid "These tables can be very large. Only their structure will be exported, not data."
+msgstr "Ці таблиці можуть бути дуже великими. Буде експортовано лише їхню структуру, а не дані."
+
+#: view/easy-admin/admin/backup/index.phtml:116
+msgid "(all triplestore tables)"
+msgstr "(всі таблиці триплстору)"
+
+#: view/easy-admin/admin/backup/index.phtml:126
+msgid "Compress with gzip"
+msgstr "Стиснути за допомогою gzip"
+
+#: view/easy-admin/admin/backup/index.phtml:131
+msgid "Start database backup"
+msgstr "Запустити резервне копіювання БД"
+
+#: view/easy-admin/admin/backup/index.phtml:137
+msgid "Files backup"
+msgstr "Резервне копіювання файлів"
+
+#: view/easy-admin/admin/backup/index.phtml:138
+msgid "Create a backup of Omeka files (modules, themes, configuration). The /files directory is not included due to its potential size."
+msgstr "Створити резервну копію файлів Omeka (модулі, теми, конфігурація). Директорія /files не включається через її потенційно великий розмір."
+
+#: view/easy-admin/admin/backup/index.phtml:143
+msgid "Include in backup"
+msgstr "Включити до резервної копії"
+
+#: view/easy-admin/admin/backup/index.phtml:148
+msgid "Omeka core"
+msgstr "Ядро Omeka"
+
+#: view/easy-admin/admin/backup/index.phtml:160
+msgid "Themes"
+msgstr "Теми"
+
+#: view/easy-admin/admin/backup/index.phtml:166
+#: view/easy-admin/admin/backup/index.phtml:196
+msgid "Hidden files (dot files)"
+msgstr "Приховані файли (файли з крапкою)"
+
+#: view/easy-admin/admin/backup/index.phtml:202
+msgid "Compressed files (with extension bzip, bz2, tar, gz, xz, zip)"
+msgstr "Стиснуті файли (з розширенням bzip, bz2, tar, gz, xz, zip)"
+
+#: view/easy-admin/admin/backup/index.phtml:208
+msgid "Compression level"
+msgstr "Рівень стиснення"
+
+#: view/easy-admin/admin/backup/index.phtml:210
+msgid "None (faster)"
+msgstr "Немає (швидше)"
+
+#: view/easy-admin/admin/backup/index.phtml:213
+msgid "default"
+msgstr "за замовчуванням"
+
+#: view/easy-admin/admin/backup/index.phtml:214
+msgid "maximum"
+msgstr "максимальний"
+
+#: view/easy-admin/admin/backup/index.phtml:218
+msgid "Start files backup"
+msgstr "Запустити резервне копіювання файлів"
+
+#: view/easy-admin/admin/backup/index.phtml:224
+msgid "Existing backups"
+msgstr "Існуючі резервні копії"
+
+#: view/easy-admin/admin/backup/index.phtml:230
+msgid "Filename"
+msgstr "Назва файлу"
+
+#: view/easy-admin/admin/backup/index.phtml:234
+msgid "Actions"
+msgstr "Дії"
+
+#: view/easy-admin/admin/backup/index.phtml:243
+msgid "Database"
+msgstr "База даних"
+
+#: view/easy-admin/admin/backup/index.phtml:245
+msgid "Files"
+msgstr "Файли"
+
+#: view/easy-admin/admin/backup/index.phtml:252
+#: view/easy-admin/admin/file-manager/browse.phtml:197
+#: view/easy-admin/admin/file-manager/browse.phtml:201
+msgid "Download"
+msgstr "Завантажити"
+
+#: view/easy-admin/admin/backup/index.phtml:262
+msgid "No backups found."
+msgstr "Резервних копій не знайдено."
+
+#: view/easy-admin/admin/check-and-fix/index.phtml:22
+msgid "Check and fix"
+msgstr "Перевірка та виправлення"
+
+#: view/easy-admin/admin/cron/index.phtml:28
+msgid "Regular tasks"
+msgstr "Регулярні завдання"
+
+#: view/easy-admin/admin/cron/index.phtml:39
+#, php-format
+msgid "For advanced cron features, install the %sCron module%s."
+msgstr "Для розширених функцій cron інсталюйте %sмодуль Cron%s."
+
+#: view/easy-admin/admin/cron/index.phtml:45
+msgid "This page provides basic session cleanup functionality only."
+msgstr "Ця сторінка забезпечує лише базову функціональність очищення сесій."
+
+#: view/easy-admin/admin/cron/index.phtml:54
+msgid "Last execution"
+msgstr "Останнє виконання"
+
+#: view/easy-admin/admin/cron/index.phtml:66
+msgid "Server cron command"
+msgstr "Команда серверного cron"
+
+#: view/easy-admin/admin/cron/index.phtml:68
+msgid "For best results, configure a server cron job. This ensures tasks run reliably, even when no one visits the site."
+msgstr "Для найкращих результатів налаштуйте серверне завдання cron. Це гарантує надійне виконання завдань, навіть якщо ніхто не відвідує сайт."
+
+#: view/easy-admin/admin/cron/index.phtml:72
+msgid "Without server cron, tasks will run on page load (at most once per hour)."
+msgstr "Без серверного cron завдання виконуватимуться під час завантаження сторінки (не частіше ніж раз на годину)."
+
+#: view/easy-admin/admin/cron/index.phtml:78
+msgid "Run now"
+msgstr "Запустити зараз"
+
+#: view/easy-admin/admin/cron/index.phtml:83
+msgid "Task configuration"
+msgstr "Конфігурація завдань"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:57
+msgid "File manager"
+msgstr "Файловий менеджер"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:66
+msgid "Directory:"
+msgstr "Директорія:"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:77
+msgid "Show folders"
+msgstr "Показувати папки"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:87
+#: view/easy-admin/admin/file-manager/browse.phtml:94
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:87
+#: view/easy-admin/admin/file-manager/browse.phtml:94
+msgid "Read-only directory"
+msgstr "Директорія лише для читання"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:87
+msgid "This directory is managed by Omeka. Files cannot be uploaded or deleted here."
+msgstr "Ця директорія керується Omeka. Файли не можна завантажувати або видаляти звідси."
+
+#: view/easy-admin/admin/file-manager/browse.phtml:94
+msgid "This is another user directory. You can browse and download files but not modify them."
+msgstr "Це директорія іншого користувача. Ви можете переглядати та завантажувати файли, але не можете змінювати їх."
+
+#: view/easy-admin/admin/file-manager/browse.phtml:101
+#, php-format
+msgid "Filesystem path: %s"
+msgstr "Шлях у файловій системі: %s"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:111
+msgid "Drag and drop files here"
+msgstr "Перетягніть файли сюди"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:121
+msgid "Select folder"
+msgstr "Вибрати папку"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:140
+msgid "Uploading…"
+msgstr "Завантаження…"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:166
+#, php-format
+msgid "%d file(s)"
+msgstr "%d файл(ів)"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:168
+#, php-format
+msgid "Page %d of %d"
+msgstr "Сторінка %d з %d"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:186
+msgid "Select file"
+msgstr "Вибрати файл"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:239
+msgid "No files."
+msgstr "Немає файлів."
+
+#: view/easy-admin/admin/file-manager/browse.phtml:255
+msgid "Delete files"
+msgstr "Видалити файли"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:256
+msgid "Are you sure you want to delete the selected files?"
+msgstr "Ви впевнені, що хочете видалити вибрані файли?"
+
+#: view/easy-admin/admin/file-manager/browse.phtml:258
+#, php-format
+msgid "%sWarning%s: This will permanently delete %s file(s)."
+msgstr "%sУвага%s: це безповоротно видалить %s файл(ів)."
+
+#: view/easy-admin/admin/file-manager/delete-confirm.phtml:32
+#, php-format
+msgid "Directory: %s"
+msgstr "Директорія: %s"
+
+#: view/easy-admin/admin/file-manager/delete-confirm.phtml:33
+#, php-format
+msgid "File: %s"
+msgstr "Файл: %s"
+
+#: view/easy-admin/admin/module/browse.phtml:108
+msgid "Manage modules"
+msgstr "Керування модулями"
+
+#: view/easy-admin/admin/module/browse.phtml:116
+msgid "The module catalogue could not be loaded. Update detection is unavailable. Check the server internet access or refresh the catalogue."
+msgstr "Не вдалося завантажити каталог модулів. Виявлення оновлень недоступне. Перевірте доступ сервера до інтернету або оновіть каталог."
+
+#: view/easy-admin/admin/module/browse.phtml:122
+#, php-format
+msgid "The directory \"%s\" is not writeable. Module installation, update and removal are disabled."
+msgstr "Директорія \"%s\" недоступна для запису. Встановлення, оновлення та видалення модулів вимкнено."
+
+#: view/easy-admin/admin/module/browse.phtml:128
+msgid "Refresh catalogue"
+msgstr "Оновити каталог"
+
+#: view/easy-admin/admin/module/browse.phtml:130
+msgid "Install new module"
+msgstr "Встановити новий модуль"
+
+#: view/easy-admin/admin/module/browse.phtml:141
+msgid "Update available"
+msgstr "Доступне оновлення"
+
+#: view/easy-admin/admin/module/browse.phtml:163
+msgid "Activate selected"
+msgstr "Активувати вибрані"
+
+#: view/easy-admin/admin/module/browse.phtml:164
+msgid "Deactivate selected"
+msgstr "Деактивувати вибрані"
+
+#: view/easy-admin/admin/module/browse.phtml:165
+#: view/easy-admin/admin/theme/browse.phtml:71
+msgid "Update selected"
+msgstr "Оновити вибрані"
+
+#: view/easy-admin/admin/module/browse.phtml:166
+#: view/easy-admin/admin/theme/browse.phtml:72
+msgid "Remove selected"
+msgstr "Видалити вибрані"
+
+#: view/easy-admin/admin/module/browse.phtml:182
+#: view/easy-admin/admin/module/integrity-report.phtml:35
+msgid "Module"
+msgstr "Модуль"
+
+#: view/easy-admin/admin/module/browse.phtml:184
+#: view/easy-admin/admin/theme/browse.phtml:88
+msgid "Version"
+msgstr "Версія"
+
+#: view/easy-admin/admin/module/browse.phtml:185
+#: view/easy-admin/admin/module/show-details.phtml:32
+msgid "State"
+msgstr "Стан"
+
+#: view/easy-admin/admin/module/browse.phtml:264
+#: view/easy-admin/admin/theme/browse.phtml:121
+#, php-format
+msgid "Select %s"
+msgstr "Вибрати %s"
+
+#: view/easy-admin/admin/module/browse.phtml:345
+#: view/easy-admin/admin/module/browse.phtml:346
+#: view/easy-admin/admin/theme/browse.phtml:157
+#: view/easy-admin/admin/theme/browse.phtml:158
+msgid "Update files"
+msgstr "Оновити файли"
+
+#: view/easy-admin/admin/module/browse.phtml:370
+#: view/easy-admin/admin/theme/browse.phtml:172
+msgid "Managed by Composer"
+msgstr "Керується через Composer"
+
+#: view/easy-admin/admin/module/browse.phtml:386
+#, php-format
+msgid "The database is on version %1$s but the installed files are on version %2$s. The module files were probably rolled back without rolling back the database. Re-install a version that matches the database, or upgrade the files again."
+msgstr "База даних має версію %1$s, але встановлені файли мають версію %2$s. Можливо, файли модуля були відкочені назад без відкочування бази даних. Повторно встановіть версію, яка відповідає базі даних, або знову оновіть файли."
+
+#: view/easy-admin/admin/module/browse.phtml:389
+#, php-format
+msgid "⚠ DB: %s"
+msgstr "⚠ БД: %s"
+
+#: view/easy-admin/admin/module/browse.phtml:393
+#, php-format
+msgid "Latest version compatible with Omeka S %s"
+msgstr "Остання версія, сумісна з Omeka S %s"
+
+#: view/easy-admin/admin/module/browse.phtml:396
+msgid "Latest version, not compatible with this Omeka S"
+msgstr "Остання версія, несумісна з цією версією Omeka S"
+
+#: view/easy-admin/admin/module/browse.phtml:396
+#, php-format
+msgid "latest: %s"
+msgstr "остання: %s"
+
+#: view/easy-admin/admin/module/browse.phtml:399
+msgid "No compatible version available"
+msgstr "Немає доступної сумісної версії"
+
+#: view/easy-admin/admin/module/browse.phtml:399
+msgid "(incompatible)"
+msgstr "(несумісний)"
+
+#: view/easy-admin/admin/module/browse.phtml:402
+msgid "Compatibility unknown (github/gitlab list)"
+msgstr "Сумісність невідома (список github/gitlab)"
+
+#: view/easy-admin/admin/module/browse.phtml:408
+msgid "Error: invalid Module.php"
+msgstr "Помилка: некоректний Module.php"
+
+#: view/easy-admin/admin/module/browse.phtml:410
+#: view/easy-admin/admin/module/browse.phtml:435
+msgid "No modules found."
+msgstr "Модулів не знайдено."
+
+#: view/easy-admin/admin/module/browse.phtml:462
+msgid "Install new module from catalogue"
+msgstr "Встановити новий модуль із каталогу"
+
+#: view/easy-admin/admin/module/browse.phtml:464
+msgid "Select the modules to install or use a curated selection."
+msgstr "Виберіть модулі для встановлення або скористайтеся підготовленим списком."
+
+#: view/easy-admin/admin/module/browse.phtml:465
+#, php-format
+msgid "For more information, see pages of known %1$smodules%2$s or %3$sOmeka.org%2$s."
+msgstr "Для отримання додаткової інформації див. сторінки відомих %1$sмодулів%2$s або %3$sOmeka.org%2$s."
+
+#: view/easy-admin/admin/module/browse.phtml:471
+msgid "Curated selection"
+msgstr "Підготовлений список"
+
+#: view/easy-admin/admin/module/browse.phtml:473
+msgid "Select a selection…"
+msgstr "Виберіть список…"
+
+#: view/easy-admin/admin/module/browse.phtml:507
+#: view/easy-admin/admin/theme/browse.phtml:275
+msgid "Install selected"
+msgstr "Встановити вибрані"
+
+#: view/easy-admin/admin/module/integrity-report.phtml:19
+msgid "Integrity report — Modules"
+msgstr "Звіт про цілісність — Модулі"
+
+#: view/easy-admin/admin/module/integrity-report.phtml:26
+msgid "Back to modules"
+msgstr "Назад до модулів"
+
+#: view/easy-admin/admin/module/integrity-report.phtml:30
+msgid "No integrity data available. Generate checksums first by installing or updating modules."
+msgstr "Дані про цілісність відсутні. Спочатку згенеруйте контрольні суми, встановивши або оновивши модулі."
+
+#: view/easy-admin/admin/module/integrity-report.phtml:38
+#: view/easy-admin/admin/module/show-details.phtml:112
+#: view/easy-admin/admin/theme/integrity-report.phtml:38
+#: view/easy-admin/admin/theme/show-details.phtml:137
+msgid "Added"
+msgstr "Додано"
+
+#: view/easy-admin/admin/module/integrity-report.phtml:39
+#: view/easy-admin/admin/module/show-details.phtml:120
+#: view/easy-admin/admin/theme/integrity-report.phtml:39
+#: view/easy-admin/admin/theme/show-details.phtml:145
+msgid "Deleted"
+msgstr "Видалено"
+
+#: view/easy-admin/admin/module/integrity-report.phtml:49
+#: view/easy-admin/admin/theme/integrity-report.phtml:49
+msgid "Clean"
+msgstr "Чисто"
+
+#: view/easy-admin/admin/module/remove-confirm.phtml:18
+#, php-format
+msgid "Remove module \"%s\""
+msgstr "Видалити модуль \"%s\""
+
+#: view/easy-admin/admin/module/remove-confirm.phtml:22
+#, php-format
+msgid "Are you sure you would like to remove the module %s?"
+msgstr "Ви впевнені, що хочете видалити модуль %s?"
+
+#: view/easy-admin/admin/module/remove-confirm.phtml:26
+#, php-format
+msgid "%1$s: this action will uninstall the module from the database and delete all its files. A backup will be created."
+msgstr "%1$s: ця дія видалить модуль із бази даних та зітре всі його файли. Буде створено резервну копію."
+
+#: view/easy-admin/admin/module/remove-confirm.phtml:30
+msgid "This module has been modified locally."
+msgstr "Цей модуль був змінений локально."
+
+#: view/easy-admin/admin/module/remove-confirm.phtml:44
+#: view/easy-admin/admin/theme/remove-confirm.phtml:44
+msgid "Confirm removal"
+msgstr "Підтвердити видалення"
+
+#: view/easy-admin/admin/module/show-details.phtml:25
+#: view/easy-admin/admin/theme/show-details.phtml:37
+msgid "Installed version"
+msgstr "Встановлена версія"
+
+#: view/easy-admin/admin/module/show-details.phtml:53
+#: view/easy-admin/admin/theme/show-details.phtml:79
+msgid "Link"
+msgstr "Посилання"
+
+#: view/easy-admin/admin/module/show-details.phtml:65
+#: view/easy-admin/admin/theme/show-details.phtml:90
+msgid "Omeka.org"
+msgstr "Omeka.org"
+
+#: view/easy-admin/admin/module/show-details.phtml:66
+#: view/easy-admin/admin/theme/show-details.phtml:91
+msgid "View on Omeka.org"
+msgstr "Переглянути на Omeka.org"
+
+#: view/easy-admin/admin/module/show-details.phtml:72
+#: view/easy-admin/admin/theme/show-details.phtml:97
+msgid "Omeka S version required"
+msgstr "Необхідна версія Omeka S"
+
+#: view/easy-admin/admin/module/show-details.phtml:79
+#: view/easy-admin/admin/theme/show-details.phtml:104
+msgid "Local"
+msgstr "Локально"
+
+#: view/easy-admin/admin/module/show-details.phtml:84
+#: view/easy-admin/admin/theme/show-details.phtml:109
+msgid "Catalogue version"
+msgstr "Версія в каталозі"
+
+#: view/easy-admin/admin/module/show-details.phtml:91
+#: view/easy-admin/admin/theme/show-details.phtml:116
+msgid "Dependencies"
+msgstr "Залежності"
+
+#: view/easy-admin/admin/module/show-details.phtml:98
+#: view/easy-admin/admin/theme/show-details.phtml:123
+msgid "Integrity"
+msgstr "Цілісність"
+
+#: view/easy-admin/admin/module/show-details.phtml:100
+#: view/easy-admin/admin/theme/show-details.phtml:125
+msgid "All files match the reference checksums."
+msgstr "Усі файли відповідають еталонним контрольним сумам."
+
+#: view/easy-admin/admin/module/show-details.phtml:102
+#: view/easy-admin/admin/theme/show-details.phtml:127
+msgid "Some files have been modified."
+msgstr "Деякі файли були змінені."
+
+#: view/easy-admin/admin/module/show-details.phtml:128
+#: view/easy-admin/admin/theme/show-details.phtml:153
+msgid "No reference checksums available."
+msgstr "Еталонні контрольні суми відсутні."
+
+#: view/easy-admin/admin/module/update-confirm.phtml:15
+#, php-format
+msgid "Update module \"%s\""
+msgstr "Оновити модуль \"%s\""
+
+#: view/easy-admin/admin/module/update-confirm.phtml:25
+#: view/easy-admin/admin/theme/update-confirm.phtml:25
+#, php-format
+msgid "Current version: %s"
+msgstr "Поточна версія: %s"
+
+#: view/easy-admin/admin/module/update-confirm.phtml:26
+#: view/easy-admin/admin/theme/update-confirm.phtml:26
+#, php-format
+msgid "New version: %s"
+msgstr "Нова версія: %s"
+
+#: view/easy-admin/admin/module/update-confirm.phtml:30
+#: view/easy-admin/admin/theme/update-confirm.phtml:30
+msgid "The installed version is already up to date or newer than the catalogue version. The catalogue may not be updated yet."
+msgstr "Встановлена версія вже є актуальною або новішою за версію в каталозі. Можливо, каталог ще не оновився."
+
+#: view/easy-admin/admin/module/update-confirm.phtml:36
+msgid "This module has been modified locally. Updating will overwrite your changes. A backup will be created."
+msgstr "Цей модуль був змінений локально. Оновлення перезапише ваші зміни. Буде створено резервну копію."
+
+#: view/easy-admin/admin/module/update-confirm.phtml:38
+#: view/easy-admin/admin/theme/update-confirm.phtml:38
+msgid "Modified files:"
+msgstr "Змінені файли:"
+
+#: view/easy-admin/admin/module/update-confirm.phtml:46
+#: view/easy-admin/admin/theme/update-confirm.phtml:46
+msgid "Added files:"
+msgstr "Додані файли:"
+
+#: view/easy-admin/admin/module/update-confirm.phtml:54
+#: view/easy-admin/admin/theme/update-confirm.phtml:54
+msgid "Deleted files:"
+msgstr "Видалені файли:"
+
+#: view/easy-admin/admin/module/update-confirm.phtml:66
+msgid "WARNING: It is recommended to do a backup before any upgrade."
+msgstr "УВАГА: Перед будь-яким оновленням рекомендується зробити резервну копію."
+
+#: view/easy-admin/admin/module/update-confirm.phtml:89
+msgid "Run database migrations automatically"
+msgstr "Автоматично запускати міграції бази даних"
+
+#: view/easy-admin/admin/module/update-confirm.phtml:91
+#: view/easy-admin/admin/theme/update-confirm.phtml:76
+msgid "Confirm update"
+msgstr "Підтвердити оновлення"
+
+#: view/easy-admin/admin/theme/browse.phtml:32
+msgid "Manage themes"
+msgstr "Керування темами"
+
+#: view/easy-admin/admin/theme/browse.phtml:40
+msgid "The theme catalogue could not be loaded. Update detection is unavailable. Check the server internet access or refresh the catalogue."
+msgstr "Не вдалося завантажити каталог тем. Виявлення оновлень недоступне. Перевірте доступ сервера до інтернету або оновіть каталог."
+
+#: view/easy-admin/admin/theme/browse.phtml:46
+#, php-format
+msgid "The directory \"%s\" is not writeable. Theme installation, update and removal are disabled."
+msgstr "Директорія \"%s\" недоступна для запису. Встановлення, оновлення та видалення тем вимкнено."
+
+#: view/easy-admin/admin/theme/browse.phtml:51
+msgid "Install new theme"
+msgstr "Встановити нову тему"
+
+#: view/easy-admin/admin/theme/browse.phtml:187
+#, php-format
+msgid "→ %s"
+msgstr "→ %s"
+
+#: view/easy-admin/admin/theme/browse.phtml:216
+msgid "No themes found."
+msgstr "Тем не знайдено."
+
+#: view/easy-admin/admin/theme/browse.phtml:243
+msgid "Install new theme from catalogue"
+msgstr "Встановити нову тему з каталогу"
+
+#: view/easy-admin/admin/theme/browse.phtml:245
+msgid "Select the themes to install."
+msgstr "Виберіть теми для встановлення."
+
+#: view/easy-admin/admin/theme/browse.phtml:246
+#, php-format
+msgid "For more information, see pages of known %1$sthemes%2$s or %3$sOmeka.org%2$s."
+msgstr "Для отримання додаткової інформації див. сторінки відомих %1$sтем%2$s або %3$sOmeka.org%2$s."
+
+#: view/easy-admin/admin/theme/integrity-report.phtml:19
+msgid "Integrity report — Themes"
+msgstr "Звіт про цілісність — Теми"
+
+#: view/easy-admin/admin/theme/integrity-report.phtml:26
+msgid "Back to themes"
+msgstr "Назад до тем"
+
+#: view/easy-admin/admin/theme/integrity-report.phtml:30
+msgid "No integrity data available. Generate checksums first by installing or updating themes."
+msgstr "Дані про цілісність відсутні. Спочатку згенеруйте контрольні суми, встановивши або оновивши теми."
+
+#: view/easy-admin/admin/theme/remove-confirm.phtml:18
+#, php-format
+msgid "Remove theme \"%s\""
+msgstr "Видалити тему \"%s\""
+
+#: view/easy-admin/admin/theme/remove-confirm.phtml:22
+#, php-format
+msgid "Are you sure you would like to remove the theme %s?"
+msgstr "Ви впевнені, що хочете видалити тему %s?"
+
+#: view/easy-admin/admin/theme/remove-confirm.phtml:26
+#, php-format
+msgid "%1$s: this action will delete all theme files. A backup will be created."
+msgstr "%1$s: ця дія видалить усі файли теми. Буде створено резервну копію."
+
+#: view/easy-admin/admin/theme/remove-confirm.phtml:30
+msgid "This theme has been modified locally."
+msgstr "Ця тема була змінена локально."
+
+#: view/easy-admin/admin/theme/show-details.phtml:56
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Відкрити %s у новій вкладці"
+
+#: view/easy-admin/admin/theme/update-confirm.phtml:15
+#, php-format
+msgid "Update theme \"%s\""
+msgstr "Оновити тему \"%s\""
+
+#: view/easy-admin/admin/theme/update-confirm.phtml:36
+msgid "This theme has been modified locally. Updating will overwrite your changes. A backup will be created."
+msgstr "Ця тема була змінена локально. Оновлення перезапише ваші зміни. Буде створено резервну копію."
+
+#: view/omeka/admin/asset/add-form.phtml:41
+msgid "Optimize size for web (may degrade quality)"
+msgstr "Оптимізувати розмір для веб (може погіршитися якість)"
+
+#: view/omeka/admin/asset/add-form.phtml:45
+msgid "Store and serve with original name"
+msgstr "Зберігати та надавати з оригінальною назвою"
+
+#: view/omeka/admin/asset/show-details.phtml:22
+msgid "[unknown]"
+msgstr "[невідомо]"
+
+#: view/omeka/admin/asset/sidebar-select.phtml:46
+msgid "Search by filename…"
+msgstr "Пошук за назвою файлу…"
+
+#: view/omeka/admin/asset/sidebar-select.phtml:46
+msgid "Search assets by filename"
+msgstr "Пошук медіафайлів за назвою файлу"
+
+#: view/omeka/admin/media/show-details-renderer.phtml:14
+msgid "Renderer"
+msgstr "Візуалізатор"
+
+#: data/scripts/upgrade.php:63 data/scripts/upgrade.php:148
+#: data/scripts/upgrade.php:166
+msgid "The module replaces the module {module}. The upgrade is automatic."
+msgstr "Цей модуль замінює модуль {module}. Оновлення відбувається автоматично."
+
+#: data/scripts/upgrade.php:68
+msgid "It’s now possible to install {link}modules and themes{link_end}."
+msgstr "Тепер можна встановлювати {link}модулі та теми{link_end}."
+
+#: data/scripts/upgrade.php:94
+msgid "A anti-concurrent editing feature has been added: when a user opens a resource for edition, others users cannot edit it until submission."
+msgstr "Додано функцію запобігання одночасному редагуванню: коли один користувач відкриває ресурс для редагування, інші користувачі не можуть редагувати його до збереження змін."
+
+#: data/scripts/upgrade.php:98 data/scripts/upgrade.php:114
+msgid "This option can be enabled/disabled in {link}main settings{link_end}."
+msgstr "Цю опцію можна увімкнути/вимкнути в {link}головних налаштуваннях{link_end}."
+
+#: data/scripts/upgrade.php:111
+msgid "The content locks are removed after 24h by default."
+msgstr "За замовчуванням блокування вмісту знімається через 24 години."
+
+#: data/scripts/upgrade.php:124
+msgid "A task has been added to manage precise xml media types, for example \"application/alto+xml\" instead of \"text/xml\"."
+msgstr "Додано завдання для керування точними типами медіа XML, наприклад \"application/alto+xml\" замість \"text/xml\"."
+
+#: data/scripts/upgrade.php:128
+msgid "This task can be run via the main {link}menu{link_end}."
+msgstr "Це завдання можна запустити через головне {link}меню{link_end}."
+
+#: data/scripts/upgrade.php:157
+msgid "easyadmin_maintenance_text"
+msgstr "easyadmin_maintenance_text"
+
+#: data/scripts/upgrade.php:171
+msgid "It’s now possible to set the site in {link}maintenance mode{link_end} for public or users."
+msgstr "Тепер можна перевести сайт у {link}режим технічного обслуговування{link_end} для відвідувачів або користувачів."
+
+#: data/scripts/upgrade.php:185
+msgid "An {link}soption{link_end} allows to display a link from the resource admin page to the public page."
+msgstr "Окрема {link}опція{link_end} дозволяє відображати посилання з адмін-сторінки ресурсу на його публічну сторінку."
+
+#: data/scripts/upgrade.php:212 Module.php:256
+msgid "The module \"{module}\" was upgraded by module \"{module_2}\" and uninstalled."
+msgstr "Модуль \"{module}\" було оновлено модулем \"{module_2}\" та видалено."
+
+#: data/scripts/upgrade.php:222
+msgid "An {link}option{link_end} allows to display links to previous and next resources."
+msgstr "{link}Опція{link_end} дозволяє відображати посилання на попередній та наступний ресурси."
+
+#: data/scripts/upgrade.php:241
+msgid "The script for tasks was updated and option `--job` is now passed by default. Check your cron tasks if you use it."
+msgstr "Скрипт завдань оновлено, і тепер параметр `--job` передається за замовчуванням. Перевірте свої завдання cron, якщо ви використовуєте його."
+
+#: data/scripts/upgrade.php:248
+msgid "New tasks were added to set the primary media of all items and to check resources."
+msgstr "Додано нові завдання для призначення головного медіафайлу для всіх елементів та для перевірки ресурсів."
+
+#: data/scripts/upgrade.php:256
+msgid "The directory \"{dir}\" is not writeable. The backup feature is disabled until permissions are fixed."
+msgstr "Директорія \"{dir}\" недоступна для запису. Функцію резервного копіювання вимкнено, поки не будуть виправлені права доступу."
+
+#: data/scripts/upgrade.php:262
+msgid "A new task allows to backup Omeka installation files (without directory /files)."
+msgstr "Нове завдання дозволяє створювати резервну копію інсталяційних файлів Omeka (без директорії /files)."
+
+#: data/scripts/upgrade.php:267
+msgid "A new task allows to clear php caches (code and data), in particular after an update or direct modification of code."
+msgstr "Нове завдання дозволяє очищати кеш PHP (код та дані), зокрема після оновлення або прямої зміни коду."
+
+#: data/scripts/upgrade.php:289
+msgid "The directory \"{dir}\" is not writeable. Bulk import features are disabled until permissions are fixed."
+msgstr "Директорія \"{dir}\" недоступна для запису. Функції масового імпорту вимкнено, поки не будуть виправлені права доступу."
+
+#: data/scripts/upgrade.php:295
+msgid "A new task allows to loop resources, for example to manage a new setting in template or in parameters via triggers."
+msgstr "Нове завдання дозволяє робити обхід (ітерацію) ресурсів, наприклад, для керування новим налаштуванням у шаблоні або в параметрах за допомогою тригерів."
+
+#: data/scripts/upgrade.php:300
+msgid "It is now possible to bulk upload files without any server limit (file size, post size, number of files) in item form and in a separate form (feature moved from module {link_module}Bulk Import{link_end}, fix {link_github}omeka/omeka-s #1785{link_end})."
+msgstr "Тепер можна масово завантажувати файли без жодних серверних обмежень (розмір файлу, розмір запиту, кількість файлів) у формі елемента та в окремій формі (функцію перенесено з модуля {link_module}Bulk Import{link_end}, виправлення {link_github}omeka/omeka-s #1785{link_end})."
+
+#: data/scripts/upgrade.php:311
+msgid "A new option allows to notify new version of inactive modules."
+msgstr "Нова опція дозволяє сповіщати про нові версії неактивних модулів."
+
+#: data/scripts/upgrade.php:318
+msgid "It is now possible to optimize assets for web."
+msgstr "Тепер можна оптимізувати медіафайли для веб."
+
+#: data/scripts/upgrade.php:341
+msgid "It is now possible to install a curated selection of modules."
+msgstr "Тепер можна встановити підготовлений список модулів."
+
+#: data/scripts/upgrade.php:348
+msgid "It is now possible to upload and delete local files in a configurated directory."
+msgstr "Тепер можна завантажувати та видаляти локальні файли в налаштованій директорії."
+
+#: data/scripts/upgrade.php:355
+msgid "To allow to upload files in a specific path outside of directory files/, update the file local.config.php."
+msgstr "Щоб дозволити завантаження файлів у специфічний шлях за межами директорії files/, оновіть файл local.config.php."
+
+#: data/scripts/upgrade.php:367
+msgid "It is now possible to define regular tasks to remove sessions regularly. A first cleaning of old ones is launched."
+msgstr "Тепер можна визначити регулярні завдання для систематичного видалення сесій. Запущено перше очищення застарілих сесій."
+
+#: data/scripts/upgrade.php:394
+msgid "The feature to lock concurrent editing was moved to the new module {link}Lock Edit{link_end}. You should install it if you need it."
+msgstr "Функцію блокування одночасного редагування перенесено до нового модуля {link}Lock Edit{link_end}. Вам слід встановити його, якщо він вам потрібен."
+
+#: data/scripts/upgrade.php:404 data/scripts/task.php:21
+msgid ""
+"Usage: php data/scripts/task.php [arguments]\n"
+"\n"
+"Required arguments:\n"
+"  -t --task [Name]\n"
+"\t\tFull class of a job (\"EasyAdmin\\Job\\LoopItems\"). May be its\n"
+"\t\tbasename (\"LoopItems\"). You should take care of case\n"
+"\t\tsensitivity and escaping \"\\\" or quoting name on cli.\n"
+"\n"
+"  -u --user-id [#id]\n"
+"\t\tThe Omeka user id is required, else the job won’t have any\n"
+"\t\trights.\n"
+"\n"
+"Recommended arguments:\n"
+"  -s --server-url [url]\n"
+"\t\tThe url of the server to build resource urls (default:\n"
+"\t\t\"http://localhost\").\n"
+"\n"
+"  -b --base-path [path]\n"
+"\t\tThe path to complete the server url (default: \"/\").\n"
+"\n"
+"Optional arguments:\n"
+"  -a --args [json]\n"
+"\t\tArguments to pass to the task. Arguments are specific to\n"
+"\t\teach job. To find them, check the code, or run a job\n"
+"\t\tmanually then check the job page in admin interface.\n"
+"\n"
+"  -k --as-task\n"
+"\t\tProcess a a simple task and do not create a job. May be\n"
+"\t\tused for tasks that do not need to be checked as a job.\n"
+"\t\tThis is the inverse of the deprecated argument --job.\n"
+"\n"
+"Deprecated arguments:\n"
+"  -j --job\n"
+"\t\tCreate a standard job that will be checkable in admin\n"
+"\t\tinterface. In any case, all logs are available in logs with\n"
+"\t\ta reference code. It allows to process jobs that are not\n"
+"\t\ttaskable.\n"
+"\t\tThis option is now set by default and is useless.\n"
+"\n"
+"Other arguments:\n"
+"  -h --help\n"
+"\t\tThis help."
+msgstr ""
+
+#: data/scripts/task.php:81
+#, php-format
+msgid "The script \"%s\" must be run from the command line."
+msgstr "Скрипт \"%s\" необхідно запускати з командного рядка."
+
+#: data/scripts/task.php:121
+msgid "The job arguments are not a valid json object."
+msgstr "Аргументи завдання не є коректним об'єктом JSON."
+
+#: data/scripts/task.php:129
+msgid "The option \"--job\" is set by default and is deprecated."
+msgstr "Параметр \"--job\" встановлюється за замовчуванням і є застарілим."
+
+#: data/scripts/task.php:148
+msgid "The task name must be set and exist."
+msgstr "Назва завдання має бути вказана та існувати."
+
+#: data/scripts/task.php:158
+msgid "The task name contains invalid characters."
+msgstr "Назва завдання містить недопустимі символи."
+
+#: data/scripts/task.php:207
+#, php-format
+msgid "The task \"%s\" should be set and exist."
+msgstr "Завдання \"%s\" має бути вказане та існувати."
+
+#: data/scripts/task.php:215
+msgid "The user id must be set and exist."
+msgstr "ID користувача має бути вказаний та існувати."
+
+#: data/scripts/task.php:229
+msgid "Database is not available. Check if php-mysql is installed with the php version available on cli."
+msgstr "База даних недоступна. Перевірте, чи встановлено розширення php-mysql для тієї версії PHP, яка використовується в інтерфейсі командного рядка (CLI)."
+
+#: data/scripts/task.php:233
+msgid "The database does not exist."
+msgstr "База даних не існує."
+
+#: data/scripts/task.php:242
+#, php-format
+msgid "The user #%d is set for the task \"%s\", but doesn’t exist."
+msgstr "Користувач #%d призначений для завдання \"%s\", але він не існує."
+
+#: data/scripts/task.php:260
+msgid "No server url passed, so use: --server-url \"http://localhost\""
+msgstr "URL-адресу сервера не передано, тому використовується: --server-url \"http://localhost\""
+
+#: data/scripts/task.php:269
+msgid "No base path passed, so use: --base-path \"/\""
+msgstr "Базовий шлях не передано, тому використовується: --base-path \"/\""
+
+#: data/scripts/task.php:277
+msgid "Invalid server URL given; use --server-url <scheme://host>"
+msgstr "Вказано некоректну URL-адресу сервера; використовуйте --server-url <схема://хост>"
+
+#: data/scripts/task.php:364
+#, php-format
+msgid "Task \"%1$s\" is starting (job: #%2$d, reference: %3$s)."
+msgstr "Завдання \"%1$s\" запускається (задача: #%2$d, посилання: %3$s)."
+
+#: data/scripts/task.php:366
+#, php-format
+msgid "Task \"%1$s\" is starting (reference: %2$s)."
+msgstr "Завдання \"%1$s\" запускається (посилання: %2$s)."
+
+#: data/scripts/task.php:368
+#, php-format
+msgid "Task \"%1$s\" is starting (job: #%2$d)."
+msgstr "Завдання \"%1$s\" запускається (задача: #%2$d)."
+
+#: data/scripts/task.php:370
+#, php-format
+msgid "Task \"%1$s\" is starting."
+msgstr "Завдання \"%1$s\" запускається."
+
+#: data/scripts/task.php:374
+msgid "Task is starting."
+msgstr "Завдання запускається."
+
+#: data/scripts/task.php:388
+#, php-format
+msgid "Task \"%1$s\" has an error: %2$s"
+msgstr "Завдання \"%1$s\" містить помилку: %2$s"
+
+#: data/scripts/task.php:393
+msgid "Task ended."
+msgstr "Завдання завершено."
+
+#: data/scripts/task.php:394
+#, php-format
+msgid "Task \"%1$s\" ended."
+msgstr "Завдання \"%1$s\" завершено."
+
+#: Module.php:158
+msgid "The libraries should be installed. See module’s installation documentation."
+msgstr "Необхідно встановити бібліотеки. Див. документацію зі встановлення модуля."
+
+#: Module.php:218
+msgid "Upgrading module BulkCheck: Unable to rename directory \"files/bulk_check\" into \"files/check\". Trying to create it."
+msgstr "Оновлення модуля BulkCheck: Не вдалося перейменувати директорію \"files/bulk_check\" на \"files/check\". Спроба створити її з нуля."
+
+#: Module.php:236
+msgid "These directories are not writeable: {dirs}. Related features (check, backup, bulk import) are disabled until permissions are fixed."
+msgstr "Ці директорії недоступні для запису: {dirs}. Пов'язані функції (перевірка, резервне копіювання, масовий імпорт) вимкнено, поки не будуть виправлені права доступу."
+
+#: Module.php:294
+msgid "All stored files from checks and fixes, if any, will be removed from folder \"{folder}\"."
+msgstr "Усі збережені файли перевірок та виправлень (якщо такі є) будуть видалені з папки \"{folder}\"."
+
+#: Module.php:1148
+msgid "View this {resource_type} in \"{site}\""
+msgstr "Переглянути цей {resource_type} на сайті \"{site}\""
+
+#: Module.php:1329
+msgid "File successfuly uploaded."
+msgstr "Файл успішно завантажено."
+
+#: Module.php:1330
+msgid "The total of file sizes exceeds the the server limit directive."
+msgstr "Загальний розмір файлів перевищує ліміт, встановлений у директивах сервера."
+
+#: Module.php:1331
+msgid "The file size exceeds the specified limit."
+msgstr "Розмір файлу перевищує вказаний ліміт."
+
+#: Module.php:1332
+msgid "The file was only partially uploaded."
+msgstr "Файл було завантажено лише частково."
+
+#: Module.php:1333
+msgid "No file was uploaded."
+msgstr "Жодного файлу не було завантажено."
+
+#: Module.php:1334
+msgid "The temporary folder to store the file is missing."
+msgstr "Тимчасова папка для зберігання файлу відсутня."
+
+#: Module.php:1335
+msgid "Failed to write file to disk."
+msgstr "Не вдалося записати файл на диск."
+
+#: Module.php:1336
+msgid "A PHP extension stopped the file upload."
+msgstr "Розширення PHP зупинило завантаження файлу."
+
+#: Module.php:1351 Module.php:1356
+msgid "There is no uploaded files."
+msgstr "Завантажених файлів немає."
+
+#: Module.php:1375
+msgid "File #{index} \"{filename}\" has an error: {error}."
+msgstr "Файл #{index} \"{filename}\" містить помилку: {error}."
+
+#: Module.php:1382
+msgid "File #{index} \"{filename}\" must not start with a \".\"."
+msgstr "Назва файлу #{index} \"{filename}\" не повинна починатися з \".\"."
+
+#: Module.php:1389
+msgid "File #{index} \"{filename}\" must not contain a reserved character."
+msgstr "Назва файлу #{index} \"{filename}\" не повинна містити зарезервованих символів."
+
+#: Module.php:1396
+msgid "File #{index} temp name \"{filename}\" must not contain a reserved character."
+msgstr "Тимчасова назва файлу #{index} \"{filename}\" не повинна містити зарезервованих символів."
+
+#: Module.php:1404
+msgid "File #{index} \"{filename}\" is an empty file."
+msgstr "Файл #{index} \"{filename}\" є порожнім."
+
+#: Module.php:1574
+msgid "An error occurred when fetching asset \"{asset_filename}\" (#{asset_id}): {errors}"
+msgstr "Виникла помилка під час отримання медіафайлу \"{asset_filename}\" (#{asset_id}): {errors}"
+
+#: Module.php:1589
+msgid "An error occurred when optimizing asset \"{asset_filename}\" (#{asset_id}): {error}"
+msgstr "Виникла помилка під час оптимізації медіафайлу \"{asset_filename}\" (#{asset_id}): {error}"
+
+#: Module.php:1618
+msgid "An error occurred when storing asset \"{asset_filename}\" (#{asset_id}): {error}"
+msgstr "Виникла помилка під час збереження медіафайлу \"{asset_filename}\" (#{asset_id}): {error}"
+
+#: Module.php:1654
+msgid "The asset \"{asset_filename}\" (#{asset_id}) has been successfully optimized by {percent}%, from {size_1} to {size_2} bytes."
+msgstr "Медіафайл \"{asset_filename}\" (#{asset_id}) успішно оптимізовано на {percent}%, з {size_1} до {size_2} байт."
+
+#: Module.php:1702
+msgid "Asset #{asset_id}: cannot rename, file \"{filename}\" not found in asset directory."
+msgstr "Медіафайл #{asset_id}: не вдалося перейменувати, файл \"{filename}\" не знайдено в директорії медіафайлів."
+
+#: Module.php:1748
+msgid "Unable to rename asset file from \"{old}\" to \"{new}\": {error}. Check that the web server has write permission on the directory \"{dir}\"."
+msgstr "Не вдалося перейменувати медіафайл з \"{old}\" на \"{new}\": {error}. Перевірте, чи має вебсервер права на запис у директорії \"{dir}\"."
+
+#: Module.php:1805
+msgid "Store with original name"
+msgstr "Зберігати з оригінальною назвою"
+
+#: src/Mvc/Controller/Plugin/Addons.php:385
+msgid "The addon \"{name}\" is managed by Composer and cannot be updated here."
+msgstr "Доповнення \"{name}\" керується через Composer і не може бути оновлене тут."
+
+#: src/Mvc/Controller/Plugin/Addons.php:399
+#: src/Mvc/Controller/Plugin/Addons.php:556
+#: src/Mvc/Controller/Plugin/Addons.php:1226
+msgid "The {type} directory is not writeable by the server."
+msgstr "Директорія {type} недоступна для запису сервером."
+
+#: src/Mvc/Controller/Plugin/Addons.php:407
+#: src/Mvc/Controller/Plugin/Addons.php:564
+msgid "The addon \"{name}\" is not installed."
+msgstr "Доповнення \"{name}\" не встановлено."
+
+#: src/Mvc/Controller/Plugin/Addons.php:426
+#: src/Mvc/Controller/Plugin/Addons.php:1261
+msgid "No version of \"{name}\" is compatible with this Omeka S."
+msgstr "Жодна версія \"{name}\" не сумісна з цією версією Omeka S."
+
+#: src/Mvc/Controller/Plugin/Addons.php:437
+msgid "No download URL available for \"{name}\"."
+msgstr "Немає доступної URL-адреси для завантаження \"{name}\"."
+
+#: src/Mvc/Controller/Plugin/Addons.php:447
+msgid "Unable to fetch the update for \"{name}\" from {url}. Check the server internet access and that \"allow_url_fopen\" is enabled."
+msgstr "Не вдалося отримати оновлення для \"{name}\" з {url}. Перевірте доступ сервера до інтернету та переконайтеся, що опція \"allow_url_fopen\" увімкнена."
+
+#: src/Mvc/Controller/Plugin/Addons.php:460
+msgid "An error occurred during the unzipping of \"{name}\"."
+msgstr "Виникла помилка під час розархівування \"{name}\"."
+
+#: src/Mvc/Controller/Plugin/Addons.php:472
+msgid "Unable to backup the current version of \"{name}\"."
+msgstr "Не вдалося створити резервну копію поточної версії \"{name}\"."
+
+#: src/Mvc/Controller/Plugin/Addons.php:493
+#: src/Mvc/Controller/Plugin/Addons.php:1301
+msgid "The archive for \"{name}\" does not contain a directory."
+msgstr "Архів для \"{name}\" не містить директорії."
+
+#: src/Mvc/Controller/Plugin/Addons.php:513
+msgid "Failed to install the update for \"{name}\" (move from temp failed). The previous version has been restored."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1233
+msgid "Don’t forget to protect the {type} directory from writing after installation."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1240
+msgid "The {type} \"{name}\" already exists. Use update instead."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1272
+msgid "Unable to fetch the {type} \"{name}\". Check the server internet access and that \"allow_url_fopen\" is enabled."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1283
+msgid "An error occurred during the unzipping of the {type} \"{name}\"."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1317
+msgid "Failed to install the {type} \"{name}\"."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1338
+msgid "The module \"{name}\" requires the dependency \"Generic\" version \"{version}\" available first."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1351
+msgid "If \"{name}\" doesn’t appear in the list of {type}, its directory may need to be renamed."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1359
+msgid "{type} uploaded successfully"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1364
+msgid "It is always recommended to read the original readme or help of the addon."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1478
+msgid "/^[a-zA-Z]:/"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/Addons.php:1673
+msgid "Failed to execute command: {command}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:75
+msgid "Sender email: {email}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:80
+msgid "Sender email: Not configured (will use server default)"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:93
+msgid "Transport type: sendmail (default - no explicit configuration)"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:96
+msgid "Note: Using local sendmail requires proper DNS records (SPF, DKIM, DMARC, PTR) for good deliverability. Consider using SMTP relay instead."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:100
+msgid "Transport type: {value}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:110
+msgid "SMTP host: {value}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:116
+msgid "SMTP port: {value}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:122
+msgid "SMTP name (HELO): {value}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:131
+msgid "Connection class: {value}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:139
+msgid "Security: {value}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:144
+msgid "Security: None (not recommended)"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:150
+msgid "Authentication: Yes (user: {value})"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:155
+msgid "Authentication: No"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:165
+msgid "Warning: Port 465 requires implicit SSL. Try \"ssl\" => \"ssl\" instead of \"ssl\" => \"tls\". STARTTLS (\"tls\") is for port 587."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:169
+msgid "Warning: Port 587 requires STARTTLS. Try \"ssl\" => \"tls\" instead of \"ssl\" => \"ssl\". Implicit SSL (\"ssl\") is for port 465."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:173
+msgid "Warning: Port 25 does not support implicit SSL. Try \"ssl\" => \"tls\" for STARTTLS or remove the \"ssl\" option."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:721
+msgid "Cannot check DNS records: no domain provided and sender email is not configured."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:737
+msgid "Email deliverability score: {passed}/{total} checks passed ({percentage}%)"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:759
+msgid "Recommended: Switch to SMTP transport using \"{host}\" for better deliverability."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:768
+msgid "Config: Your SMTP host \"{current}\" is correctly configured (matches recommended \"{recommended}\")."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:773
+msgid "Note: Your SMTP host \"{current}\" differs from detected mail server \"{recommended}\". This may be intentional if using a different mail provider."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:781
+msgid "Checking DNS records for domain: {domain} (server IP: {ip})"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:786
+msgid "Checking DNS records for domain: {domain}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:800
+msgid "MX: OK — Primary: {primary}{provider}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:805
+msgid "MX: MISSING — No mail server configured for {domain}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:809
+msgid "MX: Add MX record for \"{domain}\" pointing to your mail server."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:817
+msgid "SPF: OK — {record}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:822
+msgid "SPF: MISSING"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:825
+msgid "SPF: Add TXT record at \"{domain}\" with value: {record}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:836
+msgid "DKIM: OK (selector \"{selector}\") — {record}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:844
+msgid "DKIM: MISSING (selector \"{selector}\")"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:856
+msgid "DKIM (own mail server): Add TXT record at \"{dkim_domain}\" with value:<br><pre>{record}</pre>Private key (configure in your mail server, e.g. OpenDKIM):<br><pre>{private_key}</pre>"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:867
+msgid "DKIM: Failed to generate key. Add TXT record at \"{dkim_domain}\" with value: {record}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:876
+msgid "DKIM: Add TXT record at \"{dkim_domain}\". If using SMTP relay, ask your mail provider for the public key. If running your own mail server, check the box to generate a key pair."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:887
+msgid "DMARC: OK — {record}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:892
+msgid "DMARC: MISSING"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:895
+msgid "DMARC: Add TXT record at \"{dmarc_domain}\" with value: {record}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:915
+msgid "PTR: OK — {ip} resolves to {hostname}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:924
+msgid "PTR: MISMATCH — {ip} resolves to {hostname} (does not match {domain})"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:932
+msgid "PTR (reverse DNS): Set reverse DNS for IP {ip} to \"mail.{domain}\" in your server/VPS provider panel ({provider}). Current value \"{hostname}\" causes email rejection."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:941
+#: src/Mvc/Controller/Plugin/CheckMailer.php:964
+msgid "Important: First create an A record for \"mail.{domain}\" pointing to {ip} at your domain registrar ({registrar}), then wait for DNS propagation (up to 24h) before configuring the PTR."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:952
+msgid "PTR: NOT CONFIGURED for {ip}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:956
+msgid "PTR (reverse DNS): Set reverse DNS for IP {ip} to \"mail.{domain}\" in your server/VPS provider panel ({provider})."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:980
+msgid " (SSL OK: {subject}, expires {expires})"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:990
+msgid "SMTP: OK — Connected to {host} on port {port}{ssl}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1009
+msgid "SMTP: Port 465 requires implicit SSL (\"ssl\" => \"ssl\"). Your configuration uses \"ssl\" => \"tls\" (STARTTLS), which is for port 587. Change to \"ssl\" => \"ssl\" or switch to port 587."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1012
+msgid "SMTP: Change \"ssl\" => \"tls\" to \"ssl\" => \"ssl\" in config/local.config.php (port 465 = implicit SSL, port 587 = STARTTLS)."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1016
+msgid "SMTP: Port 587 requires STARTTLS (\"ssl\" => \"tls\"). Your configuration uses \"ssl\" => \"ssl\" (implicit SSL), which is for port 465. Change to \"ssl\" => \"tls\" or switch to port 465."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1019
+msgid "SMTP: Change \"ssl\" => \"ssl\" to \"ssl\" => \"tls\" in config/local.config.php (port 587 = STARTTLS, port 465 = implicit SSL)."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1025
+msgid "SMTP: UNREACHABLE — Cannot connect to {host}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1035
+msgid "SSL: EXPIRED — Certificate for {subject} expired on {date}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1042
+msgid "SSL: Renew the SSL certificate for the mail server. Current certificate expired on {date}."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1052
+msgid "Blacklist: CLEAN — IP not listed on {count} checked blacklists"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1057
+msgid "Blacklist: LISTED — IP found on: {lists}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1061
+msgid "Blacklist: Your IP is listed on {lists}. Request delisting from these blacklists, or use an SMTP relay to send emails."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1070
+msgid "Sender: MISMATCH — Email \"{email}\" domain does not match site domain \"{domain}\""
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1077
+msgid "Sender: Consider using an email address from the domain \"{domain}\" to improve deliverability."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1082
+msgid "Sender: OK — Email \"{email}\" matches site domain"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1090
+msgid "All checks passed! Your email configuration is properly set up."
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1095
+msgid "Actions needed to improve email deliverability:{actions}"
+msgstr ""
+
+#: src/Mvc/Controller/Plugin/CheckMailer.php:1157
+msgid "Alternative: Use SMTP relay through your mail server{mail_provider_info}. This avoids DNS configuration issues on cloud servers{provider_info}. Add the following to config/local.config.php:<br><pre>{config}</pre>"
+msgstr ""
+
+#: src/Job/FileStorage.php:15 src/Job/FileSize.php:15
+#: src/Job/FileMissing.php:11 src/Job/FileDerivative.php:29
+#: src/Job/FileExcess.php:11 src/Job/FileHash.php:15
+#: src/Job/FileMediaType.php:15
+msgid "Extension"
+msgstr ""
+
+#: src/Job/FileStorage.php:16 src/Job/FileSize.php:16
+#: src/Job/FileDimension.php:13 src/Job/FileMissing.php:14
+#: src/Job/FileDerivative.php:30 src/Job/FileExcess.php:13
+#: src/Job/FileHash.php:16 src/Job/FileMediaType.php:16
+msgid "Exists"
+msgstr ""
+
+#: src/Job/FileStorage.php:17
+msgid "Storage name"
+msgstr ""
+
+#: src/Job/FileStorage.php:18
+msgid "New random storage name"
+msgstr ""
+
+#: src/Job/FileStorage.php:19 src/Job/FileSize.php:19
+#: src/Job/DbResourceTitle.php:15 src/Job/DbUtf8Encode.php:15
+#: src/Job/FileMediaNoOriginal.php:12 src/Job/FileDimension.php:16
+#: src/Job/DbItemNoValue.php:13 src/Job/FileMissing.php:16
+#: src/Job/FileDerivative.php:32 src/Job/FileExcess.php:16
+#: src/Job/FileHash.php:19 src/Job/FileMediaType.php:19
+#: src/Job/ThemeTemplate.php:11
+msgid "Fixed"
+msgstr ""
+
+#: src/Job/DbResourceIncomplete.php:20 src/Job/DbResourceInvalid.php:20
+#: src/Job/DbJob.php:24 src/Job/AbstractCheckFile.php:40
+#: src/Job/DbResourceTitle.php:60 src/Job/DbUtf8Encode.php:66
+#: src/Job/Backup.php:107 src/Job/DbSession.php:41 src/Job/DbLog.php:71
+#: src/Job/FileMediaNoOriginal.php:27 src/Job/FileDimension.php:49
+#: src/Job/DbItemPrimaryMedia.php:28 src/Job/DirExcess.php:16
+#: src/Job/DbItemNoValue.php:29 src/Job/DbValueAnnotationTemplate.php:38
+#: src/Job/FileMissing.php:147 src/Job/MediaPosition.php:16
+#: src/Job/DbValueClean.php:147 src/Job/FileExcess.php:39
+#: src/Job/DbResourceOrphans.php:27 src/Job/DbCustomVocabMissingItemSets.php:45
+msgid "Process \"{process}\" completed."
+msgstr ""
+
+#: src/Job/DbResourceIncomplete.php:68
+msgid "There are {count}/{total} resources that are not specified."
+msgstr ""
+
+#: src/Job/DbResourceIncomplete.php:85
+msgid "{count}/{total} resources that were not specified were removed."
+msgstr ""
+
+#: src/Job/DbResourceInvalid.php:59
+msgid "There are no resources with invalid resource type."
+msgstr ""
+
+#: src/Job/DbResourceInvalid.php:65
+msgid "There are {count} resources with invalid resource type: {json}."
+msgstr ""
+
+#: src/Job/DbResourceInvalid.php:91
+msgid "{count} resources with invalid resource type were fixed."
+msgstr ""
+
+#: src/Job/DbResourceInvalid.php:98
+msgid "There are {count} resources with invalid resource type that cannot be fixed automatically: {json}."
+msgstr ""
+
+#: src/Job/DbJob.php:77
+msgid "Dead jobs were cleaned: {count_stopped} marked \"stopped\" and {count_error} marked \"error\" on a total of {count_jobs}."
+msgstr ""
+
+#: src/Job/DbJob.php:89
+msgid "There is no dead job."
+msgstr ""
+
+#: src/Job/DbJob.php:95
+msgid "The following {count} jobs are dead: {job_ids}."
+msgstr ""
+
+#: src/Job/DbJob.php:124
+msgid "A total of {count} dead jobs have been cleaned."
+msgstr ""
+
+#: src/Job/ManageAddons.php:114
+msgid "Unknown addon for update: {name}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:137
+msgid "Failed to update: {addons}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:143
+msgid "Updated: {addons}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:185
+msgid "Failed to remove: {addons}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:191
+msgid "Removed: {addons}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:209
+msgid "Database upgraded for {name}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:214
+msgid "DB upgrade failed for {name}: {error}"
+msgstr ""
+
+#: src/Job/ManageAddons.php:264
+msgid "The following addons are unknown: {addons}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:270
+msgid "The following addons are already installed: {addons}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:279
+msgid "The following addons failed to {operation}: {addons}."
+msgstr ""
+
+#: src/Job/ManageAddons.php:288
+msgid "The following addons were successfully with {operation}: {addons}."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:54
+msgid "Column {type} does not exist or cannot be checked."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:71
+msgid "{total_size}/{total_no} media have no original file, but a {type}, and were fixed."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:76
+msgid "{total_size}/{total_no} media have no original file, but a {type}."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:82
+msgid "{total_no} media have no original file, so no {type}."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:92 src/Job/FileMissing.php:370
+msgid "Checking {total} media with original files."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:98 src/Job/FileMissing.php:384
+#: src/Job/MediaPosition.php:27
+msgid "No media to process."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:128 src/Job/FileMediaNoOriginal.php:104
+#: src/Job/FileDimension.php:289 src/Job/FileMissing.php:475
+#: src/Job/FileMissing.php:720
+msgid "{processed}/{total} media processed."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:134 src/Job/DbResourceTitle.php:208
+#: src/Job/DbResourceTitle.php:362 src/Job/DbResourceTitle.php:515
+#: src/Job/DbUtf8Encode.php:181 src/Job/FileMediaNoOriginal.php:97
+#: src/Job/FileDimension.php:124 src/Job/FileDimension.php:282
+#: src/Job/FileMissing.php:468 src/Job/FileMissing.php:713
+#: src/Job/FileMissing.php:846 src/Job/MediaPosition.php:61
+#: src/Job/FileExcess.php:248
+msgid "The job was stopped."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:183
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" has no value and cannot be renamed."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:193
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" is write protected and cannot be renamed."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:239
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" was renamed \"{filename_2}\"."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:250
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" cannot be renamed \"{filename_2}\"."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:267
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" updated with {type} = {real_value} (was {old_value})."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:293
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" has no {type}, but should be {real_value}."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:306
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" has a different {type}: {db_value} ≠ {real_value}."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:324
+msgid "Media #{media_id} ({processed}/{total}): original file \"{filename}\" does not exist."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:351 src/Job/FileDimension.php:403
+#: src/Job/MediaPosition.php:124
+msgid "End of process: {processed}/{total} processed, {total_succeed} succeed, {total_failed} failed."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:391
+msgid "No digital object to process."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:396 src/Job/FileMissing.php:815
+msgid "Checking {total} digital objects with original files."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:419
+msgid "{processed}/{total} digital objects processed."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:447
+msgid "DigitalObject #{id} ({processed}/{total}): original file \"{filename}\" does not exist."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:518
+msgid "DigitalObject #{id}: {type} updated to {real_value} (was {old_value})."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:528
+msgid "DigitalObject #{id}: {type} differs: {db_value} ≠ {real_value}."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:548 src/Job/FileMissing.php:888
+msgid "End of process (digital objects): {processed}/{total} processed, {total_succeed} succeed, {total_failed} failed."
+msgstr ""
+
+#: src/Job/AbstractCheckFile.php:643
+msgid "Directory or file not readable: {error}"
+msgstr ""
+
+#: src/Job/FileDerivativeBulkUpload.php:94
+msgid "Media #{media_id}: the original file \"{filename}\" does not exist."
+msgstr ""
+
+#: src/Job/FileDerivativeBulkUpload.php:99
+msgid "Media #{media_id}: the original file \"{filename}\" is not readable."
+msgstr ""
+
+#: src/Job/FileDerivativeBulkUpload.php:116
+msgid "Media #{media_id}: an issue occurred during thumbnail creation or it is not thumbnailable."
+msgstr ""
+
+#: src/Job/FileSize.php:17
+msgid "Database size"
+msgstr ""
+
+#: src/Job/FileSize.php:18
+msgid "Real size"
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:12
+msgid "Existing title"
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:13
+msgid "Real title"
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:14
+msgid "Different"
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:68 src/Job/DbUtf8Encode.php:74
+msgid "You should reindex the Omeka metadata."
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:82
+msgid "No resource to process."
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:105
+msgid "Using API mode: triggers all Omeka events and modules."
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:160
+msgid "{count} templates have fallback title properties."
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:215 src/Job/DbResourceTitle.php:356
+#: src/Job/DbResourceTitle.php:522 src/Job/DbLoopResources.php:140
+msgid "{processed}/{total} resources processed."
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:314
+msgid "End of process: {processed}/{total} processed, {total_succeed} different."
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:472
+msgid "End of process: {processed}/{total} processed, {total_succeed} updated."
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:584
+msgid "Error updating resource #{resource_id}: {error}"
+msgstr ""
+
+#: src/Job/DbResourceTitle.php:598
+msgid "End of process: {processed}/{total} processed, {total_succeed} updated via API."
+msgstr ""
+
+#: src/Job/DbUtf8Encode.php:12
+msgid "Value id"
+msgstr ""
+
+#: src/Job/DbUtf8Encode.php:53
+msgid "You should specify the types of records to check or fix."
+msgstr ""
+
+#: src/Job/DbUtf8Encode.php:153
+msgid "Checking {total} records \"{name}\" with a \"{value}\"."
+msgstr ""
+
+#: src/Job/DbUtf8Encode.php:175
+msgid "{processed}/{total} records processed."
+msgstr ""
+
+#: src/Job/DbUtf8Encode.php:277
+msgid "End of process: {processed}/{total} processed, {total_utf8} already utf-8, {total_succeed} converted ({type})."
+msgstr ""
+
+#: src/Job/AddonIntegrityCheck.php:67
+msgid "Module \"{name}\" has been modified: {count} file(s)."
+msgstr ""
+
+#: src/Job/AddonIntegrityCheck.php:77
+msgid "Module \"{name}\" is clean."
+msgstr ""
+
+#: src/Job/AddonIntegrityCheck.php:82
+msgid "Module \"{name}\": no checksums available."
+msgstr ""
+
+#: src/Job/AddonIntegrityCheck.php:105
+msgid "Integrity report saved to {file}."
+msgstr ""
+
+#: src/Job/AddonIntegrityCheck.php:111
+msgid "Some modules have been modified. Check the report for details."
+msgstr ""
+
+#: src/Job/AddonIntegrityCheck.php:115
+msgid "All checked modules are clean or have no reference checksums."
+msgstr ""
+
+#: src/Job/Backup.php:52
+msgid "To do a backup, the php extension \"zip\" or the command \"zip\" should be installed on the server."
+msgstr ""
+
+#: src/Job/Backup.php:61
+msgid "Nothing selected for backup."
+msgstr ""
+
+#: src/Job/Backup.php:70
+msgid "Some files are not storable: {files}"
+msgstr ""
+
+#: src/Job/Backup.php:97
+msgid "The backup is available at {link} (size: {size} bytes)."
+msgstr ""
+
+#: src/Job/Backup.php:145
+msgid "Backup successfully created: {total_dirs} dirs, {total_files} files, size: {total_size} bytes, compressed: {size} bytes ({ratio}%)."
+msgstr ""
+
+#: src/Job/DbSession.php:31
+msgid "A minimum number of days is needed to clean sessions."
+msgstr ""
+
+#: src/Job/DbSession.php:57
+msgid "Unable to add index \"{column}\" in table \"{table}\" to improve performance: {msg}"
+msgstr ""
+
+#: src/Job/DbSession.php:75
+msgid "Unable to delete last sessions: {msg}"
+msgstr ""
+
+#: src/Job/DbSession.php:114
+msgid "The table \"{table}\" has a size of {size} MB. {old}/{all} records are older than {total} seconds."
+msgstr ""
+
+#: src/Job/DbSession.php:125
+msgid "{count} records older than {seconds} seconds were removed. The table \"{table}\" has a size of {size} MB."
+msgstr ""
+
+#: src/Job/DbLog.php:16 src/Form/CheckAndFixForm.php:936
+msgid "Emergency"
+msgstr ""
+
+#: src/Job/DbLog.php:17 src/Form/CheckAndFixForm.php:937
+msgid "Alert"
+msgstr ""
+
+#: src/Job/DbLog.php:18 src/Form/CheckAndFixForm.php:938
+msgid "Critical"
+msgstr ""
+
+#: src/Job/DbLog.php:21 src/Form/CheckAndFixForm.php:941
+msgid "Notice"
+msgstr ""
+
+#: src/Job/DbLog.php:23 src/Form/CheckAndFixForm.php:943
+msgid "Debug"
+msgstr ""
+
+#: src/Job/DbLog.php:33 src/Job/DbCustomVocabMissingItemSets.php:19
+msgid "There is no table \"{table}\" to check."
+msgstr ""
+
+#: src/Job/DbLog.php:46
+msgid "A minimum number of days and a maximal severity is needed to clean logs."
+msgstr ""
+
+#: src/Job/DbLog.php:57
+msgid "The severity \"{severity}\" is not managed."
+msgstr ""
+
+#: src/Job/DbLog.php:143
+msgid "The table \"{table}\" has a size of {size} MB. {old}/{all} records are older than {days} days and below or equal severity \"{severity}\"."
+msgstr ""
+
+#: src/Job/DbLog.php:177
+msgid "{count} records older than {days} days with maximum severity \"{severity}\" were removed. The table \"{table}\" has a size of {size} MB."
+msgstr ""
+
+#: src/Job/FileDerivativeFileSystem.php:28
+msgid "The command line tools \"vips\" (recommended) or \"convert\" (image magick) are required to run this job."
+msgstr ""
+
+#: src/Job/FileDerivativeFileSystem.php:38
+msgid "The command line tool \"php\" is required to run this job."
+msgstr ""
+
+#: src/Job/FileDerivativeFileSystem.php:75
+msgid "Thumbnailization script failed."
+msgstr ""
+
+#: src/Job/FileDerivativeFileSystem.php:81
+msgid "Thumbnailization script output: {output}"
+msgstr ""
+
+#: src/Job/FileDerivativeFileSystem.php:88
+msgid "Thumbnailization completed."
+msgstr ""
+
+#: src/Job/FileMediaNoOriginal.php:11
+msgid "Has original"
+msgstr ""
+
+#: src/Job/FileMediaNoOriginal.php:47
+msgid "There are {count} media rendered as \"file\" without \"has original\" and \"has thumbnails\" set. Check if no creation or import is running before fixing it."
+msgstr ""
+
+#: src/Job/FileMediaNoOriginal.php:87
+msgid "Job stopped: {processed}/{total} processed, {total_fixed} fixed."
+msgstr ""
+
+#: src/Job/FileMediaNoOriginal.php:92
+msgid "Job stopped: {processed}/{total} processed."
+msgstr ""
+
+#: src/Job/FileMediaNoOriginal.php:138
+msgid "End of process: {processed}/{total} processed, {total_fixed} fixed."
+msgstr ""
+
+#: src/Job/FileMediaNoOriginal.php:143
+msgid "End of process: {processed}/{total} processed."
+msgstr ""
+
+#: src/Job/FileDimension.php:14
+msgid "Existing dimensions (w × h × d)"
+msgstr ""
+
+#: src/Job/FileDimension.php:15
+msgid "New dimensions (w × h × d)"
+msgstr ""
+
+#: src/Job/FileDimension.php:17 src/Job/FileMissing.php:17
+msgid "Message"
+msgstr ""
+
+#: src/Job/FileDimension.php:30
+msgid "This process requires module \"{module}\"."
+msgstr ""
+
+#: src/Job/FileDimension.php:100
+msgid "No digital object image, audio or video to process."
+msgstr ""
+
+#: src/Job/FileDimension.php:106
+msgid "Checking dimensions of {total} digital objects with original or thumbnails."
+msgstr ""
+
+#: src/Job/FileDimension.php:187
+msgid "End of process (digital objects): {processed}/{total} processed, {total_fixed} fixed."
+msgstr ""
+
+#: src/Job/FileDimension.php:224
+msgid "No image, audio or video to process."
+msgstr ""
+
+#: src/Job/FileDimension.php:230
+msgid "Checking dimensions of a {total} of image/audio/video media with original or thumbnails."
+msgstr ""
+
+#: src/Job/FileDimension.php:272 src/Job/FileMissing.php:703
+msgid "Job stopped: {processed}/{total} processed, {total_succeed} succeed, {total_failed} failed, {total_fixed} fixed."
+msgstr ""
+
+#: src/Job/FileDimension.php:392 src/Job/FileMissing.php:788
+msgid "End of process: {processed}/{total} processed, {total_succeed} succeed, {total_failed} failed, {total_fixed} fixed."
+msgstr ""
+
+#: src/Job/DbItemPrimaryMedia.php:14
+msgid "This task requires Omeka S v4."
+msgstr ""
+
+#: src/Job/DbItemPrimaryMedia.php:49
+msgid "There are {total} items without primary media."
+msgstr ""
+
+#: src/Job/DbItemPrimaryMedia.php:70
+msgid "{total} primary medias were set."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:76
+msgid "Unable to read database configuration."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:100
+msgid "At least one of structure or data must be included."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:117
+msgid "Starting database backup…"
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:135
+msgid "mysqldump not available, using PHP export."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:152
+msgid "Database backup failed."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:164
+msgid "Database backup completed: {link} (size: {size})."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:247
+msgid "gzip not available, backup will not be compressed."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:428 src/Job/ZipTrait.php:253
+msgid "Backup stopped by user."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:463
+msgid "PHP export failed: {error}"
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:575
+msgid "Exported table {table}: {count} rows."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:769
+msgid "Unable to create temporary file for database credentials."
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:821
+msgid "The backup directory is not writeable: {path}"
+msgstr ""
+
+#: src/Job/DatabaseBackup.php:834
+msgid "Unable to create backup directory: {path}"
+msgstr ""
+
+#: src/Job/DirExcess.php:48
+msgid "Processing type \"{type}\"."
+msgstr ""
+
+#: src/Job/CronTasks.php:77
+msgid "No tasks to execute."
+msgstr ""
+
+#: src/Job/CronTasks.php:82
+msgid "Starting cron execution with {count} tasks."
+msgstr ""
+
+#: src/Job/CronTasks.php:91
+msgid "Job stopped by user."
+msgstr ""
+
+#: src/Job/CronTasks.php:101
+msgid "Error executing task \"{task}\": {error}"
+msgstr ""
+
+#: src/Job/CronTasks.php:108
+msgid "Cron execution completed: {executed} tasks executed, {errors} errors."
+msgstr ""
+
+#: src/Job/CronTasks.php:119
+msgid "Executing task \"{task}\"."
+msgstr ""
+
+#: src/Job/CronTasks.php:146
+msgid "Task \"{task}\" has no handler."
+msgstr ""
+
+#: src/Job/CronTasks.php:179
+msgid "Session cleanup: {count} old sessions removed (older than {seconds} seconds)."
+msgstr ""
+
+#: src/Job/CronTasks.php:190
+msgid "Session cleanup dispatched as job #{job_id} (older than {seconds} seconds)."
+msgstr ""
+
+#: src/Job/DbItemNoValue.php:12
+msgid "Media count"
+msgstr ""
+
+#: src/Job/DbItemNoValue.php:58
+msgid "There are {count} items without value."
+msgstr ""
+
+#: src/Job/DbItemNoValue.php:102
+msgid "Media #{media_id}: Original file \"{filename}\" was missing."
+msgstr ""
+
+#: src/Job/DbItemNoValue.php:116 src/Job/FileExcess.php:30
+#: src/Job/FileExcess.php:52 src/Job/FileExcess.php:69
+#: src/Job/FileExcess.php:290
+msgid "Unable to prepare directory \"{path}\". Check rights."
+msgstr ""
+
+#: src/Job/DbItemNoValue.php:126
+msgid "Media #{media_id}: Original file \"{filename}\" was moved."
+msgstr ""
+
+#: src/Job/DbItemNoValue.php:133
+msgid "Media #{media_id}: Original file \"{filename}\" cannot be moved."
+msgstr ""
+
+#: src/Job/DbValueAnnotationTemplate.php:24
+msgid "To update value annotation templates requires the module Advanced Resource Template."
+msgstr ""
+
+#: src/Job/DbValueAnnotationTemplate.php:141
+msgid "There are {total} value annotations that may be updated if a template is set."
+msgstr ""
+
+#: src/Job/DbValueAnnotationTemplate.php:163
+msgid "{total} value annotations were updated."
+msgstr ""
+
+#: src/Job/FileMissing.php:12
+msgid "Hash"
+msgstr ""
+
+#: src/Job/FileMissing.php:100
+msgid "Matching mode is required for process \"{process}\"."
+msgstr ""
+
+#: src/Job/FileMissing.php:110
+msgid "Matching mode \"{mode}\" is not supported."
+msgstr ""
+
+#: src/Job/FileMissing.php:155
+msgid "The source files are not hashed with sha256, so they must be updated with the right task."
+msgstr ""
+
+#: src/Job/FileMissing.php:161
+msgid "The derivative files are not rebuilt automatically. Check them and recreate them via the other processes."
+msgstr ""
+
+#: src/Job/FileMissing.php:172
+msgid "Source directory \"{path}\" is not set or not readable."
+msgstr ""
+
+#: src/Job/FileMissing.php:181
+msgid "Source directory \"{path}\" should be a real path ({realpath})."
+msgstr ""
+
+#: src/Job/FileMissing.php:193
+msgid "Preparing hashes of files (this may take a long time)."
+msgstr ""
+
+#: src/Job/FileMissing.php:197
+msgid "Preparing list of files."
+msgstr ""
+
+#: src/Job/FileMissing.php:219 src/Job/FileMissing.php:267
+msgid "Source file \"{path}\" has no extension."
+msgstr ""
+
+#: src/Job/FileMissing.php:234 src/Job/FileMissing.php:286
+msgid "Source file \"{path}\" is not readable."
+msgstr ""
+
+#: src/Job/FileMissing.php:242 src/Job/FileMissing.php:302
+msgid "{count} elements prepared."
+msgstr ""
+
+#: src/Job/FileMissing.php:251
+msgid "This following flles have duplicate names: {json}"
+msgstr ""
+
+#: src/Job/FileMissing.php:297
+msgid "{count} hashes prepared."
+msgstr ""
+
+#: src/Job/FileMissing.php:315
+msgid "Source directory \"{path}\" is empty."
+msgstr ""
+
+#: src/Job/FileMissing.php:322
+msgid "The source directory contains {total} readable files."
+msgstr ""
+
+#: src/Job/FileMissing.php:327
+msgid "The source directory contains {total} duplicate files."
+msgstr ""
+
+#: src/Job/FileMissing.php:377
+msgid "Checking {total} media with thumbnails."
+msgstr ""
+
+#: src/Job/FileMissing.php:458
+msgid "Job stopped: {processed}/{total} processed, {total_succeed} succeed, {total_failed} failed ({mode})."
+msgstr ""
+
+#: src/Job/FileMissing.php:626
+msgid "End of process: {processed}/{total} processed, {total_succeed} succeed, {total_failed} failed, {total_skipped} skipped ({mode})."
+msgstr ""
+
+#: src/Job/FileMissing.php:627
+msgid "End of process: {processed}/{total} processed, {total_succeed} succeed, {total_failed} failed ({mode})."
+msgstr ""
+
+#: src/Job/FileMissing.php:862
+msgid "DigitalObject #{id}: original file \"{filename}\" is missing."
+msgstr ""
+
+#: src/Job/FileDerivative.php:31
+msgid "Has thumbnails"
+msgstr ""
+
+#: src/Job/FileDerivative.php:132
+msgid "No media to process for creation of derivative files (on a total of {total} medias). You may check your query."
+msgstr ""
+
+#: src/Job/FileDerivative.php:143
+msgid "Processing creation of derivative files of {total_process} medias (on a total of {total} medias)."
+msgstr ""
+
+#: src/Job/FileDerivative.php:174
+msgid "The job \"Derivative Images\" was stopped: {count]/{total} resources processed."
+msgstr ""
+
+#: src/Job/FileDerivative.php:196
+msgid "Media #{media_id} ({index}/{total}): the original file \"{filename}\" does not exist."
+msgstr ""
+
+#: src/Job/FileDerivative.php:206
+msgid "Media #{media_id} ({index}/{total}): the original file \"{filename}\" is not readable."
+msgstr ""
+
+#: src/Job/FileDerivative.php:224
+msgid "Media #{media_id} ({index}/{total}): derivative file \"{filename}\" is not writeable (type \"{type}\")."
+msgstr ""
+
+#: src/Job/FileDerivative.php:244
+msgid "Media #{media_id} ({index}/{total}): creating derivative files."
+msgstr ""
+
+#: src/Job/FileDerivative.php:288
+msgid "Media #{media_id} ({index}/{total}): derivative files created."
+msgstr ""
+
+#: src/Job/FileDerivative.php:294
+msgid "Media #{media_id} ({index}/{total}): derivative files not created."
+msgstr ""
+
+#: src/Job/FileDerivative.php:313
+msgid "Progress: {processed}/{total} media processed, {existing} existing, {succeed} succeed, {failed} failed so far."
+msgstr ""
+
+#: src/Job/FileDerivative.php:318
+msgid "Progress: {processed}/{total} media processed, {succeed} succeed, {failed} failed so far."
+msgstr ""
+
+#: src/Job/FileDerivative.php:334
+msgid "End of the creation of derivative files: {count}/{total} processed, {skipped} skipped, {existing} existing,  {succeed} succeed, {failed} failed."
+msgstr ""
+
+#: src/Job/FileDerivative.php:339
+msgid "End of the creation of derivative files: {count}/{total} processed, {skipped} skipped, {succeed} succeed, {failed} failed."
+msgstr ""
+
+#: src/Job/FileDerivative.php:402
+msgid "No digital object to process for creation of derivative files (on a total of {total})."
+msgstr ""
+
+#: src/Job/FileDerivative.php:409
+msgid "Processing creation of derivative files of {total_process} digital objects (on a total of {total})."
+msgstr ""
+
+#: src/Job/FileDerivative.php:441
+msgid "DigitalObject #{id}: original file \"{filename}\" missing or not readable."
+msgstr ""
+
+#: src/Job/FileDerivative.php:474
+msgid "DigitalObject #{id} ({index}/{total}): derivative files created."
+msgstr ""
+
+#: src/Job/FileDerivative.php:480
+msgid "DigitalObject #{id} ({index}/{total}): derivative files not created."
+msgstr ""
+
+#: src/Job/FileDerivative.php:493
+msgid "End of derivative files creation for digital objects: {succeed} succeed, {existing} skipped, {failed} failed."
+msgstr ""
+
+#: src/Job/FileDerivative.php:545
+msgid "No media without original to process for ingesters: {ingesters}."
+msgstr ""
+
+#: src/Job/FileDerivative.php:552
+msgid "Processing {total} media without original for ingesters: {ingesters}."
+msgstr ""
+
+#: src/Job/FileDerivative.php:598
+msgid "Media #{media_id} ({ingester}): no thumbnail URL derivable."
+msgstr ""
+
+#: src/Job/FileDerivative.php:608
+msgid "Media #{media_id} ({ingester}): download failed for {url}."
+msgstr ""
+
+#: src/Job/FileDerivative.php:625
+msgid "Media #{media_id} ({ingester}): thumbnails rebuilt."
+msgstr ""
+
+#: src/Job/FileDerivative.php:641
+msgid "End rebuild for media without original: {succeed} succeed, {existing} skipped, {failed} failed."
+msgstr ""
+
+#: src/Job/ZipTrait.php:90
+msgid "An error occurred during creation of the zip archive."
+msgstr ""
+
+#: src/Job/ZipTrait.php:124
+msgid "The compression level is not supported. Using default config."
+msgstr ""
+
+#: src/Job/ZipTrait.php:176
+msgid "Preparation of the listing of files."
+msgstr ""
+
+#: src/Job/ZipTrait.php:199
+msgid "Backup stopped: {total_dirs} dirs, {total_files} files, size: {total_size} bytes prepared."
+msgstr ""
+
+#: src/Job/ZipTrait.php:216
+msgid "Backup to process: {total_dirs} dirs, {total_files} files, size: {total_size} bytes."
+msgstr ""
+
+#: src/Job/ZipTrait.php:230
+msgid "Backup in progress: {percent}"
+msgstr ""
+
+#: src/Job/ZipTrait.php:240
+msgid "An error occurred during finalization of the zip archive."
+msgstr ""
+
+#: src/Job/ZipTrait.php:286
+msgid "An error occurred during preparation of the zip archive."
+msgstr ""
+
+#: src/Job/MediaPosition.php:36
+msgid "No item to process."
+msgstr ""
+
+#: src/Job/MediaPosition.php:55
+msgid "{processed}/{total} items processed."
+msgstr ""
+
+#: src/Job/MediaPosition.php:101
+msgid "Fixed item #{item_id} wrong media positions."
+msgstr ""
+
+#: src/Job/MediaPosition.php:109
+msgid "Item #{item_id} has wrong media positions."
+msgstr ""
+
+#: src/Job/MediaPosition.php:134
+msgid "End of process: {processed}/{total} processed, {total_succeed} items has wrong positions."
+msgstr ""
+
+#: src/Job/DbValueClean.php:33
+msgid "No action defined."
+msgstr ""
+
+#: src/Job/DbValueClean.php:41
+msgid "No valid action defined."
+msgstr ""
+
+#: src/Job/DbValueClean.php:59
+msgid "No resource type defined."
+msgstr ""
+
+#: src/Job/DbValueClean.php:70
+msgid "There are invalid resource types to process: {resource_types}."
+msgstr ""
+
+#: src/Job/DbValueClean.php:90
+msgid "When a query is set, only one resource type can be processed."
+msgstr ""
+
+#: src/Job/DbValueClean.php:97
+msgid "Resource types to process: all."
+msgstr ""
+
+#: src/Job/DbValueClean.php:101 src/Job/DbLoopResources.php:72
+msgid "Resource types to process: {resource_types}."
+msgstr ""
+
+#: src/Job/DbValueClean.php:116
+msgid "Processing trimming of values."
+msgstr ""
+
+#: src/Job/DbValueClean.php:123
+msgid "Processing cleaning empty values."
+msgstr ""
+
+#: src/Job/DbValueClean.php:130
+msgid "Processing cleaning empty language."
+msgstr ""
+
+#: src/Job/DbValueClean.php:137
+msgid "Processing deduplication of values."
+msgstr ""
+
+#: src/Job/DbValueClean.php:215
+msgid "Trimmed {count} values."
+msgstr ""
+
+#: src/Job/DbValueClean.php:232
+msgid "Removed {count} empty string values after trimming."
+msgstr ""
+
+#: src/Job/DbValueClean.php:276
+msgid "Updated empty values and uris of {count} values."
+msgstr ""
+
+#: src/Job/DbValueClean.php:321
+msgid "Updated empty language of {count} values."
+msgstr ""
+
+#: src/Job/DbValueClean.php:408
+msgid "Error during deduplication: {error}"
+msgstr ""
+
+#: src/Job/DbValueClean.php:418
+msgid "Deduplicated {count} values."
+msgstr ""
+
+#: src/Job/FileExcess.php:110
+msgid "Starting check of files for type {type}."
+msgstr ""
+
+#: src/Job/FileExcess.php:150
+msgid "End check of {total} files for type {type}: {total_excess} files in excess moved."
+msgstr ""
+
+#: src/Job/FileExcess.php:155
+msgid "End check of {total} files for type {type}: {total_excess} files in excess."
+msgstr ""
+
+#: src/Job/FileExcess.php:243
+msgid "{processed} files processed."
+msgstr ""
+
+#: src/Job/FileExcess.php:300
+msgid "File \"{filename}\" (\"{type}\", #{processed}) doesn't exist in database and was moved."
+msgstr ""
+
+#: src/Job/FileExcess.php:307
+msgid "File \"{filename}\" (type \"{type}\") doesn't exist in database, and cannot be moved."
+msgstr ""
+
+#: src/Job/FileExcess.php:314
+msgid "File \"{filename}\" (\"{type}\", #{processed}) doesn't exist in database."
+msgstr ""
+
+#: src/Job/FileHash.php:17
+msgid "Database hash"
+msgstr ""
+
+#: src/Job/FileHash.php:18
+msgid "Real hash"
+msgstr ""
+
+#: src/Job/DbResourceOrphans.php:55
+msgid "No orphan rows found in sub-tables of `resource` ({tables})."
+msgstr ""
+
+#: src/Job/DbResourceOrphans.php:64
+msgid "Table `{table}`: {count} orphan rows without matching `resource`."
+msgstr ""
+
+#: src/Job/DbResourceOrphans.php:89
+msgid "Table `{table}`: {count} orphan rows removed."
+msgstr ""
+
+#: src/Job/DbResourceOrphans.php:95
+msgid "{count} orphan rows removed across all sub-tables."
+msgstr ""
+
+#: src/Job/DbLoopResources.php:66
+msgid "No resource types defined."
+msgstr ""
+
+#: src/Job/DbLoopResources.php:97
+msgid "No {resource_type} to process."
+msgstr ""
+
+#: src/Job/DbLoopResources.php:104
+msgid "Processing {count} {resource_type}."
+msgstr ""
+
+#: src/Job/DbLoopResources.php:126
+msgid "The job \"{name}\" was stopped."
+msgstr ""
+
+#: src/Job/DbLoopResources.php:152
+msgid "End of process: {count}/{total} {resource_type} processed."
+msgstr ""
+
+#: src/Job/FileMediaType.php:17
+msgid "Database media-type"
+msgstr ""
+
+#: src/Job/FileMediaType.php:18
+msgid "Real media type"
+msgstr ""
+
+#: src/Job/DbCustomVocabMissingItemSets.php:33
+msgid "The custom vocab with missing item sets will be removed."
+msgstr ""
+
+#: src/Job/DbCustomVocabMissingItemSets.php:37
+msgid "The custom vocab with missing item sets will be updated as simple empty list."
+msgstr ""
+
+#: src/Job/DbCustomVocabMissingItemSets.php:85
+msgid "There is no custom vocab with a missing item set."
+msgstr ""
+
+#: src/Job/DbCustomVocabMissingItemSets.php:91
+msgid "There are {count} custom vocabs that references a missing item set: {item_sets}."
+msgstr ""
+
+#: src/Job/DbCustomVocabMissingItemSets.php:108
+msgid "Missing item sets of custom vocabs were removed."
+msgstr ""
+
+#: src/Job/DbCustomVocabMissingItemSets.php:125
+msgid "Missing item sets of custom vocabs were replaced by standard empty custom vocabs."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:12
+msgid "Message 1"
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:13
+msgid "Message 2"
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:14
+msgid "Message 3"
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:45 src/Job/ThemeTemplate.php:53
+msgid "No modules defined for processing."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:62
+msgid "The process is not run because there is no confirmation that an external backup of themes and files exist."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:86
+msgid "End of process: {processed} processed, {total_succeed} succeed, {total_failed} failed, {total_fixed} fixed."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:104
+msgid "The directory \"{path}\" is not set or not readable."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:113
+msgid "The directory \"{path}\" should be a real path ({realpath})."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:140
+msgid "The module {module} is not managed."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:179
+msgid "The theme is invalid: no file config/theme.ini."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:181
+msgid "The theme file config/theme.ini is not readable."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:183
+msgid "The theme file config/theme.ini is not writeable."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:189
+msgid "The destination directory is invalid."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:191
+msgid "The destination directory is not writeable."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:193
+msgid "The main destination directory is not writeable."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:197
+msgid "The destination directory cannot be created."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:203
+msgid "Invalid source file path."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:205
+msgid "The destination file exists."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:207
+msgid "The source is not readable."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:226
+msgid "The file was moved, but the config/theme.ini cannot be updated."
+msgstr ""
+
+#: src/Job/ThemeTemplate.php:229
+msgid "The source cannot be moved to destination."
+msgstr ""
+
+#: src/Job/AbstractCheck.php:153
+msgid "Starting \"{process}\"."
+msgstr ""
+
+#: src/Job/AbstractCheck.php:181
+msgid "Unable to open output: {error}."
+msgstr ""
+
+#: src/Job/AbstractCheck.php:221
+msgid "The spreadsheet has more than 1048576 messages, so it will be truncated when opened in LibreOffice or Excel."
+msgstr ""
+
+#: src/Job/AbstractCheck.php:281
+msgid "Results are available in this spreadsheet: {url}."
+msgstr ""
+
+#: src/Job/AbstractCheck.php:315
+msgid "Error when saving \"{filename}\" (temp file: \"{tempfile}\"): {exception}"
+msgstr ""
+
+#: src/Job/AbstractCheck.php:324
+msgid "Error when saving \"{filename}\" (temp file: \"{tempfile}\"): {error}"
+msgstr ""
+
+#: src/Job/AbstractCheck.php:415 src/Controller/TraitEasyDir.php:280
+msgid "The directory \"{path}\" is not writeable."
+msgstr ""
+
+#: src/Job/AbstractCheck.php:430 src/Controller/TraitEasyDir.php:291
+msgid "The directory \"{path}\" is not writeable: {error}."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:16
+msgid "Maintenance and tests"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:30
+msgid "Administrator name"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:42
+msgid "No reply email for automatic messages and notifications"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:54
+msgid "No reply name"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:66
+msgid "Elements to display in resources admin pages"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:67
+msgid "For button \"Previous/Next\", an issue exists on some versions of mysql database. Mariadb is working fine."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:69
+msgid "Button \"Public view\""
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:70
+msgid "Buttons \"Previous/Next\""
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:84
+msgid "Allow the reviewer to delete any resource"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:96
+msgid "Add a button to create resources directly from a template"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:103
+msgid "Select resource templates…"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:112
+msgid "Add a button to create resources directly from a template specified with a class"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:121
+msgid "Select resource classes…"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:130
+msgid "Asset: allowed media types"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:131
+msgid "Additional media types allowed for assets. Common image types (jpeg, png, gif, webp) are included by default. One media type per line."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:143
+msgid "Asset: allowed extensions"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:144
+msgid "Additional extensions allowed for assets. Common image extensions (jpg, jpeg, png, gif, webp) are included by default. Separate with spaces."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:158
+msgid "Default upload folder"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:159
+msgid "Default folder for file uploads. Must be inside /files but not in protected directories (original, asset, large, medium, square)."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:163
+msgid "/var/www/html/files/upload"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:171
+msgid "Additional folders"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:172
+msgid "Additional folders available in the file manager. One path per line. Protected Omeka directories (original, asset, derivatives) are always available for browsing but are read-only."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:184
+msgid "Enable per-user directories"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:185
+msgid "Each user who can create items gets a private directory for uploads and imports. Administrators can browse all user directories. Files are accessible for import via their filesystem path."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:196
+msgid "Disable CSRF check for uploads"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:197
+msgid "May be required with some VPN/proxy configurations."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:208
+msgid "Allow empty files"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:209
+msgid "Allow uploading empty files. Requires disabling file validation or adding media type \"application/x-empty\" in main settings."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:220
+msgid "Add an \"Apply\" button on the config form of each module"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:221
+msgid "Save the settings and stay on the config form (tab and scroll position included) instead of returning to the module list."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:233
+msgid "Notify new versions for inactive modules"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:244
+msgid "Notify development versions of modules"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:256
+msgid "Base url of files (dev/test)"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:257
+msgid "Serve file from this base url (for example a production server). Useful to work on a copy of the database without the files."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:270
+msgid "Display error on screen"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:271
+msgid "This option helps fix issues and should be unset in production. For development, use the key \"APPLICATION_ENV\" in file .htaccess."
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:274
+msgid "Admin only"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:275
+msgid "All (short use only)"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:289
+msgid "Set Omeka under maintenance"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:295
+msgid "Public front-end blocked for anonymous visitors"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:296
+msgid "Public front-end blocked for anybody except global admin"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:297
+msgid "Public front-end blocked for anybody"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:298
+msgid "Admin back-end blocked for anybody except global admin (public front-end remains open)"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:299
+msgid "Admin back-end and public front-end blocked for anybody except global admin"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:313
+msgid "Text to display for maintenance"
+msgstr ""
+
+#: src/Form/ConfigForm.php:17
+msgid "Allow to display any folder inside the folder files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:42
+msgid "Display dangerous tasks"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:219 src/Form/CheckAndFixForm.php:556
+#: src/Form/CheckAndFixForm.php:649 src/Form/CheckAndFixForm.php:862
+#: src/Form/CheckAndFixForm.php:1016 src/Form/CheckAndFixForm.php:1107
+#: src/Form/CheckAndFixForm.php:1267
+msgid "Tasks"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:223
+msgid "List files that are present in \"/files/\", but not in database"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:224
+msgid "Move files that are present in \"/files/\", but not in database, into \"/files/check/\""
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:225
+msgid "List files that are present in database, not in \"/files/\" (original only)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:226
+msgid "List files that are present in database, not in \"/files/\" (include derivatives)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:227
+msgid "Copy missing original files from the source directory below (recover a disaster)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:228
+msgid "Remove items with one file that is missing and missing medias (WARNING: export your items first)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:229
+msgid "Remove empty directories in \"/files/\" (mainly for module Archive Repertory)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:230
+msgid "Rebuild derivative images (thumbnails)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:231
+msgid "Quick rebuild all derivative images (from terminal, 10x times faster)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:247
+msgid "Entities to process (file tasks)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:248
+msgid "Most file tasks apply to medias and, when the module is present, to digital objects."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:251 src/Form/CheckAndFixForm.php:634
+msgid "Digital objects"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:265
+msgid "Options for fix missing files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:276
+msgid "Source for restoration"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:280
+msgid "/server/path/to/my/source/directory"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:287
+msgid "Limit to extensions"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:292
+msgid "pdf, jpeg"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:299
+msgid "Exclude extensions"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:308
+msgid "DS_Store, db"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:315
+msgid "Exclude source files ending with strings"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:320
+msgid "_low, _medium"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:327
+msgid "Matching mode"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:329
+msgid "Hash sha256 (recommended)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:330
+msgid "Source file path"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:331
+msgid "Source file name (warning: they should be unique)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:332
+msgid "Hash md5 (when stored as sha256; the real sha256 must be set next with another task)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:343 src/Form/CheckAndFixForm.php:808
+msgid "Report type"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:344
+msgid "Full report: all files are listed (slower). Partial report: only missing and restored files are listed (faster, recommended for large collections)."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:346
+msgid "Partial: only missing/restored files (faster)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:347
+msgid "Full: all files including existing ones (slower)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:362
+msgid "Options to rebuild derivative files (thumbnails)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:380
+msgid "Select one or more item sets…"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:387
+msgid "Ingesters to process"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:388
+msgid "All ingesters"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:402
+msgid "Renderers to process"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:403
+msgid "All renderers"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:417
+msgid "Media types to process"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:418
+msgid "All media types"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:432
+msgid "Media ids"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:443 src/Form/CheckAndFixForm.php:519
+msgid "Thumbnails to create"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:445 src/Form/CheckAndFixForm.php:521
+msgid "Only missing thumbnails"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:446 src/Form/CheckAndFixForm.php:522
+msgid "All thumbnails"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:458
+msgid "Only originals marked without thumbnails in database"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:468
+msgid "Types of media to rebuild"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:469
+msgid "Uncheck \"Local originals\" to rebuild only remote sources. Local originals covers any media with a stored original file (file, upload, url, bulkimport, etc.). Remote thumbnails are refetched from the source for each selected ingester."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:471
+msgid "Local originals (any ingester)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:472
+msgid "IIIF Image"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:473
+msgid "IIIF Presentation"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:475
+msgid "URL (refetch from source)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:491
+msgid "Options to rebuild derivative files via file system"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:497
+msgid "files_derivative_file_system"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:542
+msgid "Files and database"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:560
+msgid "Check media rendered as \"file\", but without original"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:561
+msgid "Remove media rendered as \"file\", but without original (WARNING: export your media first)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:562
+msgid "Check missing file sizes in database (not managed during upgrade to Omeka 1.2.0)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:563
+msgid "Fix all file sizes in database (for example after hard import)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:564
+msgid "Check sha256 hashes of files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:565
+msgid "Fix wrong sha256 of files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:566
+msgid "Check hashes of storage names of files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:567
+msgid "Re-hash storage names of files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:568
+msgid "Check use of precise media type of files, mainly for xml"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:569
+msgid "Fill precise media type of files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:570
+msgid "Check files dimensions (modules IIIF Server / Image Server)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:571
+msgid "Fix files dimensions (modules IIIF Server / Image Server)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:572
+msgid "Check positions of media (start from 1, without missing number)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:573
+msgid "Fix wrong positions of media"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:593
+msgid "Resources and values"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:605
+msgid "Save all resources, for example to apply new settings via triggers"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:606
+msgid "Check if all resource have valid types. (Item, ItemSet, etc)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:607
+msgid "Fix all resource with invalid types."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:608
+msgid "Check if all resources are specified as items, medias, etc."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:609
+msgid "Remove all resources that are not specified"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:610
+msgid "Check rows in sub-tables (item, media, item_set, value_annotation, annotation, digital_object) without a matching resource"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:611
+msgid "Remove orphan rows in sub-tables without a matching resource"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:612
+msgid "Check items without value (media values are not checked)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:613
+msgid "Remove items without value (files are moved into \"/files/check/\")"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:614
+msgid "Check if all values are utf-8 encoded (Windows issues like \"Ã©\" for \"é\")"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:615
+msgid "Fix utf-8 encoding issues"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:616
+msgid "Clean and deduplicate values"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:617
+msgid "Check resource titles, for example after hard import"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:618
+msgid "Update resource titles"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:619
+msgid "Check if the primary medias are set"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:620
+msgid "Set the primary medias to all items"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:623
+msgid "Check templates for value annotations (module Advanced Resource Template)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:624
+msgid "Fix templates for value annotations (module Advanced Resource Template)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:631
+msgid "Medias"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:666
+msgid "Options to loop resources"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:677 src/Form/CheckAndFixForm.php:713
+#: src/Form/CheckAndFixForm.php:769
+msgid "Types of resources to process"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:688 src/Form/CheckAndFixForm.php:783
+msgid "Query to limit resources to process"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:689 src/Form/CheckAndFixForm.php:784
+msgid "It is not recommended to use the query when multiple resource types are selected."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:702
+msgid "Options for utf-8 encoding (experimental: do a backup first)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:716
+msgid "Resources titles"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:717
+msgid "Resources values"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:718
+msgid "Site title"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:719
+msgid "Site summary"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:720
+msgid "Pages titles"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:721
+msgid "Pages blocks"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:734
+msgid "Options to clean and deduplicate"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:745
+msgid "Actions to process"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:747
+msgid "Trim property values"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:749
+msgid "Set null for empty values or uris"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:750
+msgid "Set null when language is empty"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:751
+msgid "Deduplicate property values case insensitively"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:797
+msgid "Options for resource titles"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:809
+msgid "Full report: all resources are listed (slower). Partial report: only resources with different titles are listed (faster, recommended for large collections)."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:811
+msgid "Partial: only different titles (faster)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:812
+msgid "Full: all resources (slower)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:824
+msgid "Update mode (fix only)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:825
+msgid "Direct mode: fast update via database, but does not trigger Omeka events (modules like AdvancedResourceTemplate will not update titles). API mode: slower but triggers all events and modules, ensuring full consistency."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:827
+msgid "Direct (fast, no events)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:828
+msgid "API (slower, triggers all events and modules)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:866
+msgid "Check dead jobs (living in database, but non-existent in system)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:867
+msgid "Set status \"stopped\" for jobs that never started, and \"error\" for the jobs that never ended"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:868
+msgid "Fix status as above for all jobs (when check cannot be done after a reboot)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:869
+msgid "Check the size of the table of sessions in database"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:870
+msgid "Remove old sessions (specify age below)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:871
+msgid "Remove all sessions (when table is too big)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:872
+msgid "Check the size of the table of logs in database (module Log)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:873
+msgid "Remove old logs"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:874
+msgid "Check if all custom vocabs with item sets have an existing item set"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:875
+msgid "Fix missing item sets of custom vocabs (replace or remove)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:890
+msgid "Options to remove sessions"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:901 src/Form/CheckAndFixForm.php:924
+msgid "Older than this number of days"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:913
+msgid "Options to remove logs (module Log)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:934
+msgid "Maximum severity"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:954
+msgid "Maximum length of message"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:966
+msgid "Options for custom vocabs"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:977
+msgid "Fix mode"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:981
+msgid "Replace by a standard empty custom vocab"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:982
+msgid "Remove the custom vocab"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1020
+msgid "Check templates to migrate in themes for Omeka S v4.1"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1021
+msgid "Migrate templates in themes for Omeka S v4.1 (WARNING: backup themes first)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1036
+msgid "Options to migrate templates in themes"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1064
+msgid "Check backup"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1075
+msgid "I confirm to have an external backup of my themes and files"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1093
+msgid "System"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1111
+msgid "Run installation checks (after a copy of the database on a new server)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1112
+msgid "Check caches"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1113
+msgid "Clear caches (after update or modifications of code)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1114
+msgid "Check email configuration and send test email"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1129
+msgid "Options to clear cache"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1140
+msgid "Types of cache"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1142
+msgid "Application (Symfony Doctrine ORM)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1143
+msgid "Code (opcache)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1144
+msgid "Data (apcu)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1145
+msgid "Real paths"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1165
+msgid "Options for email check"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1176
+msgid "Recipient email for test"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1180
+msgid "test@example.org"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1187
+msgid "Check DNS records (SPF, DKIM, DMARC)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1188
+msgid "Check the DNS records of the mail domain to help configure your registrar and mail server."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1198
+msgid "Domain (optional)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1199
+msgid "The domain to check DNS records for. If not provided, it will be extracted from the sender email."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1210
+msgid "Mail server IP address (optional, auto-detected)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1211
+msgid "The IP address of your mail server. If empty, it will be auto-detected from SMTP config, server IP, or domain A record."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1222
+msgid "DKIM selector (optional)"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1223
+msgid "The DKIM selector used in your DNS records (e.g., \"mail\", \"default\", \"selector1\"). Default is \"mail\"."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1234
+msgid "Generate DKIM key if missing"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1235
+msgid "Generate a new DKIM key pair using OpenSSL. The public key will be shown for DNS configuration."
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1253
+msgid "Module tasks and indexations"
+msgstr ""
+
+#: src/Form/CheckAndFixForm.php:1271
+msgid "Omeka: Index full-text search"
+msgstr ""
+
+#: src/Form/AddonsForm.php:25
+msgid "Modules Omeka.org"
+msgstr ""
+
+#: src/Form/AddonsForm.php:26
+msgid "Themes Omeka.org"
+msgstr ""
+
+#: src/Form/AddonsForm.php:27
+msgid "Modules web"
+msgstr ""
+
+#: src/Form/AddonsForm.php:28
+msgid "Themes web"
+msgstr ""
+
+#: src/Form/AddonsForm.php:57 src/Form/AddonsForm.php:75
+msgid "Select below…"
+msgstr ""
+
+#: src/Form/AddonsForm.php:68
+msgid "Curated selections of modules and themes"
+msgstr ""
+
+#: src/Form/AddonsForm.php:85
+msgid "Refresh lists of addons and selections"
+msgstr ""
+
+#: src/Form/AddonManageForm.php:17
+msgid "Bulk action"
+msgstr ""
+
+#: src/Form/AddonManageForm.php:19
+msgid "Select action…"
+msgstr ""
+
+#: src/Form/AddonManageForm.php:24
+msgid "Check integrity"
+msgstr ""
+
+#: src/Form/AddonManageForm.php:35
+msgid "Run database migrations automatically after update"
+msgstr ""
+
+#: src/Form/CronForm.php:54
+msgid "Scheduled tasks"
+msgstr ""
+
+#: src/Form/CronForm.php:66
+msgid "How often tasks should run. For precise control, use server cron."
+msgstr ""
+
+#: src/Form/CronForm.php:68
+msgid "Hourly"
+msgstr ""
+
+#: src/Form/CronForm.php:69
+msgid "Daily"
+msgstr ""
+
+#: src/Form/CronForm.php:70
+msgid "Weekly"
+msgstr ""
+
+#: src/Form/CronForm.php:116 config/module.config.php:355
+msgid "Clear old sessions"
+msgstr ""
+
+#: src/Form/CronForm.php:122 config/module.config.php:361
+msgid "older than 1 hour"
+msgstr ""
+
+#: src/Form/CronForm.php:123 config/module.config.php:362
+msgid "older than 2 hours"
+msgstr ""
+
+#: src/Form/CronForm.php:124 config/module.config.php:363
+msgid "older than 4 hours"
+msgstr ""
+
+#: src/Form/CronForm.php:125 config/module.config.php:364
+msgid "older than 12 hours"
+msgstr ""
+
+#: src/Form/CronForm.php:126 config/module.config.php:365
+msgid "older than 1 day"
+msgstr ""
+
+#: src/Form/CronForm.php:127 config/module.config.php:366
+msgid "older than 2 days"
+msgstr ""
+
+#: src/Form/CronForm.php:128 config/module.config.php:367
+msgid "older than 8 days"
+msgstr ""
+
+#: src/Form/CronForm.php:129 config/module.config.php:368
+msgid "older than 30 days"
+msgstr ""
+
+#: src/Media/Ingester/BulkUpload.php:55
+msgid "No files were uploaded"
+msgstr ""
+
+#: src/Media/Ingester/BulkUpload.php:61
+msgid "File is missing"
+msgstr ""
+
+#: src/Media/Ingester/BulkUpload.php:69
+msgid "Cannot upload file \"{filename}\". File does not exist or does not have sufficient permissions"
+msgstr ""
+
+#: src/Media/Ingester/BulkUploaded.php:20
+msgid "Bulk uploaded"
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:83
+#: src/Controller/Admin/FileManagerController.php:89
+#: src/Controller/Admin/FileManagerController.php:188
+#: src/Controller/Admin/FileManagerController.php:210
+msgid "Access denied."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:196
+#: src/Controller/Admin/FileManagerController.php:202
+msgid "Invalid request."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:225
+#: src/Controller/Admin/BackupController.php:256
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:237
+#: src/Controller/Admin/BackupController.php:176
+#: src/Controller/Admin/BackupController.php:205
+#: src/Controller/Admin/BackupController.php:279
+msgid "File not found."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:494
+msgid "file"
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:538
+msgid "You must set a writeable directory to delete files."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:550
+msgid "You must select at least one file to delete."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:565
+msgid "{count} file(s) deleted."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:569
+msgid "No file deleted."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:610
+msgid "You can only delete files in your own directory."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:619
+msgid "Only administrators can delete files in shared directories."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:642
+msgid "Cannot delete a folder."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:649
+msgid "The file cannot be deleted."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:656
+msgid "File deleted."
+msgstr ""
+
+#: src/Controller/Admin/FileManagerController.php:662
+msgid "An error occurred during deletion."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:70
+msgid "At least one of \"Structure\" or \"Data\" must be selected."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:88
+msgid "Database backup started in background (job {link_job}#{job_id}{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:120
+msgid "Please select at least one item to backup."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:136
+msgid "Files backup started in background (job {link_job}#{job_id}{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:160
+#: src/Controller/Admin/BackupController.php:198
+#: src/Controller/Admin/BackupController.php:241
+msgid "No file specified."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:181
+msgid "Cannot delete this file."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:186
+msgid "Backup deleted."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:188
+msgid "Failed to delete backup."
+msgstr ""
+
+#: src/Controller/Admin/BackupController.php:222
+msgid "backup"
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:46
+msgid "No process submitted."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:197
+msgid "Unknown process \"{process}\""
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:207
+msgid "Processing checks in background (job {link_job}#{job_id}{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:233
+msgid "No type of cache selected."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:245
+msgid "The application cache of Symfony Doctrine is available."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:254
+msgid "The application cache of Symfony Doctrine was reset."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:256
+msgid "The application cache of Symfony Doctrine cannot be reset."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:260
+msgid "The application cache of Symfony Doctrine is disabled."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:269
+msgid "An issue occurred when checking status of \"opcache\" or the status is not enabled."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:286
+msgid "The cache \"opcache\" was reset."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:288
+msgid "The cache \"opcache\" is disabled."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:292
+msgid "The php extension \"opcache\" is not available."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:301
+msgid "An issue occurred when checking status of \"apcu\" or the status is disabled."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:310
+msgid "The cache \"apcu\" was reset."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:313
+msgid "The php extension \"apcu\" is not available."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:321
+msgid "The cache of real paths was reset."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:336
+msgid "Install tasks were run without errors."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:343
+msgid "The php extension \"intl\" is not available. It is recommended to install it to translate dates."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:364
+msgid ""
+"Current email configuration:\n"
+"{config}"
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:379
+msgid "No recipient email provided. Test email was not sent."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:385
+msgid "Invalid recipient email address: {email}"
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:398
+msgid "[{title}] Test email"
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:402
+msgid ""
+"This is a test email from {title}.\n"
+"\n"
+"Email configuration:\n"
+"{config}\n"
+"\n"
+"Sent at: {datetime}"
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:414
+msgid "Test email successfully sent to {email}."
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:419
+msgid "Failed to send test email: {error}"
+msgstr ""
+
+#: src/Controller/Admin/CheckAndFixController.php:438
+msgid "Hint: Your current security setting is \"ssl\" => \"{current}\" (port {port}). A common fix is to try \"ssl\" => \"{alternative}\" with port {alt_port}."
+msgstr ""
+
+#: src/Controller/Admin/ThemeController.php:141
+msgid "No theme selected."
+msgstr ""
+
+#: src/Controller/Admin/ThemeController.php:164
+msgid "No new theme to install."
+msgstr ""
+
+#: src/Controller/Admin/ThemeController.php:182
+msgid "Installing {count} themes in background (job {link_job}#{job_id}{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Controller/Admin/ThemeController.php:223
+#: src/Controller/Admin/ThemeController.php:284
+msgid "Unknown theme \"{name}\"."
+msgstr ""
+
+#: src/Controller/Admin/ThemeController.php:270
+#: src/Controller/Admin/ThemeController.php:391
+msgid "No theme specified."
+msgstr ""
+
+#: src/Controller/Admin/CronController.php:99
+msgid "{count} tasks defined to be run regularly."
+msgstr ""
+
+#: src/Controller/Admin/CronController.php:104
+msgid "No task defined to be run regularly."
+msgstr ""
+
+#: src/Controller/Admin/CronController.php:130
+msgid "No tasks are enabled."
+msgstr ""
+
+#: src/Controller/Admin/CronController.php:142
+msgid "Cron tasks executed."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:123
+msgid "The catalogue of addons and selections has been refreshed."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:148
+#: src/Controller/Admin/ModuleController.php:353
+msgid "Unknown module \"{name}\"."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:264
+#: src/Controller/Admin/ModuleController.php:298
+#: src/Controller/Admin/ModuleController.php:490
+#: src/Controller/Admin/ModuleController.php:521
+#: src/Controller/Admin/ModuleController.php:552
+msgid "Module \"{name}\" not found."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:273
+msgid "Module \"{name}\" installed and activated."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:310
+msgid "Module \"{name}\" uninstalled."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:315
+msgid "Error uninstalling \"{name}\": {error}"
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:339
+#: src/Controller/Admin/ModuleController.php:444
+msgid "No module specified."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:406
+msgid "The module \"{name}\" was upgraded in database."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:413
+msgid "Error upgrading database for \"{name}\": {error}"
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:499
+msgid "Module \"{name}\" activated."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:530
+msgid "Module \"{name}\" deactivated."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:561
+msgid "Module \"{name}\" upgraded."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:587
+msgid "No module selected."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:611
+msgid "No new module to install."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:627
+msgid "Installing {count} modules in background (job {link_job}#{job_id}{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:741
+msgid "To learn how to see more detailed information about this error, see the Omeka S User Manual page on {link}retrieving error messages{link_end}."
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:748
+msgid "{name}{class}: {message}"
+msgstr ""
+
+#: src/Controller/Admin/ModuleController.php:800
+msgid "Processing {action} in background (job {link_job}#{job_id}{link_end}, {link_log}logs{link_end})."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:153
+msgid "The file does not exist."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:158
+msgid "The file is a dir."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:168
+msgid "Filename empty."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:174
+msgid "Filename too much short or long."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:183
+msgid "Filename contains forbidden characters."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:189
+msgid "Filename has no extension."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:207
+msgid "Local path is not configured."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:214
+msgid "Local path cannot be the root directory."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:224
+msgid "Local path is not valid."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:236
+msgid "Local path should be a sub-directory of /files."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:253
+msgid "Local path is not readable."
+msgstr ""
+
+#: src/Controller/TraitEasyDir.php:262
+msgid "Local path is not writeable."
+msgstr ""
+
+#: config/module.config.php:198 config/module.config.php:243
+msgid "Checks and fixes"
+msgstr ""
+
+#: config/module.config.php:379
+msgid "Compressed (gzip)"
+msgstr ""
+
+#: config/module.config.php:380
+msgid "Plain SQL"
+msgstr ""
+
+#: config/module.config.php:385
+msgid "Backup files (modules, themes, config)"
+msgstr ""
+
+#: config/module.config.php:391
+msgid "Full backup (core, modules, themes, config)"
+msgstr ""
+
+#: config/module.config.php:392
+msgid "Configuration only"
+msgstr ""
